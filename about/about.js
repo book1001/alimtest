@@ -15,11 +15,19 @@ async function loadJson() {
     const sheet = document.createElement("div");
     sheet.classList.add("sheet");
 
+    const sheetHeader = document.createElement("div");
+    sheetHeader.classList.add("sheet-header");
+
     const sheetName = document.createElement("h3");
     sheetName.classList.add("sheet-name");
     sheetName.textContent = objectName;
 
-    sheet.appendChild(sheetName);
+    const hr = document.createElement("hr");
+    // hr.classList.add("sheet-name");
+
+    sheet.appendChild(sheetHeader);
+    sheetHeader.appendChild(sheetName);
+    sheetHeader.appendChild(hr);
 
     // ------------------------------------------------
     const list = document.createElement("div");

@@ -138,6 +138,30 @@ button {
   z-index: 4;
 }
 
+.sheet-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sheet-name { 
+  margin: 0;
+  white-space: nowrap;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.sheet-header hr {
+  flex: 1;
+  margin: 0;
+  border: none;
+  border-top: 3px solid #000;
+}
+
+.related {
+  padding-top: 10px;
+  font-size: 0;
+}
 
 /* ============================================================================= */
 /* Projects */

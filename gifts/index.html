@@ -28,26 +28,36 @@
         display: none;
       }
 
-      #c-thumbnails {
+      .gift-page {
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
         flex-wrap: wrap;
         justify-content: center;
-        /* justify-content: space-around; */
-        align-items: flex-start;
-        gap: 30px;
         position: fixed;
         top: 0;
         left: 110px;
         width: calc(100% - 110px);
-        height: 80%;
-        padding: 30px 0 0 10px;
+        height: calc(100% - 30px);
+        padding: 30px 0 0 010px;
         overflow-x: hidden;
         overflow-y: auto;
-        /* transition: width 0.3s; */
         align-content: center;
       }
 
+      .intro {
+        text-align: center;
+        margin: 40px auto;
+      }
+
+      .intro h3 {
+        font-size: 17px;
+      }
+
+      #c-thumbnails {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 100px;
+      }
       .thumbnail {
         max-width: 350px;
         border: 1px solid black;
@@ -76,7 +86,15 @@
       <button id="close-projects" onclick="location.href='/'">Close</button>
     </div>
 
-    <div id="c-thumbnails"></div>
+    <div class="gift-page">
+      <div class="intro">
+        <h3>
+          Gifts page contains stuff like free, payable, and etc
+        </h3>
+      </div>
+      <div id="c-thumbnails"></div>
+    </div>
+   
 
 
     <!-- ============================================================================= -->

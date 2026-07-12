@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>About</title>
+    <title>Halim Lee</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="naver-site-verification" content="a2f6dc73c779bbb018325e96aab39261c5d97361" />
@@ -25,33 +25,84 @@
     <!-- Sheets -->
     <!-- ============================================================================= -->
     <style>
-      .header_about {
+      #c-bio {
+        position: fixed;
+        top: 30px;
+        left: 110px;
+        width: calc(400px - 20px);
+        height: calc(100% - 100px);
+        padding: 0 10px 0 10px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        mix-blend-mode: difference;
+        z-index: 2;
+        font-size: 17px;
+      }
+
+      .c-cv {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: calc(100% - 520px);
+        height: calc(100% - 30px);
+        padding: 30px 0 0 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        /* border-left: 1px solid black; */
+        /* transition: width 0.3s; */
+      }
+
+      /* .about_col {
         display: grid;
+        grid-auto-flow: column;
+        gap: 10px;
+      } */
+
+      .header_about {
+        /* display: grid;
         grid-template-columns: 1fr 1fr;
-        column-gap: 20px;
+        column-gap: 20px; */
         /* font-size: 0; */
       }
       
       .list {
         display: grid;
         grid-template-columns: 1fr;
+        padding-bottom: 40px;
+        font-size: 17px;
       }
 
       .list-item {
         display: grid;
-        grid-template-columns: 100px auto;
+        grid-template-columns: auto 1fr;
         column-gap: 20px;
+        margin-left: 15px;
         padding: 14px 0 14px 0;
-        border-bottom: 2px solid black;        
+        border-bottom: 1px solid black;        
+      }
+
+      .year {
+        width: 40px;
+      }
+
+      .semester {
+        width: 100px;
       }
 
       .website {
         display: block;
       }
+
+      .related img {
+        height: 50px;
+      }
     </style>
 
+    <div id="menu-side">
+      <div class="vr"></div>
+    </div>
 
-    <div class="header_about">
+    <div id="c-bio">
       <p>
         Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.
         <br><br>
@@ -65,8 +116,9 @@
       </p>
     </div>
 
-    <div id="sheets"></div>
-
+    <div id="sheets" class="c-cv"></div>
+    <div class="about vr"></div>
+    
 
     <!-- ============================================================================= -->
     <!-- script -->

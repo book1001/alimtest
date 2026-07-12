@@ -5,6 +5,16 @@
   src: url('./0_font/NeueHaasGroteskText-Regular.woff2') format('woff2');
 }
 
+@font-face {
+  font-family: 'ABCRepro';
+  src: url('./0_font/ABCReproVariable.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'ABCDiatype-Regular';
+  src: url('./0_font/ABCDiatype-Regular.otf') format('opentype');
+}
+
 
 /* default: selected ================================================ */
 ::selection {
@@ -32,6 +42,18 @@ button {
   background-color: transparent;
   border: none;
   cursor: pointer;
-  font-family: 'NeueHaasGrotesk';
-  font-size: 28px;
+  /* font-family: 'NeueHaasGrotesk'; */
+  font-family: 'ABCRepro';
+  /* font-size: 28px; */
+}
+
+h3 {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  font-weight: 400;
+}
+
+p {
+  margin-block-start: 0;
+  margin-block-end: 1em;
 }

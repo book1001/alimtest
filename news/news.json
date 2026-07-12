@@ -1,0 +1,71 @@
+{
+  "Filter": {
+    "Category": [
+      "Talk",
+      "Event",
+      "Exhibition",
+      "Workshop",
+      "Nominated",
+      "Blog"
+    ],
+    "Year": [
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "Projects": [
+    {
+      "Identifier": "JAB",
+      "Title": "Jersey Art Book Fair",
+      "Category": "Event",
+      "Year": "2026",
+      "Date": "2026.05.03",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_JAB.jpg",
+      "Note": "I will present my ongoing work and some of previous projects at @inscript.tf on Oct 18th at 10:35 AM (ET). The topic will be Typing Presence. If you're interested, please join https://inscript.tf!",
+      "Description": [
+        "Typing Presence",
+        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.",
+        "📅 Oct 16–20",
+        "🌏 Online. 30+ speakers over 5 days, 6 months of replay.",
+        "🎟 Tickets ($35) and additional info at: https://inscript.tf"
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "Adesign",
+      "Title": "A' Design Awards ― Grand Award Jury",
+      "Category": "Nominated",
+      "Year": "2026",
+      "Date": "2026.01.31",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_Adesign.png",
+      "Note": "I’m excited to be part of the jury for the 2026 A’Design Award! The entry deadline is February 28 (11:59 PM GMT+1). Looking forward to seeing lots of great work from around the world!",
+      "Description": [],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "Inscript",
+      "Title": "Typing Presence",
+      "Category": "Talk",
+      "Year": "2023",
+      "Date": "2023.10.18",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2023_Inscrpit.png",
+      "Note": "I will present my ongoing work and some of previous projects at @inscript.tf on Oct 18th at 10:35 AM (ET). The topic will be Typing Presence. If you're interested, please join https://inscript.tf!",
+      "Description": [
+        "Typing Presence",
+        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.",
+        "📅 Oct 16–20",
+        "🌏 Online. 30+ speakers over 5 days, 6 months of replay.",
+        "🎟 Tickets ($35) and additional info at: https://inscript.tf"
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    }
+  ]
+}

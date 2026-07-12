@@ -1,7 +1,7 @@
 let projectImageObserver = null;
 
 async function loadJson() {
-  const data = await fetch("./work_kh.json")
+  const data = await fetch("./work.json")
     .then(res => res.json());
 
   // -------------------------
@@ -14,6 +14,7 @@ async function loadJson() {
   // Show All
   // -------------------------
   const showAllBtn = document.createElement("button");
+  showAllBtn.classList.add('filter-showall');
   showAllBtn.textContent = "Show All";
   showAllBtn.onclick = () => filterSender("all");
 

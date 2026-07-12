@@ -26,44 +26,52 @@
     <!-- Sheets -->
     <!-- ============================================================================= -->
     <style>
-      #c-filter{
+      /* #c-thumbnails {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: flex-start;
+        gap: 2px;
         position: fixed;
-        top: 0;
-        left: 0px;
-        width: 200px;
-        height: 100%;
-        padding: 100px 0 0 10px;
-        overflow-y: hidden;
-        mix-blend-mode: difference;
-        z-index: 2;
-      }
-      
-      #c-filter button {
-        display: block;
-        color: white;
-      }
+        top: 30px;
+        right: 0;
+        width: 50%;
+        height: calc(100% - 100px);
+        padding: 4px 0 0 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+      } */
 
       #c-thumbnails {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: flex-start;
-        /* justify-content: space-around; */
         align-items: flex-start;
         align-content: flex-start;
-        gap: 10px;
+        gap: 20px;
         position: fixed;
-        top: 0;
-        right: 0;
-        width: 80%;
-        height: 80%;
-        padding: 100px 0 0 10px;
+        top: 30px;
+        left: 110px;
+        width: calc(100% - 170px);
+        height: calc(100% - 90px);
+        padding: 0;
+        overflow-x: hidden;
         overflow-y: auto;
-        /* transition: width 0.3s; */
+        background: black;
+        /* margin: auto; */
+        justify-content: space-between;
+        padding: 30px;
       }
 
       .thumbnail {
         max-width: 200px;
+        height: 135px;
+        background: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
       }
 
       .thumbnail-img {
@@ -72,7 +80,11 @@
       }
     </style>
     
-    <div id="c-filter"></div>
+    <div id="menu-side">
+      <div id="c-filter"></div>
+      <div class="vr"></div>
+    </div>
+  
     <div id="c-thumbnails"></div>
 
 

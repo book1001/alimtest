@@ -3,16 +3,16 @@
     "Category": [
       "Book",
       "Digital",
-      "Website",
       "Typography",
-      "Installation",
+      "Website",
       "Poster",
-      "Branding",
-      "Commissioned",
+      "Script",
+      "Installation",
       "Illustration",
-      "Class",
+      "Branding",
       "Practice",
-      "Script"
+      "Collabo",
+      "Class"
     ],
     "Year": [
       2015,
@@ -31,8 +31,45 @@
   },
   "Projects": [
     {
-      "Title": "Communal Radio Club",
+      "Identifier": "Drops",
+      "Title": "Drops from the Air",
+      "Category": "Book, Digital, Collabo",
+      "Year": "2025",
+      "Related_Work": "",
+      "Bg": "black",
+      "Color": "white",
+      "Thumbnail": "Thumbnail_2025_Drops.png",
+      "Description": [
+        "Drops from the Air translates “Air–Drop,” my interactive work exhibited at the Open M Art Fair in May 2025, into the form of a publication. At the fair, visitors exchanged hand-drawn messages through “Air–Drop”; this volume invites readers to glimpse those messages again via the QR code inside. ",
+        "abC (art book in China), the organizer of the Open M Art Fair and the interview featured in this book, is a major inspiration for its creation. Drops from the Air sends deep gratitude to those who support cultural communities and nurture cross-border friendships among creators."
+      ],
+      "Description_Kr": [],
+      "Images": [
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_1.png\" style=\"width: 100%;\">\n</div>"
+      ]
+    },
+    {
+      "Identifier": "ScrapWorld",
+      "Title": "Scrap the World",
+      "Category": "Digital, Website",
+      "Year": "2024",
+      "Related_Work": "",
+      "Bg": "black",
+      "Color": "white",
+      "Thumbnail": "Thumbnail_2024_ScrapWorld.png",
+      "Description": [
+        "Hello everyone from all around the world! Though we are physically disconnected, the magic of the web brings us together here. In “Scrap the World,” we can even combine the landscapes of our cities to build a digitally constructed new village. Scan the QR code below and upload a photo of your city’s landscape. The world you scrap will be immediately stored in “Scrap the World.” ",
+        "Currently, the objects that are available to upload are building signs, trees, flowers, and streetlights, though I will keep updating to make more objects available. If no new item is uploaded, it may be because the items listed above weren’t recognized. Try adjusting the camera angle and giving it another shot! You'll have better recognition by photographing one object at a time."
+      ],
+      "Description_Kr": [],
+      "Images": [
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_ScrapWorld_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_ScrapWorld_2.png\" style=\"width: 100%;\">\n</div>"
+      ]
+    },
+    {
       "Identifier": "RadioClub",
+      "Title": "Communal Radio Club",
       "Category": "Digital, Website",
       "Year": "2024",
       "Related_Work": "",
@@ -41,22 +78,22 @@
       "Thumbnail": "Thumbnail_2024_RadioClub.png",
       "Description": [
         "It’s truly wonderful that, across this vast expanse of Earth, you and I can come together in the same space and listen to the same music simultaneously. <button onclick=\"window.open('https://communalradio.club','_blank')\" class=\"font-description-btn\">–Communal Radio Club</button> is a space where visitors can listen to live radio stations. Clicking the blue jog dial in the middle of the screen will play a random radio station with an odd animation. ",
-        "<img src=\"./img_main/Detail_2024_RadioClub_phone_1.gif\" style=\"width: 80%; display: block;\">",
+        "<img width=\"300\" height=\"616\" src=\"./img_main/Detail_2024_RadioClub_phone_1.gif\" style=\"width: 80%; display: block;\">",
         "We live in a world where we listen to music of our tastes whenever we want. Through Spotify, YouTube, Apple Music, among others, we pick, play, and skip tracks at will. Music has truly become one of the most accessible forms of media from the evolution of technology.",
-        "<img src=\"./img_main/Detail_2024_RadioClub_favicon.gif\" style=\"width: 90%; display: block;\">",
+        "<img width=\"300\" height=\"300\" src=\"./img_main/Detail_2024_RadioClub_favicon.gif\" style=\"width: 90%; display: block;\">",
         "Yet, even in this world, radio keeps broadcasting 24/7, crossing borders. Turning on the radio in my small room, I imagine someone living on the other side of the Earth listening to the same music together. The sense of connection is truly exhilarating. In the Community Radio Club, you can leave your names on the listener list to mark your presence. Encountering a familiar name upon returning to the site will add an extra layer of excitement to the experience. ",
         "This project emerged from the NPC Artist workshop led by <button onclick=\"window.open('https://johnprovencher.com','_blank')\" class=\"font-description-btn\">John Provenche</button> at the <button onclick=\"window.open('https://fruitful.school','_blank')\" class=\"font-description-btn\">Fruitful School</button>."
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2024_RadioClub_main_fish,dance.gif\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2024_RadioClub_info_crab.gif\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2024_RadioClub_info_dance.gif\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_RadioClub_main_fish,dance.gif\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_RadioClub_info_crab.gif\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_RadioClub_info_dance.gif\" style=\"width: 100%;\"></div>\n</div>"
       ]
     },
     {
-      "Title": "Frozen Island. Live",
       "Identifier": "FrozenIslandLive",
+      "Title": "Frozen Island. Live",
       "Category": "Book, Digital",
       "Year": "2023",
       "Related_Work": "",
@@ -76,8 +113,8 @@
       ]
     },
     {
-      "Title": "Tools Upside Down",
       "Identifier": "TUD",
+      "Title": "Tools Upside Down",
       "Category": "Website, Class",
       "Year": "2023",
       "Related_Work": "",
@@ -99,8 +136,8 @@
       ]
     },
     {
-      "Title": "iAm Type Specimen",
       "Identifier": "iAm_specimen",
+      "Title": "iAm Type Specimen",
       "Category": "Typography, Book",
       "Year": "2020",
       "Related_Work": "",
@@ -119,8 +156,8 @@
       ]
     },
     {
-      "Title": "Barcode Band ― The Fourth Project",
       "Identifier": "BarcodeBand",
+      "Title": "Barcode Band ― The Fourth Project",
       "Category": "Digital",
       "Year": "2017",
       "Related_Work": "",
@@ -140,8 +177,8 @@
       ]
     },
     {
-      "Title": "Dot Dot Dot",
       "Identifier": "DotDotDot",
+      "Title": "Dot Dot Dot",
       "Category": "Typography, Script",
       "Year": "2022",
       "Related_Work": "",
@@ -160,8 +197,8 @@
       ]
     },
     {
-      "Title": "able",
       "Identifier": "able",
+      "Title": "able",
       "Category": "Typography",
       "Year": "2021",
       "Related_Work": "",
@@ -180,8 +217,8 @@
       ]
     },
     {
-      "Title": "And On And On",
       "Identifier": "AndOn",
+      "Title": "And On And On",
       "Category": "Typography, Practice",
       "Year": "2022",
       "Related_Work": "",
@@ -202,8 +239,8 @@
       ]
     },
     {
-      "Title": "Frozen Island",
       "Identifier": "FrozenIsland",
+      "Title": "Frozen Island",
       "Category": "Digital, Website",
       "Year": "2022",
       "Related_Work": "",
@@ -225,8 +262,8 @@
       ]
     },
     {
-      "Title": "Dancing in the Moonlight",
       "Identifier": "DancingMoonlight",
+      "Title": "Dancing in the Moonlight",
       "Category": "Digital, Website, Practice",
       "Year": "2022",
       "Related_Work": "",
@@ -249,8 +286,8 @@
       ]
     },
     {
-      "Title": "Portal",
       "Identifier": "Portal",
+      "Title": "Portal",
       "Category": "Digital, Website, Installation",
       "Year": "2022",
       "Related_Work": "",
@@ -270,8 +307,8 @@
       ]
     },
     {
-      "Title": "A Song of Ice and Fire",
       "Identifier": "IceAndFire",
+      "Title": "A Song of Ice and Fire",
       "Category": "Book, Digital, Illustration, Practice, Script",
       "Year": "2021",
       "Related_Work": "",
@@ -292,8 +329,8 @@
       ]
     },
     {
-      "Title": "Nemo Nemo",
       "Identifier": "NemoNemo",
+      "Title": "Nemo Nemo",
       "Category": "Digital, Practice, Script",
       "Year": "2022",
       "Related_Work": "",
@@ -313,8 +350,8 @@
       ]
     },
     {
-      "Title": "Five",
       "Identifier": "Five",
+      "Title": "Five",
       "Category": "Book, Installation",
       "Year": "2019",
       "Related_Work": "",
@@ -333,8 +370,8 @@
       ]
     },
     {
-      "Title": "Palm Tree",
       "Identifier": "PalmTree",
+      "Title": "Palm Tree",
       "Category": "Installation, Practice",
       "Year": "2019",
       "Related_Work": "",
@@ -351,8 +388,8 @@
       ]
     },
     {
-      "Title": "The Library Project",
       "Identifier": "TheLibraryProject",
+      "Title": "The Library Project",
       "Category": "Book",
       "Year": "2015",
       "Related_Work": "",
@@ -370,8 +407,8 @@
       ]
     },
     {
-      "Title": "Numbering",
       "Identifier": "Numbering",
+      "Title": "Numbering",
       "Category": "Typography",
       "Year": "2015",
       "Related_Work": "",
@@ -390,8 +427,8 @@
       ]
     },
     {
-      "Title": "Spooky December",
       "Identifier": "SpookyDecember",
+      "Title": "Spooky December",
       "Category": "Typography, Poster",
       "Year": "2015",
       "Related_Work": "",
@@ -408,8 +445,8 @@
       ]
     },
     {
-      "Title": "RYB",
       "Identifier": "RYB",
+      "Title": "RYB",
       "Category": "Poster",
       "Year": "2015",
       "Related_Work": "",
@@ -427,8 +464,8 @@
       ]
     },
     {
-      "Title": "Measured Creature",
       "Identifier": "MeasuredCreature",
+      "Title": "Measured Creature",
       "Category": "Digital",
       "Year": "2018",
       "Related_Work": "",
@@ -450,8 +487,8 @@
       ]
     },
     {
-      "Title": "Cube Zero Zero × Six",
       "Identifier": "CubeZeroZeroSix",
+      "Title": "Cube Zero Zero × Six",
       "Category": "Digital, Website",
       "Year": "2019",
       "Related_Work": "",
@@ -472,8 +509,8 @@
       ]
     },
     {
-      "Title": "Experiment",
       "Identifier": "Experiment",
+      "Title": "Experiment",
       "Category": "Poster, Practice",
       "Year": "2016",
       "Related_Work": "",
@@ -490,9 +527,9 @@
       ]
     },
     {
-      "Title": "Illustrations for the science web magazine, “Horizon”",
       "Identifier": "KIAS",
-      "Category": "Typography, Commissioned, Illustration",
+      "Title": "Illustrations for the science web magazine, “Horizon”",
+      "Category": "Installation, Collabo, Typography",
       "Year": "2021",
       "Related_Work": "",
       "Bg": "white",

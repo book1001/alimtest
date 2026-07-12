@@ -2,8 +2,8 @@
 /* Default */
 /* ============================================================================= */
 html, body {
-  font-family: 'NeueHaasGrotesk';
-  background: white;
+  /* font-family: 'NeueHaasGrotesk'; */
+  font-family: 'ABCRepro';
   overflow: hidden;
   /* width: 100%;
   height: 100%;
@@ -19,38 +19,153 @@ html, body {
   height: 0;
 }
 
+button {
+  cursor: pointer;
+}
+
+.vr {
+  width: 1px;
+  height: 100%;
+  background: black;
+  pointer-events: none;
+}
+
 
 /* ============================================================================= */
 /* Menu */
 /* ============================================================================= */
-#menu-container {
+.menu-list,
+.menu-blur,
+.menu-border,
+.menu-opacity,
+.menu-bg {
   position: fixed;
-  mix-blend-mode: difference;
-  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--menu-h);
 }
 
-#menu-container button {
+.menu-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  mix-blend-mode: difference;
+  pointer-events: auto;
+  z-index: 4;
+}
+
+.menu-list button {
+  font-size: 17px;
   color: white;
 }
 
-#menu-l {
-  position: fixed;
-  top: 6px;
-  left: 10px;
-  margin: 0;
-  padding: 0;
-  z-index: 10;
-  color: black;
-  mix-blend-mode: difference;
+.menu-blur {
+  backdrop-filter: blur(5px);
+  pointer-events: none;
+  z-index: 3;
 }
 
-#menu-r {
+.menu-border {
+  border-bottom: 1px solid black;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.menu-opacity {
+  /* background: linear-gradient(0deg, rgba(255, 255, 255, 0) 6%, rgba(255, 255, 255, 0.2) 77%); */
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.1) 6%, rgba(255, 255, 255, 0) 77%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.menu-bg {
+  background: white;
+  pointer-events: none;
+  z-index: -1;
+}
+
+
+/* ============================================================================= */
+/* Filter */
+/* ============================================================================= */
+#menu-side .vr {
   position: fixed;
-  top: 6px;
-  right: 10px;
-  margin: 0;
-  padding: 0;
-  z-index: 9;
-  color: black;
+  top: 0;
+  left: 110px;
+  z-index: 4;
+}
+
+#c-filter{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 110px;
+  height: calc(100% - 34px);
+  padding: 34px 0 0 0;
+  overflow-x: hidden;
+  overflow-y: auto;
   mix-blend-mode: difference;
+  z-index: 2;
+}
+
+#c-filter button {
+  display: block;
+  font-size: 17px;
+}
+
+.filter-showall {
+  padding-bottom: 17px;
+}
+
+.filter-category {
+  padding-bottom: 17px;
+}
+
+.filter-year {
+  padding-bottom: 17px;
+}
+
+
+/* ============================================================================= */
+/* About */
+/* ============================================================================= */
+.about.vr {
+  position: fixed;
+  top: 0;
+  right: calc(100% - 520px);
+  z-index: 4;
+}
+
+
+/* ============================================================================= */
+/* Projects */
+/* ============================================================================= */
+#c-projects .vr {
+  position: fixed;
+  top: 0;
+  right: 500px;
+  z-index: 4;
+}
+
+
+/* ============================================================================= */
+/* News, Gifts */
+/* ============================================================================= */
+.main-header {
+  font-size: 18px;
+}
+
+.main-note {
+  font-size: 13px;
+}
+
+#close-projects {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 3;
+  cursor: pointer;
 }

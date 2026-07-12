@@ -1,0 +1,47 @@
+{
+  "Filter": {
+    "Category": [
+      "Book",
+      "Script"
+    ],
+    "Year": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "Projects": [
+    {
+      "Identifier": "Drops",
+      "Title": "Drops from the Air",
+      "Category": "Book",
+      "Year": "2026",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_Drops.png",
+      "Note": [
+        "<a href=\"https://draw-down.com/products/drops-from-the-air?_pos=1&_sid=7f2e39ffd&_ss=r\" target=\"_blank\">Draw Down Books</a>"
+      ],
+      "Description": [],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "FrozenIslandLive",
+      "Title": "Frozen Island. Live",
+      "Category": "Book",
+      "Year": "2023",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2023_FrozenIslandLive.png",
+      "Note": [
+        "<a href=\"https://draw-down.com/products/frozen-island-live?_pos=2&_sid=7f2e39ffd&_ss=r\" target=\"_blank\">Draw Down Books</a>",
+        "<a href=\"https://thebooksociety.org/217/?idx=1133\" target=\"_blank\">The Book Society</a>"
+      ],
+      "Description": [],
+      "Note_Kr": [],
+      "Description_Kr": []
+    }
+  ]
+}

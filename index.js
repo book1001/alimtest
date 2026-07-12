@@ -12,6 +12,7 @@ async function loadJson() {
   // Show All
   // -------------------------
   const showAllBtn = document.createElement("button");
+  showAllBtn.classList.add('filter-showall');
   showAllBtn.textContent = "Show All";
   showAllBtn.onclick = () => filterSender("all");
 

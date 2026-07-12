@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>News</title>
+    <title>Halim Lee</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="naver-site-verification" content="a2f6dc73c779bbb018325e96aab39261c5d97361" />
@@ -25,7 +25,68 @@
     <!-- ============================================================================= -->
     <style>
 
+      .filter-year {
+        display: none;
+      }
+            
+      #c-thumbnails {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        /* justify-content: space-around; */
+        align-items: flex-start;
+        align-content: flex-start;
+        gap: 10px;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: auto;
+        /* width: 50%; */
+        height: calc(100% - 31px);
+        padding: 31px 0 0 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        /* transition: width 0.3s; */
+        border-left: 1px solid black;
+      }
+
+      .thumbnail {
+        max-width: 200px;
+      }
+
+      .thumbnail-img {
+        width: 100%;
+        background: black;
+      }
+
+      #projects-sub {
+        position: fixed;
+        top: 0;
+        left: 110px;
+        width: 50%;
+        height: calc(100% - 31px);
+        padding: 31px 0 0 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        /* transition: width 0.3s; */
+        border-left: 1px solid black;
+      }
+
     </style>
+
+    <div id="menu-side">
+      <div id="c-filter"></div>
+      <div class="vr"></div>
+    </div>
+
+    <div id="c-projects">
+      <div id="projects-main"></div>
+      <div id="projects-sub"></div>
+      <button id="close-projects" onclick="location.href='/'">Close</button>
+    </div>
+
+    <div id="c-thumbnails"></div>
 
 
     <!-- ============================================================================= -->

@@ -4,7 +4,11 @@ async function loadJson() {
 
   const sheets = document.querySelector("#sheets");
   sheets.innerHTML = "";
-  
+
+  // const vr = document.createElement("div");
+  // vr.classList.add("vr");
+  // sheets.appendChild(vr);
+
   const fragment = document.createDocumentFragment();
   Object.entries(data).forEach(([objectName, items]) => {
 
@@ -14,7 +18,7 @@ async function loadJson() {
     const sheetName = document.createElement("h3");
     sheetName.classList.add("sheet-name");
     sheetName.textContent = objectName;
-    
+
     sheet.appendChild(sheetName);
 
     // ------------------------------------------------
@@ -71,6 +75,14 @@ async function loadJson() {
         website.target = "_blank";
         website.textContent = item.Website;
         info.appendChild(website);
+      }
+
+      // Col2: Related_Work ------------------------------------------------
+      if (item.Related_Work) {
+        const related = document.createElement("div");
+        related.classList.add("related");
+        related.innerHTML = `${item.Related_Work}`;
+        info.appendChild(related);
       }
 
       // Append Item -----------------------------------------

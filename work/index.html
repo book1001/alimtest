@@ -9,9 +9,9 @@
     <!-- css -->
     <link rel="stylesheet" href="/root.css">
     <link rel="stylesheet" href="/font.css">
-    <link rel="stylesheet" href="./work.css">
     <link rel="stylesheet" href="/index.css">
     <link rel="stylesheet" href="/index_media.css">
+    <link rel="stylesheet" href="./work.css">
   </head>
 
   <body>
@@ -28,70 +28,112 @@
       #projects-main{
         position: fixed;
         top: 0;
-        left: 120px;
-        width: calc(100% - 110px - 520px);
+        left: 0;
+        width: 100%;
+        /* left: 410px;
+        width: calc(100% - 110px - 520px); */
         height: 100vh;
         overflow-y: auto;
         font-size: 0;
-        background: white;
-        padding-top: 30px;
+        transition: background-color 0.6s ease-in-out;
+        /* z-index: 2; */
+        /* background: black; */
+        /* padding-top: 30px; */
         /* display: flex;
         flex-direction: column;
         gap: 100px; */
       }
 
-      .main {
-        /* display: none; */
-        /* min-height: 100vh; */
-        /* padding: 30px 510px 200px 120px; */
-        /* font-size: 20px; */
-        background: black;
-        margin-bottom: 100px;
-      }
+ 
 
-      .main.active {
-        display: block;
+      
+
+      .main.at-top::after {
+        box-shadow: none;
       }
 
       .main-header {
+        display: flex;
+        justify-content: space-between;
         position: sticky;
         position: -webkit-sticky;
-        top: 4px;
+        top: 3px;
+        left: 0;
         z-index: 6;
         font-size: 17px;
-        color: white;
+        margin-bottom: 22px;
         mix-blend-mode: difference;
-        padding-left: 10px;
-        margin-bottom: 10px;
+        width: 100%;
       }
-
 
       .header-title {
         font-size: 17px;
         text-align: left;
-        transition: all .3s ease;
+        /* transition: all .3s ease; */
         font-weight: 400;
         margin-block-start: 0;
         margin-block-end: 0;
+        color: white;
       }
 
-      .main-images {
-        min-height: 300px;
+      .header-year {
+        color: white;
       }
 
-      .main-images img {
-        height: auto;
+      /* Start the sticky track at the same threshold as the description. */
+      .sub-track {
+        position: absolute;
+        inset: calc(-1 * var(--sub-trigger, 100px)) 0 0;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .sub-images {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        visibility: hidden;
+      }
+
+      .sub-images::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 110px;
+        height: 100%;
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .sub-images.active { visibility: visible; }
+      .sub-images > * { position: absolute; inset: 0; }
+      .sub-images img {
         display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
       }
 
-      #projects-sub {
+      .sub-images img {
+        object-position: left 100%;
+      }
+
+      /* #projects-sub {
         position: fixed;
         top: 0;
-        right: 100px;
-        width: 400px;
+        left: var(--body-col1);
+        width: 300px;
         height: 100%;
         overflow-y: auto;
-      }
+        mix-blend-mode: difference;
+        color: white;
+        z-index: 2;
+      } */
       
       #close-projects {
         display: none;
@@ -103,36 +145,47 @@
       }
 
       .sub {
-        display: none;
         position: absolute;
+        visibility: hidden;
+        pointer-events: none;
+        /* display: none; */
         top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
         /* left: var(--col1-width);
         width: var(--col2-1-width); */
-        height: calc(100% - 30px);
-        padding: 30px 0 0 0;
-        /* padding: 10px calc(10px - var(--scrollbar-left)) 0 10px; */
+        
+        padding: 0 2px 0 2px;
         overflow-y: auto;
-        transition: all .3s ease;
+        /* padding: 10px calc(10px - var(--scrollbar-left)) 0 10px; */
+        /* background: white; */
+        /* transition: all .3s ease; */
+        /* color: white; */
       }
 
       .sub.active {
-        display: block;
+        visibility: visible;
+        pointer-events: auto;
+        /* display: block; */
       }
 
-      #c-thumbnails {
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
-        align-items: flex-start;
-        gap: 10px;
+      .sub-bg {
         position: fixed;
-        top: 30px;
-        right: 0;
-        height: calc(100% - 30px);
-        padding: 0 0 0 10px;
-        overflow-x: hidden;
-        overflow-y: auto; 
+        top: 0;
+        left: 110px;
+        width: 300px;
+        height: 100%;
+        /* position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%; */
+        transition: background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: -1;
       }
+
+      
 
       #c-thumbnails.active {
         flex-direction: column;
@@ -140,30 +193,21 @@
         width: 100px;
       }
 
-      .thumbnail {
-        max-width: 100px;
-      }
-
-      .thumbnail-img {
-        width: 100%;
-        background: black;
-      }
     </style>
    
-    <div id="menu-side">
-      <div id="c-filter"></div>
-      <div class="vr"></div>
-    </div>
-
     <div id="c-projects">
       <div id="projects-main"></div>
       <div id="projects-sub"></div>
-      <div class="vr"></div>
-      <button id="close-projects" onclick="location.href='/'">Close</button>
+      <!-- <div class="vr"></div> -->
     </div>
 
     <div id="c-thumbnails"></div>
+    <div id="c-filter"></div>
 
+
+    <div class="vr vr-thumbnails"></div>
+
+    <div class="sub-bg"></div>
 
     <!-- ============================================================================= -->
     <!-- script -->

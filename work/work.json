@@ -40,12 +40,38 @@
       "Color": "white",
       "Thumbnail": "Thumbnail_2025_Drops.png",
       "Description": [
-        "Drops from the Air translates “Air–Drop,” my interactive work exhibited at the Open M Art Fair in May 2025, into the form of a publication. At the fair, visitors exchanged hand-drawn messages through “Air–Drop”; this volume invites readers to glimpse those messages again via the QR code inside. ",
-        "abC (art book in China), the organizer of the Open M Art Fair and the interview featured in this book, is a major inspiration for its creation. Drops from the Air sends deep gratitude to those who support cultural communities and nurture cross-border friendships among creators."
+        "<p>Drops from the Air translates “Air–Drop,” my interactive work exhibited at the Open M Art Fair in May 2025, into the form of a publication. At the fair, visitors exchanged hand-drawn messages through “Air–Drop”; this volume invites readers to glimpse those messages again via the QR code inside.</p>",
+        "<p>abC (art book in China), the organizer of the Open M Art Fair and the interview featured in this book, is a major inspiration for its creation. Drops from the Air sends deep gratitude to those who support cultural communities and nurture cross-border friendships among creators.</p>"
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_1.png\" style=\"width: 100%;\">\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_3.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" src=\"./img_main/Detail_2025_Drops_2.mp4\" onclick=\"zoomIn(this)\" style=\"width: 100%;\"></video>\n</div>"
+      ]
+    },
+    {
+      "Identifier": "InterPrint",
+      "Title": "Inter–Print",
+      "Category": "Digital, Website, Poster, Installation, Collabo",
+      "Year": "2025",
+      "Related_Work": "",
+      "Bg": "white",
+      "Color": "black",
+      "Thumbnail": "Thumbnail_2025_InterPrint.png",
+      "Description": [
+        "<p>Inter–Print explores the evolving relationship between the web and print, highlighting experimental form-making, process-driven design, and the often-overlooked behind-the-scenes aspects of graphic design practice. Rather than showcasing finalized works, Inter–Print frames graphic design as an active, evolving discipline—one that prioritizes exploration, iteration, and redefinition.</p>",
+        "<p>At its core, Inter–Print is an inquiry into web and print publishing within graphic design. The exhibition examines how digital and physical formats intersect, influence one another, and open up new creative possibilities. Through collaboration and production, Inter–Print seeks to expand the definition of graphic design beyond surface aesthetics, inviting deeper engagement with the tools, technologies, and collective efforts that shape the field today.</p>",
+        "<p>More than a showcase of printed artifacts, Inter–Print cultivates an inclusive, community-driven space that highlights the collaborative and iterative nature of graphic design. By making behind-the-scenes moments visible, the exhibition invites viewers to reconsider the role of experimentation, process, and shared knowledge in shaping contemporary graphic design.</p>"
+      ],
+      "Description_Kr": [],
+      "Images": [
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_2.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_3.png\" style=\"width: 100%;\">\n</div>"
+      ],
+      "Images_Sub": [
+        "<div class=\"subview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2025_InterPrint_poster1.jpg\" width=\"1000\" height=\"1000\" style=\"width: 100%;\">\n</div>"
       ]
     },
     {
@@ -54,12 +80,12 @@
       "Category": "Digital, Website",
       "Year": "2024",
       "Related_Work": "",
-      "Bg": "black",
-      "Color": "white",
+      "Bg": "white",
+      "Color": "black",
       "Thumbnail": "Thumbnail_2024_ScrapWorld.png",
       "Description": [
-        "Hello everyone from all around the world! Though we are physically disconnected, the magic of the web brings us together here. In “Scrap the World,” we can even combine the landscapes of our cities to build a digitally constructed new village. Scan the QR code below and upload a photo of your city’s landscape. The world you scrap will be immediately stored in “Scrap the World.” ",
-        "Currently, the objects that are available to upload are building signs, trees, flowers, and streetlights, though I will keep updating to make more objects available. If no new item is uploaded, it may be because the items listed above weren’t recognized. Try adjusting the camera angle and giving it another shot! You'll have better recognition by photographing one object at a time."
+        "<p>Hello everyone from all around the world! Though we are physically disconnected, the magic of the web brings us together here. In “Scrap the World,” we can even combine the landscapes of our cities to build a digitally constructed new village. Scan the QR code below and upload a photo of your city’s landscape. The world you scrap will be immediately stored in “Scrap the World.”</p>",
+        "<p>Currently, the objects that are available to upload are building signs, trees, flowers, and streetlights, though I will keep updating to make more objects available. If no new item is uploaded, it may be because the items listed above weren’t recognized. Try adjusting the camera angle and giving it another shot! You'll have better recognition by photographing one object at a time.</p>"
       ],
       "Description_Kr": [],
       "Images": [
@@ -77,12 +103,12 @@
       "Color": "white",
       "Thumbnail": "Thumbnail_2024_RadioClub.png",
       "Description": [
-        "It’s truly wonderful that, across this vast expanse of Earth, you and I can come together in the same space and listen to the same music simultaneously. <button onclick=\"window.open('https://communalradio.club','_blank')\" class=\"font-description-btn\">–Communal Radio Club</button> is a space where visitors can listen to live radio stations. Clicking the blue jog dial in the middle of the screen will play a random radio station with an odd animation. ",
+        "<p>It’s truly wonderful that, across this vast expanse of Earth, you and I can come together in the same space and listen to the same music simultaneously. <button onclick=\"window.open('https://communalradio.club','_blank')\" class=\"font-description-btn\">–Communal Radio Club</button> is a space where visitors can listen to live radio stations. Clicking the blue jog dial in the middle of the screen will play a random radio station with an odd animation.</p>",
         "<img width=\"300\" height=\"616\" src=\"./img_main/Detail_2024_RadioClub_phone_1.gif\" style=\"width: 80%; display: block;\">",
-        "We live in a world where we listen to music of our tastes whenever we want. Through Spotify, YouTube, Apple Music, among others, we pick, play, and skip tracks at will. Music has truly become one of the most accessible forms of media from the evolution of technology.",
+        "<p>We live in a world where we listen to music of our tastes whenever we want. Through Spotify, YouTube, Apple Music, among others, we pick, play, and skip tracks at will. Music has truly become one of the most accessible forms of media from the evolution of technology.</p>",
         "<img width=\"300\" height=\"300\" src=\"./img_main/Detail_2024_RadioClub_favicon.gif\" style=\"width: 90%; display: block;\">",
-        "Yet, even in this world, radio keeps broadcasting 24/7, crossing borders. Turning on the radio in my small room, I imagine someone living on the other side of the Earth listening to the same music together. The sense of connection is truly exhilarating. In the Community Radio Club, you can leave your names on the listener list to mark your presence. Encountering a familiar name upon returning to the site will add an extra layer of excitement to the experience. ",
-        "This project emerged from the NPC Artist workshop led by <button onclick=\"window.open('https://johnprovencher.com','_blank')\" class=\"font-description-btn\">John Provenche</button> at the <button onclick=\"window.open('https://fruitful.school','_blank')\" class=\"font-description-btn\">Fruitful School</button>."
+        "<p>Yet, even in this world, radio keeps broadcasting 24/7, crossing borders. Turning on the radio in my small room, I imagine someone living on the other side of the Earth listening to the same music together. The sense of connection is truly exhilarating. In the Community Radio Club, you can leave your names on the listener list to mark your presence. Encountering a familiar name upon returning to the site will add an extra layer of excitement to the experience.</p>",
+        "<p>This project emerged from the NPC Artist workshop led by <button onclick=\"window.open('https://johnprovencher.com','_blank')\" class=\"font-description-btn\">John Provenche</button> at the <button onclick=\"window.open('https://fruitful.school','_blank')\" class=\"font-description-btn\">Fruitful School</button>.</p>"
       ],
       "Description_Kr": [],
       "Images": [
@@ -97,8 +123,8 @@
       "Category": "Book, Digital",
       "Year": "2023",
       "Related_Work": "",
-      "Bg": "white",
-      "Color": "black",
+      "Bg": "black",
+      "Color": "white",
       "Thumbnail": "Thumbnail_2023_FrozenIslandLive.png",
       "Description": [
         "This publication translates <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button> <button onclick=\"window.open('https://frozenisland.live','_blank')\" class=\"font-description-btn\">(–frozenisland.live)</button> into a physical form. As a gift from <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button>, a set of perforated, lick-and-stick stamps is presented on its cover.",
@@ -141,8 +167,8 @@
       "Category": "Typography, Book",
       "Year": "2020",
       "Related_Work": "",
-      "Bg": "white",
-      "Color": "black",
+      "Bg": "black",
+      "Color": "white",
       "Thumbnail": "Thumbnail_2020_iAm_Specimen.png",
       "Description": [
         "We are often deprived of the opportunity to define ourselves and who we are. As you are the master of your own life and destiny, you alone have the right to define yourself.",
@@ -182,8 +208,8 @@
       "Category": "Typography, Script",
       "Year": "2022",
       "Related_Work": "",
-      "Bg": "white",
-      "Color": "black",
+      "Bg": "black",
+      "Color": "white",
       "Thumbnail": "Thumbnail_2022_DotDotDot.png",
       "Description": [
         "“Dot Dot Dot” is a project that includes different forms of dots. It was developed through a series of simple practices. The first practice was conducted by using a circular ruler. I sprayed on the ruler and created an uppercase alphabet.",

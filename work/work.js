@@ -1,6 +1,7 @@
 let projectImageObserver = null;
 
 async function loadJson() {
+  // const data = await fetch("https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQ4Nbl_Ts97ieLuVrEEMuBz6XmlIefaRSWbdmhnTXRYSigh2aAhk3IaKIu7b8HiuaQYZ-6tcoVKDszBXP4FOTbUaM8a-UCXu7hDiYcj2ZZkah7q7mdd-26nGBZ7TpPbbWYRFtt-_DFzIa9dU9aYRkkKOX9CNamA3Q1Qd3MrMgVuS5512mI9FVxdMyAjOPXRZMjinf8calVUb5dxZ72sp2tf4hAOZ7GJL_JgA-UsCrMWY9x-yh0ZVwqll0cO2kP8szQS1bNZJOtNa8HeMQ-Xls1M2p66aw&lib=My2KGtrOoBALuBjhHiZrpperl11vINlR4")
   const data = await fetch("./work.json")
     .then(res => res.json());
 
@@ -21,31 +22,23 @@ async function loadJson() {
   filter.appendChild(showAllBtn);
 
 
-  Object.entries(data.Filter).forEach(([objectName, items]) => {
+  for (const group of ["Category", "Year"]) {
+    const items = data.Filter[group];
+    if (!items?.length) continue;
 
-    const list = document.createElement("div");
-    if (objectName === "Category") {
-      list.classList.add("filter-category");
-    }
-    if (objectName === "Year") {
-      list.classList.add("filter-year");
-    }
-    
-    // 🔥 Year일 때만 reverse
-    const sortedItems = (objectName === "Year")
-      ? [...items].reverse()
-      : items;
+    const divider = document.createElement("div");
+    divider.className = "menu-divider";
+    filter.appendChild(divider);
 
-    sortedItems.forEach(item => {
-
+    const sortedItems = group === "Year" ? [...items].reverse() : items;
+    for (const item of sortedItems) {
       const filterBtn = document.createElement("button");
+      filterBtn.className = group === "Year" ? "filter-year" : "filter-category";
       filterBtn.textContent = item;
-      filterBtn.setAttribute("onclick", `filterSender('${item}')`);
-      list.appendChild(filterBtn);
-    });
-
-    filter.appendChild(list);
-  });
+      filterBtn.setAttribute("onclick", `filterSender(${JSON.stringify(String(item))})`);
+      filter.appendChild(filterBtn);
+    }
+  }
 
   // -------------------------
   // PROJECTS 렌더링
@@ -83,10 +76,41 @@ async function loadJson() {
       ...categories,
       ...years
     );
+
     card.dataset.index = projectIndex;
     card.id = project.Identifier;
 
+    // .sub 요소 생성
+    const desc = document.createElement("div");
 
+    desc.classList.add(
+      "sub",
+      "filterReceiver",
+      ...categories,
+      ...years
+    );
+
+    desc.dataset.index = projectIndex;
+    const titleContainer = document.createElement("div");
+    titleContainer.classList.add("main-header");
+    // const subBlurContainer = document.createElement("div");
+    // subBlurContainer.classList.add("sub-blur");
+    // const subBgContainer = document.createElement("div");
+    // subBgContainer.classList.add("sub-bg");
+
+    desc.appendChild(titleContainer);
+    // desc.appendChild(subBlurContainer);
+    // desc.appendChild(subBgContainer);
+
+    const subImg = document.createElement("div");
+    subImg.classList.add("sub-images");
+    if (project.Images_Sub?.length) {
+      const track = document.createElement("div");
+      track.className = "sub-track";
+      track.setAttribute("aria-hidden", "true");
+      track.appendChild(subImg);
+      card.appendChild(track);
+    }
 
     // A~E 단일값들 출력
     Object.entries(project).forEach(([objectName, value]) => {
@@ -97,13 +121,29 @@ async function loadJson() {
       // TITLE
       // -------------------------
       if (objectName === "Title") {
-        const titleContainer = document.createElement("div");
-        titleContainer.classList.add("main-header");
         const title = document.createElement("h2");
         title.classList.add("header-title");
         title.textContent = value;
-        titleContainer.appendChild(title);
-        card.appendChild(titleContainer);
+
+        titleContainer.prepend(title);
+      }
+
+      // -------------------------
+      // YEAR
+      // -------------------------
+      if (objectName === "Year") {
+        const year = document.createElement("div");
+        year.classList.add("header-year");
+        year.textContent = value;
+
+        titleContainer.appendChild(year);
+      }
+
+      // -------------------------
+      // Images_Sub
+      // -------------------------
+      if (objectName === "Images_Sub") {
+        subImg.innerHTML = prepareLazyImages(value.join(""));
       }
 
       // -------------------------
@@ -116,52 +156,44 @@ async function loadJson() {
         card.appendChild(title);
       }
 
-      // // -------------------------
-      // // Bg
-      // // -------------------------
-      // if (objectName === "Bg") {
-      //   card.style.backgroundColor = value;
-      // }
+      // -------------------------
+      // Bg
+      // -------------------------
+      if (objectName === "Bg") {
+        card.dataset.bg = value;
+      }
 
-      // // -------------------------
-      // // Bg
-      // // -------------------------
-      // if (objectName === "Color") {
-      //   card.style.color = value;
-      // }
-
+      // -------------------------
+      // Color
+      // -------------------------
+      if (objectName === "Color") {
+        card.dataset.color = value;
+      }
 
       // -------------------------
       // DESCRIPTION (HTML 허용)
       // -------------------------
       if (objectName === "Description") {
+        const subDescription = document.createElement("div");
+        subDescription.classList.add("sub-description");
 
-        const categories = project.Category
-          .split(",")
-          .map(category =>
-            category.trim().replace(/\s+/g, "_")
-          );
+        subDescription.innerHTML = prepareLazyImages(value.join(""));
 
-        const years = project.Year
-          .split(",")
-          .map(year =>
-            `${year.trim()}`
-            // `Y${year.trim()}`
-          );
-
-        const desc = document.createElement("div");
-        desc.classList.add(
-          "sub",
-          "filterReceiver",
-          ...categories,
-          ...years
-        );
-        desc.dataset.index = projectIndex;
-        desc.innerHTML = prepareLazyImages(value.join(""));
-        // desc.style.color = project.Color;
-
-        descriptionCol.appendChild(desc);
+        desc.appendChild(subDescription);
       }
+
+      // if (objectName === "Description") {
+      //   const subDescription = document.createElement("div");
+      //   subDescription.classList.add("sub-description");
+
+      //   const subFilter = document.createElement("div");
+      //   subFilter.classList.add("sub-filter");
+
+      //   subFilter.innerHTML = prepareLazyImages(value.join(""));
+
+      //   subDescription.appendChild(subFilter);
+      //   desc.appendChild(subDescription);
+      // }
 
       // -------------------------
       // Thumbnail
@@ -244,6 +276,7 @@ async function loadJson() {
     });
 
     projects.appendChild(card);
+    descriptionCol.appendChild(desc);
   });
 
   initProjectImageObserver();
@@ -405,6 +438,33 @@ function parseHashParams() {
 }
 
 
+const subTrigger = 100;
+document.getElementById("projects-main").style.setProperty("--sub-trigger", subTrigger + "px");
+
+// All visible dividers share the current body background.
+function updateDividerColor() {
+  const background = getComputedStyle(document.body).backgroundColor;
+  const [red, green, blue] = background.match(/[0-9.]+/g).map(Number);
+  const brightness = 0.299 * red + 0.587 * green + 0.114 * blue;
+  document.body.style.setProperty("--divider-color", brightness < 128 ? "white" : "black");
+}
+
+updateDividerColor();
+let dividerFrame;
+function trackBodyBackground(event) {
+  if (event.target !== document.body || event.propertyName !== "background-color") return;
+  cancelAnimationFrame(dividerFrame);
+  function refresh() {
+    updateDividerColor();
+    dividerFrame = requestAnimationFrame(refresh);
+  }
+  if (event.type === "transitionstart") refresh();
+  else updateDividerColor();
+}
+for (const type of ["transitionstart", "transitionend", "transitioncancel"]) {
+  document.body.addEventListener(type, trackBodyBackground);
+}
+
 function updateActiveSub() {
 
   const mains = document.querySelectorAll(
@@ -418,15 +478,20 @@ function updateActiveSub() {
     sub.classList.remove("active");
   });
 
-  if (mains.length === 0) return;
+  const previousImage = document.querySelector(".sub-images.active");
+  if (mains.length === 0) {
+    previousImage?.classList.remove("active");
+    return;
+  }
 
   let activeIndex = 0;
 
   mains.forEach((main, index) => {
 
     const rect = main.getBoundingClientRect();
+    main.classList.toggle("at-top", rect.top <= 0);
 
-    if (rect.top <= 100) {
+    if (rect.top <= subTrigger) {
       activeIndex = index;
     }
 
@@ -434,13 +499,50 @@ function updateActiveSub() {
 
   const activeMain = mains[activeIndex];
 
+  const bgColor = activeMain.dataset.bg || "black";
+
+  // Background color
+  document.querySelectorAll(".sub-bg").forEach(el => {
+    el.style.backgroundColor = bgColor;
+  });
+
+  // Image invert
+  document.querySelectorAll(".sub-description img").forEach(img => {
+    img.style.filter = bgColor === "white"
+      ? "invert(1)"
+      : "invert(0)";
+  });
+
+  // Background color
+  // document.querySelectorAll(".sub-bg").forEach(el => {
+  //   el.style.backgroundColor = activeMain.dataset.bg || "black";
+  // });
+  // const projectsMain = document.querySelector("#projects-sub");
+  // projectsMain.style.backgroundColor = activeMain.dataset.bg || "black";
+  const bodyBackground = activeMain.dataset.bg || "black";
+  if (document.body.style.backgroundColor !== bodyBackground) {
+    document.body.style.backgroundColor = bodyBackground;
+    updateDividerColor();
+  }
+
+  // Description color
+  // document.querySelector("#projects-sub").style.setProperty(
+  //   "--description-color", activeMain.dataset.color || "black"
+  // );
+
   const targetIndex = activeMain.dataset.index;
 
   const targetSub = document.querySelector(
     `.sub[data-index="${targetIndex}"]`
   );
 
+  const image = activeMain.querySelector(".sub-images");
+  if (previousImage !== image) previousImage?.classList.remove("active");
   if (targetSub) {
+    if (image) {
+      image.classList.add("active");
+      loadImagesIn(image);
+    }
     targetSub.classList.add("active");
     loadImagesIn(targetSub);
   }

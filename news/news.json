@@ -17,6 +17,75 @@
   },
   "Projects": [
     {
+      "Identifier": "RisoLamp",
+      "Title": "Riso Lamp",
+      "Category": "Event",
+      "Year": "2026",
+      "Date": "2026.11.13-11.15",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_RisoLamp.png",
+      "Note": "Riso Lamps in 7 different colors will be available for sale at the BU GD table at @bostonartbookfair this week! These lamps are made from used Riso ink tubes, and each comes with a light bulb. Please come visit us! You’ll also find wonderful submissions from our students, staff, and faculty at our table!\n🩷💚🩵💛🧡❤️💜\nFriday, Nov 13, 7-10pm (Preview Party)\nSaturday, Nov 14, 12-6pm\nSunday, Nov 15, 12-5pm\n\nBCA Cyclorama, Boston Center for the Arts, 539 Tremont Street, Boston, MA 02116\nbostonartbookfair.com",
+      "Description": [
+        "<img src=\"./img_main/Main_2026_RisoLamp_1.png\" width=\"1080\" height=\"1350\" style=\"width: 100%; display: block;\">",
+        "<h2>Riso Lamp</h2>",
+        "Riso Lamps in 7 different colors will be available for sale at the BU GD table at @bostonartbookfair this week! These lamps are made from used Riso ink tubes, and each comes with a light bulb. Please come visit us! You’ll also find wonderful submissions from our students, staff, and faculty at our table!",
+        "🩷💚🩵💛🧡❤️💜",
+        "Friday, Nov 13, 7-10pm (Preview Party)",
+        "Saturday, Nov 14, 12-6pm",
+        "Sunday, Nov 15, 12-5pm",
+        "BCA Cyclorama, Boston Center for the Arts, 539 Tremont Street, Boston, MA 02116",
+        "bostonartbookfair.com",
+        "<img src=\"./img_main/Main_2026_RisoLamp_2.png\" width=\"1080\" height=\"1350\" style=\"width: 60%; display: block;\">",
+        "<img src=\"./img_main/Main_2026_RisoLamp_3.png\" width=\"1080\" height=\"1350\" style=\"width: 60%; display: block;\">"
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "Tender",
+      "Title": "Tender Infrastructure",
+      "Category": "Event, Talk",
+      "Year": "2026",
+      "Date": "2026.11.19",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_Tender.jpg",
+      "Note": "We are thrilled to announce the launch of PLATES Issue 3: Conditions of Migration at @triple_canopy on November 19. Join us for a conversation with the editors, designers, and contributors of PLATES 3, hosted by @relateddept and @page.bureau",
+      "Description": [
+        "<img src=\"./img_main/Main_2026_Tender_poster1.jpg\" width=\"2250\" height=\"3000\" style=\"width: 100%; display: block;\">",
+        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces."
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "ProcessingDay26",
+      "Title": "Processing Community Day",
+      "Category": "Event, Talk",
+      "Year": "2026",
+      "Date": "2026.11.1",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_Processing.jpg",
+      "Note": "12:30 · Workshop · Getting started with Dither · @lingd.ng · Meeting Room\n1:30 · Processing for Professionals · @cacheflowe · Atrium\n1:30 · Losslessly Visualizing 4D Fractals As Art · @marccdunand · Nagashima Room\n2:00 · Beyond Borders: Where Lines Become Bridges · @alim.db · Atrium\n\nSunday, November 1 · MIT Media Lab · free · RSVP, link in bio\n@processingorg @mitmedialab",
+      "Description": [],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
+      "Identifier": "BindtheAir",
+      "Title": "Open M Art Fair: Shenzhen",
+      "Category": "Event, Talk",
+      "Year": "2026",
+      "Date": "2025.11.13-11.16",
+      "Related_Work": "",
+      "Thumbnail": "Thumbnail_2026_BindtheAir.jpg",
+      "Note": "Bind the Air is currently on view at the Open M Art Fair in Shenzhen, organized by @abc_artbookinchina. abC Art Book Fair had grown into one of the largest art book fairs, but due to policy changes in China, it has not taken place since 2023. This month’s theme, “How We Meet Books Again?”, invites new ways of engaging with independent books, and Bind the Air presents a book collectively created on the web.",
+      "Description": [
+        "<img src=\"./img_main/Main_2026_BindtheAir_1.jpg\" width=\"1180\" height=\"1572\" style=\"width: 100%; display: block;\">"
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
       "Identifier": "JAB",
       "Title": "Jersey Art Book Fair",
       "Category": "Event",
@@ -27,9 +96,10 @@
       "Note": "I will present my ongoing work and some of previous projects at @inscript.tf on Oct 18th at 10:35 AM (ET). The topic will be Typing Presence. If you're interested, please join https://inscript.tf!",
       "Description": [
         "<img src=\"./img_main/Main_2026_JAB_1.jpeg\" width=\"2000\" height=\"1800\" style=\"width: 100%; display: block;\">",
-        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.",
-        "📅 Oct 16–20",
-        "🌏 Online. 30+ speakers over 5 days, 6 months of replay.",
+        "<h2>Jersey Art Book Fair ― May 3</h2>",
+        "<p>In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.</p>",
+        "📅 Oct 16–20<br>",
+        "🌏 Online. 30+ speakers over 5 days, 6 months of replay.<br>",
         "🎟 Tickets ($35) and additional info at: https://inscript.tf"
       ],
       "Note_Kr": [],

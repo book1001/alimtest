@@ -1,3 +1,12 @@
 :root {
+  --font-body: 'ABCArizona';
+  --font-variable-body: "SRFF" 22, "slnt" 0, "wdth" 100, "wght" 447;
+  --font-variable-body: "SRFF" 35, "slnt" 0, "wdth" 100, "wght" 322;
+  --font-size-body: 17px;
   --menu-h: 30px;
+  --body-col1: 110px;
+
+  --color-work: #00afff;
+  --color-news: #ff00ff;
+  --color-gifts: #00df35;
 }

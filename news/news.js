@@ -1,7 +1,60 @@
 let projectImageObserver = null;
 
+let isNavigating = false;
+let navigationToken = 0;
+
+// Keep the page's variable font settings while overriding the formatted axes.
+function applyNewsTypography(root) {
+  for (const el of root.querySelectorAll("b, i")) {
+    const settings = ["var(--font-variable-body)"];
+    if (el.closest("b")) settings.push('"wght" 700');
+    if (el.closest("i")) settings.push('"slnt" -14');
+    el.style.fontVariationSettings = settings.join(", ");
+  }
+}
+
+// Only allow inline formatting and safe links in the thumbnail and side label.
+function renderNewsText(root, value) {
+  const template = document.createElement("template");
+  template.innerHTML = Array.isArray(value) ? value.join("") : String(value ?? "");
+  for (const el of template.content.querySelectorAll("*")) {
+    if (!["B", "I", "S", "U", "A", "BR"].includes(el.tagName)) {
+      el.replaceWith(...el.childNodes);
+      continue;
+    }
+    const href = el.getAttribute("href")?.trim();
+    const newTab = el.getAttribute("target") === "_blank";
+    for (const attr of el.getAttributeNames()) el.removeAttribute(attr);
+    if (el.tagName !== "A") continue;
+    if (!href || !/^(?:https?:\/\/|mailto:|tel:|#|\/|\.\.?\/)/i.test(href)) {
+      el.replaceWith(...el.childNodes);
+      continue;
+    }
+    el.setAttribute("href", href);
+    if (newTab) {
+      el.target = "_blank";
+      el.rel = "noopener noreferrer";
+    }
+    el.style.pointerEvents = "auto";
+  }
+  root.replaceChildren(template.content);
+  applyNewsTypography(root);
+}
+
+// Keep existing markup intact and wrap each plain-text entry separately.
+function formatNewsDescription(value) {
+  const entries = Array.isArray(value) ? value : [value];
+  return entries.map(entry => {
+    const text = String(entry ?? "");
+    if (!text.trim()) return "";
+    if (/<\/?[a-z][\w:-]*(?:\s[^>]*)?\/?>|<!--/i.test(text)) return text;
+    return "<p>" + text + "</p>";
+  }).join("");
+}
+
 async function loadJson() {
-  const data = await fetch("./news.json")
+  const data = await fetch("https://script.google.com/macros/s/AKfycby04woy82w_i5T_rgdKLYGDMVGM_HUEzq7LHA0hdnqv9XNM_3ejOGU2s72Z-_aEOOy3eA/exec")
+  // const data = await fetch("./news.json")
     .then(res => res.json());
 
   // -------------------------
@@ -21,43 +74,32 @@ async function loadJson() {
   filter.appendChild(showAllBtn);
 
 
-  Object.entries(data.Filter).forEach(([objectName, items]) => {
+  for (const group of ["Category", "Year"]) {
+    const items = data.Filter[group];
+    if (!items?.length) continue;
 
-    const list = document.createElement("div");
-    if (objectName === "Category") {
-      list.classList.add("filter-category");
-    }
-    if (objectName === "Year") {
-      list.classList.add("filter-year");
-    }
-    
-    // 🔥 Year일 때만 reverse
-    const sortedItems = (objectName === "Year")
-      ? [...items].reverse()
-      : items;
+    const divider = document.createElement("div");
+    divider.className = "menu-divider";
+    filter.appendChild(divider);
 
-    sortedItems.forEach(item => {
-
+    const sortedItems = group === "Year" ? [...items].reverse() : items;
+    for (const item of sortedItems) {
       const filterBtn = document.createElement("button");
+      filterBtn.className = group === "Year" ? "filter-year" : "filter-category";
       filterBtn.textContent = item;
-      filterBtn.setAttribute("onclick", `filterSender('${item}')`);
-      list.appendChild(filterBtn);
-    });
-
-    filter.appendChild(list);
-  });
+      filterBtn.setAttribute("onclick", `filterSender(${JSON.stringify(String(item))})`);
+      filter.appendChild(filterBtn);
+    }
+  }
 
   // -------------------------
   // PROJECTS 렌더링
   // -------------------------
-  const projects = document.querySelector("#projects-main");
-  projects.innerHTML = "";
+  const newsMain = document.querySelector("#news-main");
+  newsMain.innerHTML = "";
 
-  const descriptionCol = document.querySelector("#projects-sub");
-  descriptionCol.innerHTML = "";
-
-  const thumbnailCol = document.querySelector("#c-thumbnails");
-  thumbnailCol.innerHTML = "";
+  const newsBlocks = document.querySelector("#news-blocks");
+  newsBlocks.innerHTML = "";
 
   data.Projects.forEach((project, projectIndex) => {
 
@@ -83,7 +125,15 @@ async function loadJson() {
       ...years
     );
     card.dataset.index = projectIndex;
+    card.dataset.sideLabel = [project.Title, project.Date].filter(Boolean).join(" — ");
     card.id = project.Identifier;
+
+    const descriptionHTML = formatNewsDescription(project.Description)
+      + formatNewsDescription(project.Description_Kr);
+    if (descriptionHTML) {
+      card.innerHTML = prepareLazyImages(descriptionHTML);
+      applyNewsTypography(card);
+    }
 
 
 
@@ -92,98 +142,11 @@ async function loadJson() {
 
       if (!value || value.toString().trim() === "") return;
 
-      // // -------------------------
-      // // TITLE
-      // // -------------------------
-      // if (objectName === "Title") {
-      //   const titleContainer = document.createElement("div");
-      //   titleContainer.classList.add("main-header");
-      //   const title = document.createElement("p");
-      //   title.classList.add("header-title");
-      //   title.textContent = value;
-      //   titleContainer.appendChild(title);
-      //   // card.appendChild(titleContainer);
-      //   thumbnailCol.appendChild(titleContainer);
-      // }
-
-      // // -------------------------
-      // // Note
-      // // -------------------------
-      // if (objectName === "Note") {
-      //   const titleContainer = document.createElement("div");
-      //   titleContainer.classList.add("main-header");
-      //   const title = document.createElement("p");
-      //   title.classList.add("header-title");
-      //   title.textContent = value;
-      //   titleContainer.appendChild(title);
-      //   // card.appendChild(titleContainer);
-      //   thumbnailCol.appendChild(titleContainer);
-      // }
-
-      // -------------------------
-      // Images
-      // -------------------------
-      // if (objectName === "Images") {
-      //   const title = document.createElement("div");
-      //   title.classList.add("main-images");
-      //   title.innerHTML = prepareLazyImages(value.join(""));
-      //   card.appendChild(title);
-      // }
-
-      // // -------------------------
-      // // Bg
-      // // -------------------------
-      // if (objectName === "Bg") {
-      //   card.style.backgroundColor = value;
-      // }
-
-      // // -------------------------
-      // // Bg
-      // // -------------------------
-      // if (objectName === "Color") {
-      //   card.style.color = value;
-      // }
-
-
-      // -------------------------
-      // DESCRIPTION (HTML 허용)
-      // -------------------------
-      if (objectName === "Description") {
-
-        const categories = project.Category
-          .split(",")
-          .map(category =>
-            category.trim().replace(/\s+/g, "_")
-          );
-
-        const years = project.Year
-          .split(",")
-          .map(year =>
-            `${year.trim()}`
-            // `Y${year.trim()}`
-          );
-
-        const desc = document.createElement("div");
-        desc.classList.add(
-          "sub",
-          "filterReceiver",
-          ...categories,
-          ...years
-        );
-        desc.dataset.index = projectIndex;
-        desc.innerHTML = prepareLazyImages(value.join(""));
-        // desc.style.color = project.Color;
-
-        descriptionCol.appendChild(desc);
-      }
-
       // -------------------------
       // Thumbnail
       // -------------------------
       if (objectName === "Thumbnail") {
-
         const categoryList = document.createElement("div");
-
 
 
         // -------------------------
@@ -192,80 +155,120 @@ async function loadJson() {
         const atag = document.createElement("a");
         atag.href = "#" + project.Identifier;
 
-        atag.addEventListener("click", (e) => {
+        if (descriptionHTML) {
+          categoryList.style.cursor = "pointer";
+        }
+
+        categoryList.addEventListener("click", (e) => {
+          const link = e.target.closest("a");
+          // Keep inline links and modified link clicks native.
+          if (e.defaultPrevented || (link && link !== atag)) return;
+          if (link && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
           e.preventDefault();
 
-          const url = new URL(window.location);
+          const target = document.getElementById(project.Identifier);
 
+          if (!target) return;
+
+          const url = new URL(window.location);
           const currentFilter = localStorage.getItem("activeFilter") || "all";
 
-          let hash = "";
+          if (currentFilter !== "all") {
 
-          // filter가 있을 때만 추가
-          if (currentFilter && currentFilter !== "all") {
-            hash += `filter=${currentFilter}&`;
+            const params = new URLSearchParams();
+
+            params.set("filter", currentFilter);
+            params.set("id", project.Identifier);
+
+            url.hash = params.toString();
+
+          } else {
+
+            url.hash = project.Identifier;
+
           }
-          // id는 항상 마지막
-          // hash += `id=${project.Identifier}`;
-          hash += `${project.Identifier}`;
-          url.hash = hash;
 
           history.pushState(null, "", url);
 
-          document.querySelector("#c-thumbnails").classList.add("active");
-          document.querySelector("#c-projects").classList.add("active");
+          openProject(project.Identifier);
 
-          const target = document.querySelector("#" + project.Identifier);
-
-          loadImagesIn(target);
-
-          const container = document.querySelector("#projects-main");
-
-          container.scrollTo({
-            top: target.offsetTop,
-            behavior: "smooth"
-          });
-
-          updateActiveSub();
         });
 
 
+
         const img = document.createElement("img");
-        img.classList.add("thumbnail-img");
+        img.classList.add("block-img");
         img.src = "./img_thumbnail/" + value;
 
         atag.appendChild(img);
         categoryList.appendChild(atag);
         
+
         // -------------------------
         // Title
         // -------------------------
         if (project.Title) {
-          const titleContainer = document.createElement("div");
-          titleContainer.classList.add("main-header");
+          const blcokHeader = document.createElement("div");
+          blcokHeader.classList.add("block-header");
 
           const title = document.createElement("p");
           title.classList.add("header-title");
-          title.textContent = project.Title;
+          renderNewsText(title, project.Title);
 
-          titleContainer.appendChild(title);
-          categoryList.appendChild(titleContainer);
+          if (descriptionHTML) {
+            const icon = document.createElement("span");
+            icon.classList.add("material-symbols-outlined");
+            icon.textContent = "arrow_forward";
+
+            title.appendChild(icon);
+
+            title.classList.add("clickable");
+          }
+
+          blcokHeader.appendChild(title);
+          categoryList.appendChild(blcokHeader);
         }
 
+        // -------------------------
+        // Date
+        // -------------------------
+        if (project.Date) {
+          const blockDate = document.createElement("div");
+          blockDate.classList.add("block-date");
+
+          const date = document.createElement("h5");
+          // date.classList.add("header-title");
+          renderNewsText(date, project.Date);
+
+          blockDate.appendChild(date);
+          categoryList.appendChild(blockDate);
+        }
+
+        // Location
+        const locations = [project.Location].flat().filter(value => String(value ?? "").trim());
+        if (locations.length) {
+          const blockLocation = document.createElement("div");
+          blockLocation.className = "block-location";
+          const place = document.createElement("p");
+          // place.className = "header-title";
+          renderNewsText(place, locations.join("<br>"));
+          blockLocation.appendChild(place);
+          categoryList.appendChild(blockLocation);
+        }
 
         // -------------------------
         // Note
         // -------------------------
         if (project.Note) {
-          const noteContainer = document.createElement("div");
-          noteContainer.classList.add("main-note");
+          const blockNote = document.createElement("div");
+          blockNote.classList.add("block-note");
 
           const note = document.createElement("p");
-          note.classList.add("header-title");
-          note.textContent = project.Note;
+          // note.classList.add("header-title");
+          renderNewsText(note, project.Note);
 
-          noteContainer.appendChild(note);
-          categoryList.appendChild(noteContainer);
+          blockNote.appendChild(note);
+          categoryList.appendChild(blockNote);
         }
 
 
@@ -284,18 +287,24 @@ async function loadJson() {
           );
 
         categoryList.classList.add(
-          "thumbnail",
+          "block",
           "filterReceiver",
           ...categories,
           ...years
         );
   
-        thumbnailCol.appendChild(categoryList);
+        categoryList.dataset.index = projectIndex;
+        categoryList.dataset.identifier = project.Identifier;
+
+        newsBlocks.appendChild(categoryList);
       }
 
     });
 
-    projects.appendChild(card);
+    if (descriptionHTML) {
+      newsMain.appendChild(card);
+    }
+    // newsMain.appendChild(card);
   });
 
   initProjectImageObserver();
@@ -307,8 +316,50 @@ async function loadJson() {
 
 loadJson().then(() => {
 
-  const projectsMain = document.querySelector("#projects-main");
-  projectsMain.addEventListener("scroll", updateActiveSub);
+  const newsMain = document.querySelector("#news-main");
+  newsMain.addEventListener("scroll", updateActiveSub);
+
+  const cards = [...newsMain.querySelectorAll(".main")];
+  // Blend against the full page, outside the fixed project column.
+  const dividers = cards.map(card => {
+    const line = document.createElement("div");
+    line.className = "news-divider";
+    line.setAttribute("aria-hidden", "true");
+    // Keep the pink text outside the divider's difference blend.
+    const label = document.createElement("div");
+    label.className = "news-side-label";
+    renderNewsText(label, card.dataset.sideLabel);
+    document.body.appendChild(line);
+    card.appendChild(label);
+    return { line, label };
+  });
+
+  function updateDividers() {
+    const bounds = cards.map(card => card.getBoundingClientRect());
+    // const heights = dividers.map(({ label }) => label.offsetHeight);
+    dividers.forEach(({ line, label }, index) => {
+      const rect = bounds[index];
+      const top = Math.round(rect.top);
+      const position = top > 0 && top < window.innerHeight ? top + "px" : "-1px";
+      if (line.style.getPropertyValue("--news-top") !== position) {
+        line.style.setProperty("--news-top", position);
+      }
+      // CSS adds 1px below the divider. Pin the label until the card pushes it up.
+      // const stickyTop = Math.min(Math.max(top + 1, 0), rect.bottom - heights[index]);
+      // const labelTop = (stickyTop - 1) + "px";
+      const labelTop = top + "px";
+      if (label.style.getPropertyValue("--news-top") !== labelTop) {
+        label.style.setProperty("--news-top", labelTop);
+      }
+    });
+  }
+
+  newsMain.addEventListener("scroll", updateDividers, { passive: true });
+  const dividerObserver = new ResizeObserver(updateDividers);
+  dividerObserver.observe(newsMain);
+  cards.forEach(card => dividerObserver.observe(card));
+  // dividers.forEach(({ label }) => dividerObserver.observe(label));
+  updateDividers();
 
   updateActiveSub();
 
@@ -337,7 +388,7 @@ function prepareLazyImages(html) {
 
 function initProjectImageObserver() {
 
-  const container = document.querySelector("#projects-main");
+  const newsMain = document.querySelector("#news-main");
 
   if (!window.IntersectionObserver) {
     document.querySelectorAll(".main-images").forEach(loadImagesIn);
@@ -356,7 +407,7 @@ function initProjectImageObserver() {
       projectImageObserver.unobserve(entry.target);
     });
   }, {
-    root: container,
+    root: newsMain,
     rootMargin: "800px 0px"
   });
 
@@ -370,11 +421,11 @@ function initProjectImageObserver() {
   });
 }
 
-function loadImagesIn(container) {
+function loadImagesIn(newsMain) {
 
-  if (!container) return;
+  if (!newsMain) return;
 
-  container.querySelectorAll("img[data-src]").forEach(img => {
+  newsMain.querySelectorAll("img[data-src]").forEach(img => {
     img.src = img.dataset.src;
     img.removeAttribute("data-src");
   });
@@ -383,6 +434,9 @@ function loadImagesIn(container) {
 
 function filterSender(filterName) {
 
+  navigationToken++;
+  isNavigating = false;
+  
   localStorage.setItem("activeFilter", filterName);
 
   const url = new URL(window.location);
@@ -459,48 +513,232 @@ function parseHashParams() {
 
 function updateActiveSub() {
 
-  const mains = document.querySelectorAll(
-    ".main:not([style*='display: none'])"
-  );
+  // 클릭으로 이동 중일 때는 active 변경 금지
+  if (isNavigating) return;
 
-  const subs = document.querySelectorAll(".sub");
+  const newsMain = document.querySelector("#news-main");
 
-  // 전부 숨김
-  subs.forEach(sub => {
-    sub.classList.remove("active");
-  });
+  const mains = [...newsMain.querySelectorAll(".main")]
+    .filter(main => main.getClientRects().length > 0);
 
-  if (mains.length === 0) return;
+  if (mains.length === 0) {
+    setActiveProject(null);
+    return;
+  }
 
-  let activeIndex = 0;
+  const newsMainTop = newsMain.getBoundingClientRect().top;
 
-  mains.forEach((main, index) => {
+  let activeMain = mains[0];
+
+  mains.forEach(main => {
 
     const rect = main.getBoundingClientRect();
 
-    if (rect.top <= 100) {
-      activeIndex = index;
+    if (rect.top <= newsMainTop + 5) {
+      activeMain = main;
     }
 
   });
 
-  const activeMain = mains[activeIndex];
-
-  const targetIndex = activeMain.dataset.index;
-
-  const targetSub = document.querySelector(
-    `.sub[data-index="${targetIndex}"]`
-  );
-
-  if (targetSub) {
-    targetSub.classList.add("active");
-    loadImagesIn(targetSub);
-  }
+  setActiveProject(activeMain.id);
 
 }
 
+// function updateActiveSub() {
+
+//   const mains = document.querySelectorAll(
+//     ".main:not([style*='display: none'])"
+//   );
+
+//   const subs = document.querySelectorAll(".sub");
+//   const thumbnails = document.querySelectorAll(".thumbnail");
+
+//   // 기존 active 제거
+//   subs.forEach(sub => {
+//     sub.classList.remove("active");
+//   });
+
+//   thumbnails.forEach(thumbnail => {
+//     thumbnail.classList.remove("active");
+//   });
+
+//   if (mains.length === 0) return;
+
+//   let activeIndex = 0;
+
+//   mains.forEach((main, index) => {
+
+//     const rect = main.getBoundingClientRect();
+
+//     if (rect.top <= 100) {
+//       activeIndex = index;
+//     }
+
+//   });
+
+//   const activeMain = mains[activeIndex];
+//   const targetIndex = activeMain.dataset.index;
+
+//   const targetSub = document.querySelector(
+//     `.sub[data-index="${targetIndex}"]`
+//   );
+
+//   if (targetSub) {
+//     targetSub.classList.add("active");
+//     loadImagesIn(targetSub);
+//   }
+
+//   // 현재 main에 해당하는 thumbnail 활성화
+//   const targetThumbnail = document.querySelector(
+//     `.thumbnail[data-index="${targetIndex}"]`
+//   );
+
+//   if (targetThumbnail) {
+//     targetThumbnail.classList.add("active");
+//   }
+
+// }
+
+// function updateActiveSub() {
+
+//   const mains = document.querySelectorAll(
+//     ".main:not([style*='display: none'])"
+//   );
+
+//   const subs = document.querySelectorAll(".sub");
+
+//   // 전부 숨김
+//   subs.forEach(sub => {
+//     sub.classList.remove("active");
+//   });
+
+//   if (mains.length === 0) return;
+
+//   let activeIndex = 0;
+
+//   mains.forEach((main, index) => {
+
+//     const rect = main.getBoundingClientRect();
+
+//     if (rect.top <= 100) {
+//       activeIndex = index;
+//     }
+
+//   });
+
+//   const activeMain = mains[activeIndex];
+
+//   const targetIndex = activeMain.dataset.index;
+
+//   const targetSub = document.querySelector(
+//     `.sub[data-index="${targetIndex}"]`
+//   );
+
+//   if (targetSub) {
+//     targetSub.classList.add("active");
+//     loadImagesIn(targetSub);
+//   }
+
+// }
+
+
+async function openProject(identifier, behavior = "smooth") {
+
+  const newsMain = document.querySelector("#news-main");
+  const target = document.getElementById(identifier);
+
+  if (!target || !newsMain.contains(target)) return;
+  if (target.getClientRects().length === 0) return;
+
+  const token = ++navigationToken;
+
+  isNavigating = true;
+
+  document.querySelector("#news-blocks").classList.add("active");
+  document.querySelector("#news-main").classList.add("active");
+
+  // 클릭한 프로젝트를 즉시 활성화
+  setActiveProject(identifier);
+
+  // 이동할 프로젝트 이전의 이미지까지 로딩
+  const mains = newsMain.querySelectorAll(".main");
+  const images = [];
+
+  for (const main of mains) {
+
+    if (main.getClientRects().length === 0) continue;
+
+    loadImagesIn(main);
+
+    images.push(...main.querySelectorAll("img"));
+
+    if (main === target) break;
+  }
+
+  // 이미지 크기가 확정될 때까지 대기
+  await Promise.allSettled(
+    images.map(img => img.decode())
+  );
+
+  // 다른 프로젝트를 클릭했다면 이전 이동 취소
+  if (token !== navigationToken) return;
+
+  const top =
+    newsMain.scrollTop +
+    target.getBoundingClientRect().top -
+    newsMain.getBoundingClientRect().top -
+    newsMain.clientTop;
+
+  newsMain.scrollTo({
+    top: top,
+    behavior: behavior
+  });
+
+  // 스크롤이 완료될 때까지 active 상태 유지
+  let previousTop = newsMain.scrollTop;
+  let stableFrames = 0;
+
+  function checkScroll() {
+
+    if (token !== navigationToken) return;
+
+    const currentTop = newsMain.scrollTop;
+
+    if (Math.abs(currentTop - previousTop) < 0.5) {
+      stableFrames++;
+    } else {
+      stableFrames = 0;
+    }
+
+    previousTop = currentTop;
+
+    if (stableFrames >= 10) {
+      isNavigating = false;
+      setActiveProject(identifier);
+      return;
+    }
+
+    requestAnimationFrame(checkScroll);
+  }
+
+  requestAnimationFrame(checkScroll);
+}
+
+function setActiveProject(identifier) {
+
+  document.querySelectorAll(".block").forEach(block => {
+
+    block.classList.toggle(
+      "active",
+      block.dataset.identifier === identifier
+    );
+
+  });
+
+}
 
 function goToHash() {
+
   const { filter, id } = parseHashParams();
 
   const activeFilter =
@@ -510,21 +748,6 @@ function goToHash() {
 
   if (!id) return;
 
-  const target = document.getElementById(id);
-  if (!target) return;
+  openProject(id, "instant");
 
-  document.querySelector("#c-thumbnails").classList.add("active");
-  document.querySelector("#c-projects").classList.add("active");
-
-  loadImagesIn(target);
-
-  requestAnimationFrame(() => {
-    document.querySelector("#projects-main")
-      .scrollTo({
-        top: target.offsetTop,
-        behavior: "auto"
-      });
-  });
-
-  updateActiveSub();
 }

@@ -1,116 +1,243 @@
 {
+  "Bio": [
+    {
+      "Bio": "Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.\nBy embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.",
+      "Bio_Kr": "",
+      "Contact": "<a href=\"https://www.instagram.com/alim.db\" target=\"_blank\">Instagram: @alim.db</a><br><a href=\"mailto:book1001.db@gmail.com\" target=\"_blank\">book1001.db@gmail.com</a>",
+      "Info": "<h5 class=\"related-work\">Ⓦ—Link to related work</h5><h5 class=\"related-news\">Ⓝ—Link to related news</h5><h5 class=\"related-gifts\">Ⓖ—Link to related gifts</h5>"
+    }
+  ],
   "Teaching": [
     {
-      "Semeter": "2026 Spring",
+      "Year": 2026,
+      "Semeter": "Fall",
+      "Title": "CFA AR 881 Graduate Graphic Design 1",
+      "Location": "Boston University, MA, US",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Semeter": "Fall",
+      "Title": "CFA AR 385 Sophomore Typography 1",
+      "Location": "Boston University, MA, US",
+      "Website": "type2f.gardeninthe.net",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Semeter": "Fall",
+      "Title": "CFA AR 577 Editorial Publication",
+      "Location": "Boston University, MA, US",
+      "Website": "book.gardeninthe.net",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Semeter": "Spring",
       "Title": "CFA AR 484 Senior Graphic Design Studio (Thesis)",
       "Location": "Boston University, MA, US",
       "Website": "26s.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2026 Spring",
+      "Year": 2026,
+      "Semeter": "Spring",
       "Title": "CFA AR 589 Interactive Design",
       "Location": "Boston University, MA, US",
       "Website": "inter.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Fall",
+      "Year": 2025,
+      "Semeter": "Fall",
       "Title": "CFA AR 883 Graduate Graphic Design 2 (Thesis I)",
       "Location": "Boston University, MA, US",
       "Website": "25f.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Fall",
+      "Year": 2025,
+      "Semeter": "Fall",
       "Title": "CFA AR 535 Z Software Lab",
       "Location": "Boston University, MA, US",
       "Website": "soft.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Spring",
+      "Year": 2025,
+      "Semeter": "Spring",
       "Title": "CFA AR 484 Senior Graphic Design",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Spring",
+      "Year": 2025,
+      "Semeter": "Spring",
       "Title": "CFA AR 497 Junior Type: Motion + Interactivity",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Spring",
+      "Year": 2025,
+      "Semeter": "Spring",
       "Title": "CFA AR 589 Interactive Design",
       "Location": "Boston University, MA, US",
       "Website": "inter.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2025 Spring",
+      "Year": 2025,
+      "Semeter": "Spring",
       "Title": "CFA AR 576 Motion Graphics",
       "Location": "Boston University, MA, US",
       "Website": "mov.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Fall",
+      "Year": 2024,
+      "Semeter": "Fall",
       "Title": "CFA AR 483 Senior Graphic Design: Collaboration",
       "Location": "Boston University, MA, US",
       "Website": "24f.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Fall",
+      "Year": 2024,
+      "Semeter": "Fall",
       "Title": "CFA AR 535 Z Software Lab",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Spring",
+      "Year": 2024,
+      "Semeter": "Spring",
       "Title": "CFA AR 226 Sophomore Graphic Design: Form, Communication",
       "Location": "Boston University, MA, US",
       "Website": "24s.gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Spring",
+      "Year": 2024,
+      "Semeter": "Spring",
       "Title": "NMSE 8965-106 Collaborative Study: UI/UX Design",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Spring",
+      "Year": 2024,
+      "Semeter": "Spring",
       "Title": "ARD 318-01 Graphic Design for The Web",
       "Location": "Assumption University, MA, US",
       "Website": "",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2024 Winter",
+      "Year": 2024,
+      "Semeter": "Winter",
       "Title": "CTC 1000-103 Introduction to Computation: Platform 9¾",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "platform934.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2023 Fall",
+      "Year": 2023,
+      "Semeter": "Fall",
       "Title": "CFA AR 381 Junior Graphic Design: Audience, Authorship",
       "Location": "Boston University, MA, US",
       "Website": "gardeninthe.net",
-      "Related_Work": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
-      "Semeter": "2023 Winter",
+      "Year": 2023,
+      "Semeter": "Winter",
       "Title": "DM-1563 ✕ GRAPH-1563 Tools Upside Down",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "toolsupsidedown.com",
-      "Related_Work": "<a href=\"../work/#TUD\" target=\"_blank\">\n<img src=\"/1_img_thumbnail/Thumbnail_2023_TUD.png\">\n</a>"
+      "Thumbnail": "../work/img_thumbnail/Thumbnail_2023_TUD.png",
+      "More": "<figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure>",
+      "Related_Work": [
+        "#TUD",
+        "#InterPrint"
+      ],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ],
   "Workshops": [
@@ -119,72 +246,99 @@
       "Title": "Multiple Formats Creative Coding Workshop: We Are Multiple Stars!",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2025,
       "Title": "Creative Coding Workshop",
       "Location": "University of Georgia, GA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2025,
       "Title": "Virtual Space Building Workshop",
       "Location": "University of Georgia, GA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2024,
       "Title": "Portfolio Making Workshop ",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2024,
       "Title": "Interactive Variable Font Workshop",
       "Location": "Otis, CA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Web Programming Workshop",
       "Location": "MassArt, MA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Searching for New Landscapes",
       "Location": "Sejong University, Seoul, KR",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2022,
       "Title": "AR Typography Workshop",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2022,
       "Title": "2022 RISD Code Lab AR Poster Workshop",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ],
   "Speaking": [
@@ -193,72 +347,99 @@
       "Title": "Screen Typography XYZ",
       "Location": "Korean Society of Typography, Seoul, KR",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2024,
       "Title": "Searching for New Landscapes",
       "Location": "Parsons School of Design, NY, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2024,
       "Title": "Typing Presence",
       "Location": "Inscript Collective",
       "Website": "inscript.tf/2024",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Searching for New Landscapes",
       "Location": "School for Poetic Computation: SFPC, NY, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "NewOne Talks Vol.15",
       "Location": "NewOne Talks, Beijing, CN",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "<figure><img src=\"../news/img_thumbnail/Thumbnail_2023_NewOneTalk.png\"></figure>",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Motion Graphics",
       "Location": "Parsons School of Design, NY, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Multiple Formats: Contemporary Art Book Symposium and Art Book Fair",
       "Location": "Boston University, MA, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2023,
       "Title": "Searching for New Landscapes",
       "Location": "Sejong University, Seoul, KR",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2017,
       "Title": "Mobile UX Design",
       "Location": "Sejong University, Seoul, KR",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ],
   "Performances": [
@@ -267,16 +448,34 @@
       "Title": "Experiments in Networked Performance",
       "Location": "School for Poetic Computation: SFPC, NY, US",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2015,
       "Title": "Barcode Band Performance",
       "Location": "IIFF: International Intangible Heritage Film Festival: National Intangible Heritage Center, Jeollabuk-do, KR",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    }
+  ],
+  "Jury": [
+    {
+      "Year": 2026,
+      "Title": "A'Design Award & Competition — Grad Award Jury Progessional Member",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "<figure><img src=\"../news/img_thumbnail/Thumbnail_2026_Adesign.png\"></figure>",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ],
   "Awards": [
@@ -285,202 +484,391 @@
       "Title": "KSDS Tangshan International Invitational Exhibition Special Prize",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2021,
       "Title": "TDC 67 Communication Design Competition",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2013,
       "Title": "Adobe Design Achievement Awards: Print Communications",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2013,
       "Title": "Adobe Design Achievement Awards: Print Communications",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2013,
       "Title": "iF Concept Design Award",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Vimeo Staff Picks",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Adobe Design Achievement Awards: Print Communications",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Adobe Design Achievement Awards: Live Action",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2010,
       "Title": "Reddot Design Award Winner",
       "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ],
   "Featured_Media": [
     {
+      "Year": 2026,
+      "Title": "Another Graphic",
+      "Website": "anothergraphic.org/halim-lee",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [
+        "#Drops"
+      ],
+      "Related_News": [],
+      "Related_Gifts": [
+        "#Drops"
+      ]
+    },
+    {
+      "Year": 2026,
+      "Title": "Slanted Magazine #48 — Seoul",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Title": "PLATES Magazine #3 — Conditions of Migration",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "<figure><img src=\"../news/img_thumbnail/Thumbnail_2026_Tender.jpg\"></figure><figure><img src=\"../news/img_main/Main_2026_Tender_poster1.jpg\"></figure>",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Title": "KLab",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [
+        "#Drops"
+      ],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Title": "Rewart Studio",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [
+        "#Drops"
+      ],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2026,
+      "Title": "Contemporary Type",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [
+        "#Drops"
+      ],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2025,
+      "Title": "VoyageLA",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2025,
+      "Title": "CanvasRebel Magazine",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2024,
+      "Title": "Shoutout LA",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2024,
+      "Title": "Contemporary Type",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2024,
+      "Title": "Inscript.tf",
+      "Website": "inscript.tf/2024",
+      "Thumbnail": "",
+      "More": "<figure><img src=\"../news/img_thumbnail/Thumbnail_2023_Inscrpit.png\"></figure>",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
+      "Year": 2024,
+      "Title": "It's Nice That",
+      "Website": "",
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
+    },
+    {
       "Year": 2022,
       "Title": "Design Magazine CA 262: Digital Artwork & NFT",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2015,
       "Title": "S+V+M",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2014,
       "Title": "Logograma: logo design for dynamic identities",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2014,
       "Title": "VJs TV",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "eYeka Global",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "OFF magazine",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Curious Brain",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Design boom",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "CeCi magazine",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Naver TVcast",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2012,
       "Title": "Discovery Channel: Outrageous Acts of Science",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2011,
       "Title": "Tuvie",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2011,
       "Title": "Trendhunter",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2011,
       "Title": "Yanco Design",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2009,
       "Title": "Maeil Business Newspaper",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     },
     {
       "Year": 2009,
       "Title": "Design Jungle",
-      "Work": "",
       "Website": "",
-      "Related_Work": "",
-      "Image": ""
+      "Thumbnail": "",
+      "More": "",
+      "Related_Work": [],
+      "Related_News": [],
+      "Related_Gifts": []
     }
   ]
 }

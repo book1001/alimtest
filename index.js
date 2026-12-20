@@ -19,31 +19,23 @@ async function loadJson() {
   filter.appendChild(showAllBtn);
 
 
-  Object.entries(data.Filter).forEach(([objectName, items]) => {
+  for (const group of ["Category", "Year"]) {
+    const items = data.Filter[group];
+    if (!items?.length) continue;
 
-    const list = document.createElement("div");
-    if (objectName === "Category") {
-      list.classList.add("filter-category");
-    }
-    if (objectName === "Year") {
-      list.classList.add("filter-year");
-    }
-    
-    // 🔥 Year일 때만 reverse
-    const sortedItems = (objectName === "Year")
-      ? [...items].reverse()
-      : items;
+    const divider = document.createElement("div");
+    divider.className = "menu-divider";
+    filter.appendChild(divider);
 
-    sortedItems.forEach(item => {
-
+    const sortedItems = group === "Year" ? [...items].reverse() : items;
+    for (const item of sortedItems) {
       const filterBtn = document.createElement("button");
+      filterBtn.className = group === "Year" ? "filter-year" : "filter-category";
       filterBtn.textContent = item;
-      filterBtn.setAttribute("onclick", `filterSender('${item}')`);
-      list.appendChild(filterBtn);
-    });
-
-    filter.appendChild(list);
-  });
+      filterBtn.setAttribute("onclick", `filterSender(${JSON.stringify(String(item))})`);
+      filter.appendChild(filterBtn);
+    }
+  }
 
   // -------------------------
   // PROJECTS 렌더링

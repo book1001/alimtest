@@ -3,7 +3,10 @@
 /* ============================================================================= */
 html, body {
   /* font-family: 'NeueHaasGrotesk'; */
-  font-family: 'ABCRepro';
+  /* font-family: 'ABCRepro'; */
+  /* font-family: 'ABCCameraPlain-Medium'; */
+  font-family: var(--font-body);
+  font-variation-settings: var(--font-variable-body);
   overflow: hidden;
   /* width: 100%;
   height: 100%;
@@ -12,6 +15,11 @@ html, body {
   overflow: hidden;
   background: white;
   mix-blend-mode: multiply; */
+}
+
+body {
+  background: white;
+  transition: background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 ::-webkit-scrollbar { 
@@ -23,11 +31,31 @@ button {
   cursor: pointer;
 }
 
+hr {
+  pointer-events: none;
+}
+
 .vr {
   width: 1px;
   height: 100%;
-  background: black;
+  background: gray;
+  /* background: black; */
   pointer-events: none;
+  z-index:5;
+}
+
+
+/* ============================================================================= */
+/* Related */
+/* ============================================================================= */
+.related-work { 
+  color: var(--color-work); 
+}
+.related-news { 
+  color: var(--color-news); 
+}
+.related-gifts { 
+  color: var(--color-gifts); 
 }
 
 
@@ -42,23 +70,50 @@ button {
   position: fixed;
   top: 0;
   left: 0;
+  width: var(--body-col1);
+  height: 100%;
+  padding: 2px 0 0 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  /* position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: var(--menu-h);
+  height: var(--menu-h); */
 }
 
 .menu-list {
-  display: flex;
+  /* display: flex;
   flex-direction: row;
   justify-content: space-between;
+  align-items: flex-start;
+  mix-blend-mode: difference; */
+  display: flex;
+  flex-direction: column;
   align-items: flex-start;
   mix-blend-mode: difference;
   pointer-events: auto;
   z-index: 4;
+  border-right: 1px solid white;
 }
 
+/* .menu-list .vr {
+  position: fixed;
+  top: 0;
+  left: 110px;
+  z-index: 4;
+} */
+
 .menu-list button {
-  font-size: 17px;
+  display: block;
+  font-size: var(--font-size-body);
   color: white;
+}
+
+.menu-divider {
+  height: 14px;
+  pointer-events: none;
 }
 
 .menu-blur {
@@ -90,20 +145,13 @@ button {
 /* ============================================================================= */
 /* Filter */
 /* ============================================================================= */
-#menu-side .vr {
-  position: fixed;
-  top: 0;
-  left: 110px;
-  z-index: 4;
-}
-
 #c-filter{
   position: fixed;
   top: 0;
-  left: 0;
+  right: 0;
   width: 110px;
-  height: calc(100% - 34px);
-  padding: 34px 0 0 0;
+  height: 100%;
+  padding: 2px 0 0 0;
   overflow-x: hidden;
   overflow-y: auto;
   mix-blend-mode: difference;
@@ -113,20 +161,54 @@ button {
 #c-filter button {
   display: block;
   font-size: 17px;
+  color: white;
 }
 
-.filter-showall {
-  padding-bottom: 17px;
+
+/* ============================================================================= */
+/*Thumbnails */
+/* ============================================================================= */
+#c-thumbnails {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  position: fixed;
+  top: 0;
+  right: var(--body-col1);
+  height: 100%;
+  padding: 0 0 0 10px;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
-.filter-category {
-  padding-bottom: 17px;
+.thumbnail {
+  max-width: 100px;
+  padding: 0;
+  /* height: 135px;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center; */
 }
 
-.filter-year {
-  padding-bottom: 17px;
+.thumbnail-img {
+  width: 100%;
+  background: black;
 }
 
+.index-preview {
+  position: fixed;
+  top: 0;
+  left: 110px;
+  width: calc(100% - 110px - 110px - 110px);
+  display: grid; 
+  grid-auto-columns: 1fr; 
+  grid-auto-rows: 1fr; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 0px 0%; 
+}
 
 /* ============================================================================= */
 /* About */
@@ -138,28 +220,7 @@ button {
   z-index: 4;
 }
 
-.sheet-header {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.sheet-name { 
-  margin: 0;
-  white-space: nowrap;
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.sheet-header hr {
-  flex: 1;
-  margin: 0;
-  border: none;
-  border-top: 3px solid #000;
-}
-
 .related {
-  padding-top: 10px;
   font-size: 0;
 }
 
@@ -169,7 +230,7 @@ button {
 #c-projects .vr {
   position: fixed;
   top: 0;
-  right: 500px;
+  left: 410px;
   z-index: 4;
 }
 
@@ -178,7 +239,7 @@ button {
 /* News, Gifts */
 /* ============================================================================= */
 .main-header {
-  font-size: 18px;
+  font-size: 17px;
 }
 
 .main-note {

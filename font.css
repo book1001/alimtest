@@ -15,6 +15,51 @@
   src: url('./0_font/ABCDiatype-Regular.otf') format('opentype');
 }
 
+@font-face {
+  font-family: 'ABCCameraPlain-Regular';
+  src: url('./0_font/ABCCameraPlainTrial-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCCameraPlain-Medium';
+  src: url('./0_font/ABCCameraPlainTrial-Medium.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCCameraPlainMono-Regular';
+  src: url('./0_font/ABCCameraPlainMonoTrial-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCCameraPlainMono-Medium';
+  src: url('./0_font/ABCCameraPlainMonoTrial-Medium.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCArizona';
+  src: url('./0_font/ABCArizonaVariable.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'ABCArizonaMix-Regular';
+  src: url('./0_font/ABCArizonaMix-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCArizonaMix-Medium';
+  src: url('./0_font/ABCArizonaMix-Medium.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCArizonaFlare-Regular';
+  src: url('./0_font/ABCArizonaFlare-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ABCArizonaFlare-Medium';
+  src: url('./0_font/ABCArizonaFlare-Medium.otf') format('opentype');
+}
+
 
 /* default: selected ================================================ */
 ::selection {
@@ -43,14 +88,25 @@ button {
   border: none;
   cursor: pointer;
   /* font-family: 'NeueHaasGrotesk'; */
-  font-family: 'ABCRepro';
+  /* font-family: 'ABCRepro'; */
+  /* font-family: 'ABCCameraPlain-Regular'; */
+  /* font-family: 'ABCCameraPlain-Medium'; */
   /* font-size: 28px; */
+  /* font-family: 'ABCArizona'; */
+  font-family: var(--font-body);
+  font-variation-settings: var(--font-variable-body);
 }
 
 h3 {
   margin-block-start: 0;
   margin-block-end: 0;
   font-weight: 400;
+}
+
+h5 {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  font-size: 14px;
 }
 
 p {

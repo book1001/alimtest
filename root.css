@@ -1,12 +1,24 @@
 :root {
   --font-body: 'ABCArizona';
-  --font-variable-body: "SRFF" 22, "slnt" 0, "wdth" 100, "wght" 447;
-  --font-variable-body: "SRFF" 35, "slnt" 0, "wdth" 100, "wght" 322;
+  /* --font-variable-body: "SRFF" 22, "slnt" 0, "wdth" 100, "wght" 447; */
+  /* --font-variable-body: "SRFF" 35, "wght" 322, "slnt" 0; */
+  /* --font-variable-body: "SRFF" 40, "wght" 360, "slnt" 0; */
+  --font-variable-body: "SRFF" 30, "wght" 320, "slnt" 0;
+  --font-variable-news-note: "SRFF" 0, "wght" 400, "slnt" 0;
   --font-size-body: 17px;
+  --font-size-h5: 14px;
   --menu-h: 30px;
   --body-col1: 110px;
 
-  --color-work: #00afff;
+  /* --color-work: #00afff;
   --color-news: #ff00ff;
-  --color-gifts: #00df35;
+  --color-gifts: #00df35; */
+
+  --color-work: #06aff0;
+  --color-news: #f472e7;
+  --color-gifts: #01df35;
+
+  --color-work-in: #db5300;
+  --color-news-in: #008d10;
+  --color-gifts-in: #e624c2;
 }

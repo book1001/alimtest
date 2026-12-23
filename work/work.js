@@ -1,5 +1,31 @@
 let projectImageObserver = null;
 
+const zoom = document.getElementById("media-zoom");
+const preview = zoom.querySelector("img");
+zoom.addEventListener("click", () => zoom.close());
+zoom.addEventListener("close", () => preview.removeAttribute("src"));
+
+function enableImageZoom(img, index) {
+  img.draggable = false;
+  img.tabIndex = 0;
+  img.setAttribute("role", "button");
+  img.setAttribute("aria-haspopup", "dialog");
+  img.alt ||= img.closest("figure")?.querySelector("figcaption")?.textContent || "Project image " + (index + 1);
+
+  function enlarge(event) {
+    event.preventDefault();
+    preview.src = img.currentSrc || img.dataset.src || img.src;
+    preview.alt = img.alt;
+    img.focus({ preventScroll: true });
+    zoom.showModal();
+  }
+
+  img.addEventListener("click", enlarge);
+  img.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") enlarge(event);
+  });
+}
+
 async function loadJson() {
   // const data = await fetch("https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQ4Nbl_Ts97ieLuVrEEMuBz6XmlIefaRSWbdmhnTXRYSigh2aAhk3IaKIu7b8HiuaQYZ-6tcoVKDszBXP4FOTbUaM8a-UCXu7hDiYcj2ZZkah7q7mdd-26nGBZ7TpPbbWYRFtt-_DFzIa9dU9aYRkkKOX9CNamA3Q1Qd3MrMgVuS5512mI9FVxdMyAjOPXRZMjinf8calVUb5dxZ72sp2tf4hAOZ7GJL_JgA-UsCrMWY9x-yh0ZVwqll0cO2kP8szQS1bNZJOtNa8HeMQ-Xls1M2p66aw&lib=My2KGtrOoBALuBjhHiZrpperl11vINlR4")
   const data = await fetch("./work.json")
@@ -153,6 +179,7 @@ async function loadJson() {
         const title = document.createElement("div");
         title.classList.add("main-images");
         title.innerHTML = prepareLazyImages(value.join(""));
+        title.querySelectorAll("img").forEach(enableImageZoom);
         card.appendChild(title);
       }
 

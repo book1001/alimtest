@@ -30,6 +30,12 @@
     <!-- ============================================================================= -->
     <style>
 
+      .header-title{
+        /* font-variation-settings: "SRFF" 10, "wght" 350, "slnt" 0; */
+        font-variation-settings: "SRFF" 20, "wght" 370, "slnt" 0;
+        line-height: 19px;
+      }
+
       .header-title.clickable {
         display: flex;
         flex-direction: column;
@@ -53,10 +59,11 @@
 
 
       .header-title .material-symbols-outlined {
-        font-size: 17px;
+        font-size: var(--font-size-body);
         transform: translateY(3px);
         margin-left: 2px;
-        font-variation-settings:'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24
+        font-variation-settings:'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+        display: none;
         /* font-size: 18px;
         transform: translateY(5px);
         margin-left: 2px; */

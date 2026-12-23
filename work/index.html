@@ -57,17 +57,18 @@
         justify-content: space-between;
         position: sticky;
         position: -webkit-sticky;
-        top: 3px;
+        top: 0;
         left: 0;
-        z-index: 6;
-        font-size: 17px;
-        margin-bottom: 22px;
-        mix-blend-mode: difference;
         width: 100%;
+        padding-top: 2px;
+        margin-bottom: 17px;
+        z-index: 6;
+        font-size: var(--font-size-body);
+        mix-blend-mode: difference;
       }
 
       .header-title {
-        font-size: 17px;
+        font-size: var(--font-size-body);
         text-align: left;
         /* transition: all .3s ease; */
         font-weight: 400;
@@ -151,7 +152,7 @@
         /* display: none; */
         top: 0;
         left: 0;
-        width: 100%;
+        width: calc(100% - 2px);
         height: 100%;
         /* left: var(--col1-width);
         width: var(--col2-1-width); */
@@ -193,6 +194,8 @@
         width: 100px;
       }
 
+      .main-images img { cursor: zoom-in; }
+      #media-zoom:not([open]) { display: none; }
     </style>
    
     <div id="c-projects">
@@ -206,6 +209,10 @@
 
 
     <div class="vr vr-thumbnails"></div>
+
+    <dialog id="media-zoom">
+      <img alt="">
+    </dialog>
 
     <div class="sub-bg"></div>
 

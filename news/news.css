@@ -2,7 +2,7 @@
 /* vr */
 /* ============================================================================= */
 #c-filter{
-  border-left: 1px solid white;
+  border-left: 1px solid gray;
 }
 
 #c-filter button {
@@ -26,16 +26,24 @@
   width: calc((100% - var(--body-col1) - var(--body-col1)) / 2);
   height: 100%;
   display: flex;
-  gap: 10px;
+  gap: 20px 10px;
   flex-wrap: wrap;
   align-content: flex-start;
   overflow-x: hidden;
   overflow-y: auto;
+  /* mix-blend-mode: difference;
+  color: white; */
 }
 
+/* #news-blocks img {
+  filter: invert(1);
+} */
+
 .block {
+  position: relative;
   width: calc(25% - 10px);
   max-width: none;
+  font-size: 0;
 }
 
 .block-img {
@@ -53,15 +61,38 @@
   text-align: center;
 }
 
+.block-header {
+  margin-top: 9px;
+  /* margin-bottom: 4px; */
+}
+
+.block-date {
+  position: absolute;
+  top: 0;
+  right: -11px;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+  font-size: 10px;
+  color: #999999;
+}
+
 .block-date,
 .block-location { 
-  font-size: 13px;
+  /* font-size: 13px; */
+  font-variation-settings: "SRFF" 0, "wght" 450, "slnt" 0;
 }
 
 .block-location {
   display: none;
 }
 
+.block-note {
+  margin-top: 9px;
+  font-size: 13px;
+  /* font-variation-settings: "SRFF" 10, "wght" 350, "slnt" 0; */
+  font-variation-settings: "SRFF" 0, "wght" 400, "slnt" 0;
+  line-height: 16px;
+}
       
 /* ============================================================================= */
 /*  */
@@ -77,8 +108,18 @@
   transition: background-color 0.6s ease-in-out;
   font-size: 16px;
   z-index: 2;
-  border-left: 1px solid black;
+  border-left: 1px solid gray;
+  /* mix-blend-mode: difference;
+  color: white; */
 }
+
+#news-main p {
+  font-size: 16px;
+}
+
+/* #news-main img {
+  filter: invert(1);
+} */
 
 .news-side-label {
   position: fixed;
@@ -97,6 +138,13 @@
 /* ============================================================================= */
 /* Media */
 /* ============================================================================= */
+@media only screen and (max-width:1400px) {
+  .block {
+    width: calc(33.33333% - 10px);
+  }
+}
+
+
 @media only screen and (max-width:1100px) {
   #c-filter {
     width: 100%;

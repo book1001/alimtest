@@ -6,7 +6,7 @@ let navigationToken = 0;
 // Keep the page's variable font settings while overriding the formatted axes.
 function applyNewsTypography(root) {
   for (const el of root.querySelectorAll("b, i")) {
-    const settings = ["var(--font-variable-body)"];
+    const settings = ["var(--font-variable-news-note)"];
     if (el.closest("b")) settings.push('"wght" 700');
     if (el.closest("i")) settings.push('"slnt" -14');
     el.style.fontVariationSettings = settings.join(", ");
@@ -53,8 +53,8 @@ function formatNewsDescription(value) {
 }
 
 async function loadJson() {
-  const data = await fetch("https://script.google.com/macros/s/AKfycby04woy82w_i5T_rgdKLYGDMVGM_HUEzq7LHA0hdnqv9XNM_3ejOGU2s72Z-_aEOOy3eA/exec")
-  // const data = await fetch("./news.json")
+  // const data = await fetch("https://script.google.com/macros/s/AKfycby04woy82w_i5T_rgdKLYGDMVGM_HUEzq7LHA0hdnqv9XNM_3ejOGU2s72Z-_aEOOy3eA/exec")
+  const data = await fetch("./news.json")
     .then(res => res.json());
 
   // -------------------------
@@ -211,7 +211,7 @@ async function loadJson() {
           const blcokHeader = document.createElement("div");
           blcokHeader.classList.add("block-header");
 
-          const title = document.createElement("p");
+          const title = document.createElement("h4");
           title.classList.add("header-title");
           renderNewsText(title, project.Title);
 
@@ -236,11 +236,12 @@ async function loadJson() {
           const blockDate = document.createElement("div");
           blockDate.classList.add("block-date");
 
-          const date = document.createElement("h5");
+          // const date = document.createElement("h5");
           // date.classList.add("header-title");
-          renderNewsText(date, project.Date);
+          // renderNewsText(date, project.Date);
+          renderNewsText(blockDate, project.Date);
 
-          blockDate.appendChild(date);
+          // blockDate.appendChild(date);
           categoryList.appendChild(blockDate);
         }
 
@@ -263,11 +264,13 @@ async function loadJson() {
           const blockNote = document.createElement("div");
           blockNote.classList.add("block-note");
 
-          const note = document.createElement("p");
+          // const note = document.createElement("p");
           // note.classList.add("header-title");
-          renderNewsText(note, project.Note);
+          // renderNewsText(note, project.Note);
 
-          blockNote.appendChild(note);
+          renderNewsText(blockNote, project.Note);
+
+          // blockNote.appendChild(note);
           categoryList.appendChild(blockNote);
         }
 

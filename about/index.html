@@ -61,9 +61,10 @@
       #about-cv .list-item.has-more.selecting-text:active * {
         cursor: text;
       }
-      .list-item.has-more .more-toggle { cursor: inherit; }
       .list-item.has-more a { cursor: pointer; }
-      .list-item.has-more .more-toggle span { pointer-events: none; }
+
+
+      
       .list-item.has-more .website { 
         /* display: block;  */
         width: fit-content; 
@@ -92,23 +93,17 @@
       .more-media :is(img, video) { display: block; height: auto; }
       /* .more-media img { cursor: zoom-in; } */
       .more-media.dragging, .more-media.dragging img { cursor: grabbing; }
-      .more-media figcaption { text-align: center; font-size: 14px; margin-top: 6px; }
+      .more-media figcaption { 
+        text-align: center; 
+        font-size: var(--font-size-h5);
+        margin-top: 6px; 
+      }
       .more-media figcaption a { margin-left: .3em; }
-      #media-zoom {
-        padding: 0;
-        border: 0;
-        background: transparent;
-        max-width: 96vw;
-        max-height: 94dvh;
-      }
-      dialog {
-        cursor: zoom-out;
-      }
-      dialog:hover {
-        cursor: zoom-out;
-      }
-      #media-zoom::backdrop {     backdrop-filter: blur(4px); }
-      #media-zoom img { display: block; width: 70vw; height: 70dvh; object-fit: contain; }
+
+
+
+
+      
       @media (max-width: 700px) {
         /* #about-bio { grid-template-columns: 1fr; } */
         .list-item.has-more { column-gap: 6px; }
@@ -128,7 +123,7 @@
         flex-wrap: wrap;
         justify-content: flex-end;
         gap: 2px;
-        font-size: 14px;
+        font-size: var(--font-size-h5);
         line-height: 20px;
       }
 
@@ -156,7 +151,7 @@
 
     <div id="c-thumbnails"></div>
 
-    <dialog id="media-zoom" aria-label="Enlarged image">
+    <dialog id="media-zoom">
       <img alt="">
     </dialog>
 

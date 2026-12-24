@@ -575,9 +575,9 @@ function updateActiveSub() {
   // });
   // const projectsMain = document.querySelector("#projects-sub");
   // projectsMain.style.backgroundColor = activeMain.dataset.bg || "black";
-  const bodyBackground = activeMain.dataset.bg || "black";
-  if (document.body.style.backgroundColor !== bodyBackground) {
-    document.body.style.backgroundColor = bodyBackground;
+  if (document.body.style.backgroundColor !== bgColor) {
+    projectsPanel.dataset.bg = bgColor;
+    document.body.style.backgroundColor = bgColor;
     updateDividerColor();
   }
 

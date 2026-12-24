@@ -110,7 +110,7 @@
 }
 
 .sub-description img {
-  margin: auto;
+  margin: 20px auto;
   filter: invert(0);
   transition: filter 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -118,12 +118,107 @@
 .sub-description button {
   padding: 0;
   font-size: var(--font-size-body);
-  color: #ff4d00;
+  color: var(--color-work-black);
 }
 
+#c-projects[data-bg="white"] .sub-description button {
+  color: var(--color-work-in);
+}
+
+/* ============================================================================= */
+/*  */
+/* ============================================================================= */
+.workview1 {
+  display: grid;
+  margin-bottom: 20px;
+  row-gap: 20px;
+  font-size: 0;
+}
+
+.workview2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+  font-size: 0;
+  padding-bottom: 20px;
+}
+
+.workview3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+  font-size: 0;
+  padding-bottom: 20px;
+}
+
+.workview3_07-1-2 {
+  display: grid;
+  grid-template-columns: 0.7fr 1fr 2fr;
+  column-gap: 20px;
+  row-gap: 20px;
+  font-size: 0;
+}
+
+.workview3_11-7-7 {
+  display: grid;
+  grid-template-columns: 11fr 7fr 7fr;
+  column-gap: 20px;
+  row-gap: 20px;
+  font-size: 0;
+}
+
+.workview4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+  font-size: 0;
+}
+
+.video-responsive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.video-16-9 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-top: 56.25%;
+  margin-bottom: 20px;
+}
+
+.video-16-10 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-top: 63%;
+  margin-bottom: 20px;
+}
+
+
+/* ============================================================================= */
+/*  */
+/* ============================================================================= */
 @media only screen and (max-width:900px) {
+  body {
+    background: black;
+  }
+
   .vr-thumbnails {
     display: none;
+  }
+
+  #c-filter {
+    width: 100%;
   }
 
   #c-projects {
@@ -144,6 +239,10 @@
     max-width: none;
     width: 50%;
   }
+
+  #projects-main {
+    padding-top: 100px;
+  }
   
   /* Give the fixed scroll container the same backdrop as the body. */
   #c-projects,
@@ -163,7 +262,11 @@
   .main {
     padding: 0 20px;
   }
-  
+
+  .main::after {
+    box-shadow: none;
+  }
+
   .main-header {
     position: sticky;
     top: 0;
@@ -217,6 +320,10 @@
 
   .main > .sub-description {
     margin-top: 17px;
+  }
+
+  .sub-description img {
+    display: none !important;
   }
 
   .main .main-images {

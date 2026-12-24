@@ -435,7 +435,25 @@ function loadImagesIn(newsMain) {
 }
 
 
-function filterSender(filterName) {
+const mobileNews = window.matchMedia("only screen and (max-width: 750px)");
+
+function closeNews() {
+  document.body.classList.remove("news-open");
+  setActiveProject(null);
+}
+
+document.getElementById("close").addEventListener("click", () => {
+  filterSender(localStorage.getItem("activeFilter") || "all", null);
+});
+
+mobileNews.addEventListener("change", () => {
+  navigationToken++;
+  isNavigating = false;
+  closeNews();
+  updateActiveSub();
+});
+
+function filterSender(filterName, id = mobileNews.matches ? null : parseHashParams().id) {
 
   navigationToken++;
   isNavigating = false;
@@ -444,8 +462,7 @@ function filterSender(filterName) {
 
   const url = new URL(window.location);
 
-  // 🔥 현재 id 유지
-  const { id } = parseHashParams();
+  if (document.body.classList.contains("news-open")) closeNews();
 
   // 필터 없음 + id만 있음
   if (filterName === "all") {
@@ -651,6 +668,12 @@ async function openProject(identifier, behavior = "smooth") {
   const target = document.getElementById(identifier);
 
   if (!target || !newsMain.contains(target)) return;
+  if (mobileNews.matches) {
+    if (target.style.display === "none") return;
+    document.body.classList.add("news-open");
+    behavior = "instant";
+  }
+
   if (target.getClientRects().length === 0) return;
 
   const token = ++navigationToken;
@@ -678,24 +701,37 @@ async function openProject(identifier, behavior = "smooth") {
     if (main === target) break;
   }
 
+  function alignTarget() {
+    const top = newsMain.scrollTop + target.getBoundingClientRect().top
+      - newsMain.getBoundingClientRect().top - newsMain.clientTop;
+    newsMain.scrollTo({ top, behavior });
+  }
+
+  // 모바일에서는 즉시 이동하고 사용자가 스크롤하면 위치 보정을 중단한다.
+  const controller = new AbortController();
+  if (mobileNews.matches) {
+    alignTarget();
+    const cancelAlignment = () => {
+      controller.abort();
+      if (token !== navigationToken) return;
+      navigationToken++;
+      isNavigating = false;
+    };
+    for (const type of ["touchstart", "wheel", "pointerdown"]) {
+      newsMain.addEventListener(type, cancelAlignment, { passive: true, signal: controller.signal });
+    }
+  }
+
   // 이미지 크기가 확정될 때까지 대기
   await Promise.allSettled(
     images.map(img => img.decode())
   );
 
+  controller.abort();
   // 다른 프로젝트를 클릭했다면 이전 이동 취소
   if (token !== navigationToken) return;
 
-  const top =
-    newsMain.scrollTop +
-    target.getBoundingClientRect().top -
-    newsMain.getBoundingClientRect().top -
-    newsMain.clientTop;
-
-  newsMain.scrollTo({
-    top: top,
-    behavior: behavior
-  });
+  alignTarget();
 
   // 스크롤이 완료될 때까지 active 상태 유지
   let previousTop = newsMain.scrollTop;
@@ -747,7 +783,7 @@ function goToHash() {
   const activeFilter =
     filter || localStorage.getItem("activeFilter") || "all";
 
-  filterSender(activeFilter);
+  filterSender(activeFilter, id);
 
   if (!id) return;
 

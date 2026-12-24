@@ -286,3 +286,15 @@ hr {
   /* max-height: 70dvh;  */
   /* object-fit: contain; */
 }
+
+#close {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 0 1px 5px 5px;
+  z-index: 4;
+  cursor: pointer;
+  mix-blend-mode: difference;
+  color: white;
+}

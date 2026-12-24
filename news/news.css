@@ -187,6 +187,26 @@
 
   #news-main {
     display: none;
+    top: 64px;
+    left: 0;
+    width: calc(100% - 10px);
+    height: calc(100% - 64px);
+    padding-top: 0;
+    border-left: none;
+    overscroll-behavior: contain;
+  }
+
+  .news-open #news-blocks {
+    visibility: hidden;
+  }
+
+  .news-open #news-main,
+  .news-open #close {
+    display: block;
+  }
+
+  body:not(.news-open) .news-divider {
+    display: none;
   }
 }
 

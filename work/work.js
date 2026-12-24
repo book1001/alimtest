@@ -26,6 +26,56 @@ function enableImageZoom(img, index) {
   });
 }
 
+const mobileWork = window.matchMedia("only screen and (max-width:900px)");
+const projectsPanel = document.getElementById("c-projects");
+const thumbnails = document.getElementById("c-thumbnails");
+const projectList = document.getElementById("projects-main");
+
+function placeDescriptions() {
+  const cards = projectList.querySelectorAll(".main");
+  document.querySelectorAll("#projects-sub > .sub").forEach(sub => {
+    const card = cards[sub.dataset.index];
+    const source = mobileWork.matches ? sub : card;
+    const header = source.querySelector(":scope > .main-header");
+    const description = source.querySelector(":scope > .sub-description");
+    if (mobileWork.matches) {
+      if (header) card.prepend(header);
+      if (description) card.appendChild(description);
+    } else {
+      if (header) sub.appendChild(header);
+      if (description) sub.appendChild(description);
+    }
+  });
+}
+
+function closeProjects() {
+  projectsPanel.classList.remove("active");
+  thumbnails.classList.remove("active");
+  document.body.style.backgroundColor = "";
+}
+
+function openProject(target, behavior) {
+  if (!target || !projectList.contains(target) || target.style.display === "none") return;
+  projectsPanel.classList.add("active");
+  thumbnails.classList.add("active");
+  loadImagesIn(target);
+  projectList.scrollTo({
+    top: target.offsetTop,
+    behavior: mobileWork.matches ? "instant" : behavior
+  });
+  updateActiveSub();
+}
+
+document.getElementById("close").addEventListener("click", () => {
+  filterSender(localStorage.getItem("activeFilter") || "all", null);
+});
+
+mobileWork.addEventListener("change", () => {
+  placeDescriptions();
+  goToHash();
+  updateActiveSub();
+});
+
 async function loadJson() {
   // const data = await fetch("https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQ4Nbl_Ts97ieLuVrEEMuBz6XmlIefaRSWbdmhnTXRYSigh2aAhk3IaKIu7b8HiuaQYZ-6tcoVKDszBXP4FOTbUaM8a-UCXu7hDiYcj2ZZkah7q7mdd-26nGBZ7TpPbbWYRFtt-_DFzIa9dU9aYRkkKOX9CNamA3Q1Qd3MrMgVuS5512mI9FVxdMyAjOPXRZMjinf8calVUb5dxZ72sp2tf4hAOZ7GJL_JgA-UsCrMWY9x-yh0ZVwqll0cO2kP8szQS1bNZJOtNa8HeMQ-Xls1M2p66aw&lib=My2KGtrOoBALuBjhHiZrpperl11vINlR4")
   const data = await fetch("./work.json")
@@ -253,41 +303,18 @@ async function loadJson() {
         const atag = document.createElement("a");
         atag.href = "#" + project.Identifier;
 
-        atag.addEventListener("click", (e) => {
+        categoryList.addEventListener("click", (e) => {
           e.preventDefault();
 
           const url = new URL(window.location);
 
           const currentFilter = localStorage.getItem("activeFilter") || "all";
 
-          let hash = "";
-
-          // filter가 있을 때만 추가
-          if (currentFilter && currentFilter !== "all") {
-            hash += `filter=${currentFilter}&`;
-          }
-          // id는 항상 마지막
-          // hash += `id=${project.Identifier}`;
-          hash += `${project.Identifier}`;
-          url.hash = hash;
-
+          url.hash = currentFilter === "all"
+            ? project.Identifier
+            : new URLSearchParams({ filter: currentFilter, id: project.Identifier }).toString();
           history.pushState(null, "", url);
-
-          document.querySelector("#c-thumbnails").classList.add("active");
-          document.querySelector("#c-projects").classList.add("active");
-
-          const target = document.querySelector("#" + project.Identifier);
-
-          loadImagesIn(target);
-
-          const container = document.querySelector("#projects-main");
-
-          container.scrollTo({
-            top: target.offsetTop,
-            behavior: "smooth"
-          });
-
-          updateActiveSub();
+          openProject(card, "smooth");
         });
 
 
@@ -306,6 +333,7 @@ async function loadJson() {
     descriptionCol.appendChild(desc);
   });
 
+  placeDescriptions();
   initProjectImageObserver();
 }
 
@@ -389,14 +417,14 @@ function loadImagesIn(container) {
 }
 
 
-function filterSender(filterName) {
+function filterSender(filterName, id = mobileWork.matches ? null : parseHashParams().id) {
+  if (mobileWork.matches && !id) closeProjects();
 
   localStorage.setItem("activeFilter", filterName);
 
   const url = new URL(window.location);
 
-  // 🔥 현재 id 유지
-  const { id } = parseHashParams();
+
 
   // 필터 없음 + id만 있음
   if (filterName === "all") {
@@ -493,6 +521,7 @@ for (const type of ["transitionstart", "transitionend", "transitioncancel"]) {
 }
 
 function updateActiveSub() {
+  if (mobileWork.matches && !projectsPanel.classList.contains("active")) return;
 
   const mains = document.querySelectorAll(
     ".main:not([style*='display: none'])"
@@ -571,7 +600,7 @@ function updateActiveSub() {
       loadImagesIn(image);
     }
     targetSub.classList.add("active");
-    loadImagesIn(targetSub);
+    loadImagesIn(mobileWork.matches ? activeMain : targetSub);
   }
 
 }
@@ -583,25 +612,6 @@ function goToHash() {
   const activeFilter =
     filter || localStorage.getItem("activeFilter") || "all";
 
-  filterSender(activeFilter);
-
-  if (!id) return;
-
-  const target = document.getElementById(id);
-  if (!target) return;
-
-  document.querySelector("#c-thumbnails").classList.add("active");
-  document.querySelector("#c-projects").classList.add("active");
-
-  loadImagesIn(target);
-
-  requestAnimationFrame(() => {
-    document.querySelector("#projects-main")
-      .scrollTo({
-        top: target.offsetTop,
-        behavior: "auto"
-      });
-  });
-
-  updateActiveSub();
+  filterSender(activeFilter, id);
+  if (id) openProject(document.getElementById(id), "auto");
 }

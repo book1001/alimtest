@@ -15,7 +15,7 @@
   padding-left: 101px;
   box-sizing: content-box;
   width: calc(100% - 110px - 110px);
-  height: 100vh;
+  height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
   z-index: 3;

@@ -176,6 +176,10 @@ figcaption {
   color: white;
 }
 
+.h-top button {
+  font-size: var(--font-size-body);
+  color: transparent;
+}
 
 /* ============================================================================= */
 /*Thumbnails */

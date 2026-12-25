@@ -96,10 +96,18 @@ async function loadJson() {
   // PROJECTS 렌더링
   // -------------------------
   const newsMain = document.querySelector("#news-main");
-  newsMain.innerHTML = "";
-
   const newsBlocks = document.querySelector("#news-blocks");
-  newsBlocks.innerHTML = "";
+
+  const header = document.createElement("div");
+  header.className = "h-top";
+  header.innerHTML = filter.innerHTML;
+  header.querySelectorAll("button").forEach(button => {
+    button.classList.remove("filter-showall", "filter-category");
+    button.removeAttribute("onclick");
+  });
+
+  newsBlocks.replaceChildren(header);
+  newsMain.replaceChildren(header.cloneNode(true));
 
   data.Projects.forEach((project, projectIndex) => {
 

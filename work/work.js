@@ -26,7 +26,8 @@ function enableImageZoom(img, index) {
   });
 }
 
-const mobileWork = window.matchMedia("only screen and (max-width:900px)");
+const inlineDescription = window.matchMedia("only screen and (max-width:900px)");
+const mobileWork = window.matchMedia("only screen and (max-width:600px)");
 const projectsPanel = document.getElementById("c-projects");
 const thumbnails = document.getElementById("c-thumbnails");
 const projectList = document.getElementById("projects-main");
@@ -35,16 +36,12 @@ function placeDescriptions() {
   const cards = projectList.querySelectorAll(".main");
   document.querySelectorAll("#projects-sub > .sub").forEach(sub => {
     const card = cards[sub.dataset.index];
-    const source = mobileWork.matches ? sub : card;
+    const source = inlineDescription.matches ? sub : card;
+    const destination = inlineDescription.matches ? card : sub;
     const header = source.querySelector(":scope > .main-header");
     const description = source.querySelector(":scope > .sub-description");
-    if (mobileWork.matches) {
-      if (header) card.prepend(header);
-      if (description) card.appendChild(description);
-    } else {
-      if (header) sub.appendChild(header);
-      if (description) sub.appendChild(description);
-    }
+    if (header) destination.prepend(header);
+    if (description) destination.appendChild(description);
   });
 }
 
@@ -70,8 +67,12 @@ document.getElementById("close").addEventListener("click", () => {
   filterSender(localStorage.getItem("activeFilter") || "all", null);
 });
 
-mobileWork.addEventListener("change", () => {
+inlineDescription.addEventListener("change", () => {
   placeDescriptions();
+  updateActiveSub();
+});
+
+mobileWork.addEventListener("change", () => {
   goToHash();
   updateActiveSub();
 });
@@ -605,7 +606,7 @@ function updateActiveSub() {
       loadImagesIn(image);
     }
     targetSub.classList.add("active");
-    loadImagesIn(mobileWork.matches ? activeMain : targetSub);
+    loadImagesIn(inlineDescription.matches ? activeMain : targetSub);
   }
 
 }

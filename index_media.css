@@ -95,8 +95,135 @@
 }
 
 
-@media only screen and (max-width:900px) {
+@media only screen and (max-width:600px) {
+  /* body {
+    background: black;
+  } */
 
+  .index-preview {
+    display: none;
+  }
 
+  .vr-thumbnails {
+    display: none;
+  }
+
+  #c-filter {
+    width: 100%;
+  }
+
+  #c-projects {
+    display: none;
+  }
+
+  #c-thumbnails {
+    display: ruby;
+    width: 100%;
+    padding-top: 100px;
+  }
+
+  #c-thumbnails.active {
+    width: 100%;
+  }
+
+  .thumbnail {
+    max-width: none;
+    width: 50%;
+  }
+
+  #projects-main {
+    padding-top: 100px;
+  }
   
+  /* Give the fixed scroll container the same backdrop as the body. */
+  #c-projects,
+  #c-projects > #projects-main {
+    background-color: inherit;
+  }
+
+  #c-projects > #projects-main {
+    z-index: 2;
+    transition: none;
+  }
+
+  #projects-main::after {
+    display: none;
+  }
+
+  .main {
+    padding: 0 20px;
+  }
+
+  .main::after {
+    box-shadow: none;
+  }
+
+  .main-header {
+    position: sticky;
+    top: 0;
+  }
+
+  .main-images {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .sub-track {
+    display: none;
+  }
+  
+  #projects-sub {
+    display: none;
+  }
+
+
+
+  #c-projects.active,
+  #c-projects.active ~ #close {
+    display: block;
+  }
+
+  #c-projects.active ~ #c-thumbnails,
+  #projects-sub,
+  .sub-bg {
+    display: none;
+  }
+
+  #close {
+    background: transparent;
+    border: 0;
+    z-index: 10;
+  }
+
+  #c-thumbnails, #c-thumbnails.active {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .main > .main-header,
+  .main > .sub-description {
+    /* position: relative; */
+    padding: 0 2px;
+    box-sizing: border-box;
+    color: white;
+    mix-blend-mode: difference;
+  }
+
+  .main > .sub-description {
+    margin-top: 17px;
+  }
+
+  .sub-description img {
+    display: none !important;
+  }
+
+  .main .main-images {
+    width: 100%;
+    margin-left: 0;
+    padding: 0;
+  }
+
+  .main img {
+    max-width: 100%;
+  }
 }

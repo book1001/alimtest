@@ -208,131 +208,40 @@
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
-@media only screen and (max-width:900px) {
-  body {
-    background: black;
-  }
 
-  .vr-thumbnails {
-    display: none;
-  }
 
-  #c-filter {
-    width: 100%;
-  }
-
-  #c-projects {
-    display: none;
-  }
-
-  #c-thumbnails {
-    display: ruby;
-    width: 100%;
-    padding-top: 100px;
-  }
-
-  #c-thumbnails.active {
-    width: 100%;
-  }
-
-  .thumbnail {
-    max-width: none;
-    width: 50%;
-  }
-
-  #projects-main {
-    padding-top: 100px;
-  }
-  
-  /* Give the fixed scroll container the same backdrop as the body. */
+@media only screen and (600px < width <= 900px) {
   #c-projects,
-  #c-projects > #projects-main {
+  #projects-main {
     background-color: inherit;
   }
 
-  #c-projects > #projects-main {
-    z-index: 2;
-    transition: none;
-  }
-
-  #projects-main::after {
-    display: none;
-  }
-
-  .main {
-    padding: 0 20px;
-  }
-
-  .main::after {
-    box-shadow: none;
-  }
-
-  .main-header {
-    position: sticky;
-    top: 0;
-  }
-
-  .main-images {
-    margin-left: 0;
-    width: 100%;
-  }
-
-  .sub-track {
-    display: none;
-  }
-  
-  #projects-sub {
-    display: none;
-  }
-
-
-
-  #c-projects.active,
-  #c-projects.active ~ #close {
-    display: block;
-  }
-
-  #c-projects.active ~ #c-thumbnails,
-  #projects-sub,
+  #c-projects > #projects-sub,
+  #projects-main::after,
   .sub-bg {
     display: none;
   }
 
-  #close {
-    background: transparent;
-    border: 0;
-    z-index: 10;
-  }
-
-  #c-thumbnails, #c-thumbnails.active {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
   .main > .main-header,
+  .main > .main-images,
   .main > .sub-description {
-    /* position: relative; */
-    padding: 0 2px;
+    margin-left: 0;
+    width: calc(100% - 110px);
     box-sizing: border-box;
-    color: white;
-    mix-blend-mode: difference;
+    padding: 0 2px;
+  }
+
+  .main > .main-header {
+    top: 125px;
   }
 
   .main > .sub-description {
     margin-top: 17px;
+    color: white;
+    mix-blend-mode: difference;
   }
 
-  .sub-description img {
-    display: none !important;
-  }
-
-  .main .main-images {
-    width: 100%;
-    margin-left: 0;
-    padding: 0;
-  }
-
-  .main img {
+  .main > .sub-description img {
     max-width: 100%;
   }
 }

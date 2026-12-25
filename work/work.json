@@ -52,75 +52,6 @@
       "Images_Sub": []
     },
     {
-      "Identifier": "sol-radio",
-      "Title": "(Do–Re–Mi–Fa) Sol–Ra.dio",
-      "Category": "Digital, Installation",
-      "Year": "2025",
-      "Related_Work": "",
-      "Bg": "white",
-      "Color": "black",
-      "Thumbnail": "Thumbnail_2024_RadioClub.png",
-      "Description": [
-        "(Do–Re–Mi–Fa) Sol–Ra.dio is an extension of my previous projects created with my solar panel. This version was made for the TWA BBQ party designed for both visitors and participants to share joyful memories together.",
-        "<img width=\"3130\" height=\"2075\" src=\"./img_main/Detail_2025_sol-radio_bbq1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
-        "I’ve always loved brightness, cheerful music, and the idea of radio (as a device that connects people through shared music!) During the BBQ, visitors could use Sol–Ra.dio to add their favorite songs to the lounge playlist and upload photos to the TWA Memory Are.na channel to print them out through Sol–Ra.dio.",
-        "<img width=\"1144\" height=\"1428\" src=\"./img_main/Detail_2025_sol-radio_print1.gif\" style=\"width: 80%; height: auto; display: block;\">"
-      ],
-      "Description_Kr": [],
-      "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3840\" height=\"2160\" src=\"./img_main/Detail_2025_sol-radio_1.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3840\" height=\"2160\" src=\"./img_main/Detail_2025_sol-radio_2.png\" style=\"width: 100%;\">\n</div>"
-      ]
-    },
-    {
-      "Identifier": "BindAir",
-      "Title": "Bind the Air",
-      "Category": "Digital, Website, Installation",
-      "Year": "2025",
-      "Related_Work": "",
-      "Bg": "black",
-      "Color": "white",
-      "Thumbnail": "Thumbnail_2024_RadioClub.png",
-      "Description": [
-        "It’s truly wonderful that, across this vast expanse of Earth, you and I can come together in the same space and listen to the same music simultaneously. <button onclick=\"window.open('https://communalradio.club','_blank')\" class=\"font-description-btn\">–Communal Radio Club</button> is a space where visitors can listen to live radio stations. Clicking the blue jog dial in the middle of the screen will play a random radio station with an odd animation. ",
-        "<img width=\"1080\" height=\"1079\" src=\"./img_main/Detail_2025_BindAir_openM_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
-        "We live in a world where we listen to music of our tastes whenever we want. Through Spotify, YouTube, Apple Music, among others, we pick, play, and skip tracks at will. Music has truly become one of the most accessible forms of media from the evolution of technology.",
-        "<img width=\"1179\" height=\"786\" src=\"./img_main/Detail_2025_BindAir_openM1.jpg\" style=\"width: 90%; height: auto; display: block;\">",
-        "Yet, even in this world, radio keeps broadcasting 24/7, crossing borders. Turning on the radio in my small room, I imagine someone living on the other side of the Earth listening to the same music together. The sense of connection is truly exhilarating. In the Community Radio Club, you can leave your names on the listener list to mark your presence. Encountering a familiar name upon returning to the site will add an extra layer of excitement to the experience. ",
-        "This project emerged from the NPC Artist workshop led by <button onclick=\"window.open('https://johnprovencher.com','_blank')\" class=\"font-description-btn\">John Provenche</button> at the <button onclick=\"window.open('https://fruitful.school','_blank')\" class=\"font-description-btn\">Fruitful School</button>."
-      ],
-      "Description_Kr": [],
-      "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_RadioClub_main_fish,dance.gif\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3840\" height=\"2160\" src=\"./img_main/Detail_2025_BindAir_2.png\" style=\"width: 100%;\">\n</div>"
-      ]
-    },
-    {
-      "Identifier": "AirDrop",
-      "Title": "Air–Drop",
-      "Category": "Digital, Website, Installation",
-      "Year": "2025",
-      "Related_Work": "",
-      "Bg": "black",
-      "Color": "white",
-      "Thumbnail": "Thumbnail_2024_RadioClub.png",
-      "Description": [
-        "It’s truly wonderful that, across this vast expanse of Earth, you and I can come together in the same space and listen to the same music simultaneously. <button onclick=\"window.open('https://communalradio.club','_blank')\" class=\"font-description-btn\">–Communal Radio Club</button> is a space where visitors can listen to live radio stations. Clicking the blue jog dial in the middle of the screen will play a random radio station with an odd animation. ",
-        "<img width=\"1920\" height=\"1080\" src=\"./img_main/Detail_2025_AirDrop_openM1.png\" style=\"width: 80%; height: auto; display: block;\">",
-        "<img width=\"1920\" height=\"1080\" src=\"./img_main/Detail_2025_AirDrop_exhibition_3.png\" style=\"width: 80%; height: auto; display: block;\">",
-        "We live in a world where we listen to music of our tastes whenever we want. Through Spotify, YouTube, Apple Music, among others, we pick, play, and skip tracks at will. Music has truly become one of the most accessible forms of media from the evolution of technology.",
-        "<img width=\"1920\" height=\"1080\" src=\"./img_main/Detail_2025_AirDrop_talk1.png\" style=\"width: 90%; height: auto; display: block;\">",
-        "Yet, even in this world, radio keeps broadcasting 24/7, crossing borders. Turning on the radio in my small room, I imagine someone living on the other side of the Earth listening to the same music together. The sense of connection is truly exhilarating. In the Community Radio Club, you can leave your names on the listener list to mark your presence. Encountering a familiar name upon returning to the site will add an extra layer of excitement to the experience. ",
-        "<img width=\"2831\" height=\"3897\" src=\"./img_main/Detail_2025_AirDrop_openM2.jpeg\" style=\"width: 80%; height: auto; display: block;\">"
-      ],
-      "Description_Kr": [],
-      "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1080\" height=\"720\" src=\"./img_main/Detail_2025_AirDrop_exhibition_1.jpg\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1080\" height=\"722\" src=\"./img_main/Detail_2025_AirDrop_exhibition_2.jpg\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview2\" style=\"column-gap: 0px; padding-bottom: 100px;\">\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2025_AirDrop_process1.jpg\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2025_AirDrop_process2.jpg\"\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n</div>"
-      ]
-    },
-    {
       "Identifier": "InterPrint",
       "Title": "Inter–Print",
       "Category": "Digital, Website, Poster, Installation, Collabo",
@@ -152,7 +83,7 @@
       "Related_Work": "",
       "Bg": "white",
       "Color": "black",
-      "Thumbnail": "Thumbnail_2025_InterPrint.png",
+      "Thumbnail": "Thumbnail_2024_WritingMachine.png",
       "Description": [
         "<p>Participated in the Korean Society of Typography's exhibition The Typesetter's Bridge➰! The exhibition theme was to design a poster using writer Yuni Haam’s story \"The Typesetter's Bridge\". The title of my poster is ➰Writing Machine. In the story, there’s a description about a typeface that stands out from all others—crude, unrefined, and almost impossible to decipher. I imagined that the mysterious typesetter who printed the typeface might be an automata writing machine. I tried to visualize the sense of the story: undecipherable mark recognized as type and the metal roof press over the arch-shaped wooden bridge. The title \"Writing Machine\" also carries the meaning of a “press”. I designed this poster using my previous font i.Am.</p>",
         "<img width=\"1080\" height=\"1529\" src=\"./img_main/Detail_2024_WritingMachine_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">"

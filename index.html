@@ -13,6 +13,28 @@
     <link rel="stylesheet" href="/font.css">
     <link rel="stylesheet" href="/index.css">
     <link rel="stylesheet" href="/index_media.css">
+    <style>
+      #index-list .list-item {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 0.75em;
+        padding: 0.25em 0;
+        overflow-wrap: anywhere;
+      }
+
+      #index-list .list-number {
+        font-variant-numeric: tabular-nums;
+      }
+
+      #c-thumbnails .thumbnail {
+        transition: filter 0.3s ease-in-out, opacity 0.3s ease-in-out;
+      }
+
+      #c-thumbnails.list-hover .thumbnail:not(.list-match) {
+        filter: grayscale(100%) blur(3px);
+        opacity: 0.3;
+      }
+    </style>
   </head>
 
   <body>
@@ -34,17 +56,35 @@
 
     <div class="index-preview">
       <div style="padding-top: 2px;">
-        <p>
-          Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.
-        </p>
-        <p>
-          By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.
-        </p>
-        <img style="width: 100%;" src="/work/img_main/Detail_2025_Drops_1.png">
+        <div style="padding-left: 12px;">
+          <p>
+            Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.
+          </p>
+          <p>
+            By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.
+          </p>
+        </div>
+        <figure>
+           <img style="width: 100%;" src="/work/img_main/Detail_2022_DotDotDot.png">
+          <!-- <img style="width: 100%;" src="/work/img_main/Detail_2025_Drops_1.png"> -->
+          <!-- <figcaption>Drops from the Air—2025</figcaption> -->
+        </figure>
+        <figure>
+          <img style="width: 100%;" src="/work/img_main/Detail_2025_InterPrint_poster1.jpg">
+          <!-- <img style="width: 100%;" src="/work/img_main/Detail_2019_Five_sketch2.png"> -->
+          <!-- <figcaption>Drops from the Air—2025</figcaption> -->
+        </figure>
       </div>
+
       <div>
-        <img style="width: 100%;" src="/work/img_zoom/Detail_2016_Experiment_1.png">
+        <figure>
+          <img style="width: 100%;" src="/work/img_zoom/Detail_2016_Experiment_1.png">
+          <!-- <figcaption>Experiment—2016</figcaption> -->
+        </figure>
+
+        <div id="index-list"></div>
       </div>
+
     </div>
 
     <!-- ============================================================================= -->

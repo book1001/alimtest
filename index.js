@@ -44,7 +44,32 @@ async function loadJson() {
   thumbnailCol.innerHTML = "";
 
 
+  const indexList = document.querySelector("#index-list");
+  indexList.replaceChildren();
+
   data.Projects.forEach((project, projectIndex) => {
+    const item = document.createElement("div");
+    item.className = "list-item";
+
+    const fields = {
+      number: String(projectIndex + 1).padStart(2, "0"),
+      title: project.Title,
+      year: project.Year,
+      category: project.Category
+    };
+
+    for (const [name, value] of Object.entries(fields)) {
+      const span = document.createElement("span");
+      span.className = "list-" + name;
+      span.textContent = value ?? "";
+      item.appendChild(span);
+    }
+
+    const link = document.createElement("a");
+    link.href = "./work/#" + project.Identifier;
+    link.style.display = "block";
+    link.appendChild(item);
+    indexList.appendChild(link);
 
     // A~E 단일값들 출력
     Object.entries(project).forEach(([objectName, value]) => {
@@ -86,8 +111,22 @@ async function loadJson() {
         img.classList.add("thumbnail-img");
         img.src = "./work/img_thumbnail/" + value;
 
+        const thumbnailNumber = document.createElement("div");
+        thumbnailNumber.className = "thumbnail-number";
+        thumbnailNumber.textContent = String(thumbnailCol.childElementCount + 1).padStart(2, "0");
+
+        atag.appendChild(thumbnailNumber);
         atag.appendChild(img);
         categoryList.appendChild(atag);
+        item.addEventListener("mouseenter", () => {
+          categoryList.classList.add("list-match");
+          thumbnailCol.classList.add("list-hover");
+        });
+        item.addEventListener("mouseleave", () => {
+          thumbnailCol.classList.remove("list-hover");
+          categoryList.classList.remove("list-match");
+        });
+
         thumbnailCol.appendChild(categoryList);
       }
 

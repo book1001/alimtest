@@ -20,6 +20,10 @@
     border-right: none;
   }
 
+  .menu-divider {
+    height: 0;
+  }
+
   #c-filter {
     position: fixed;
     top: 26px;
@@ -38,11 +42,6 @@
     display: none !important;
   }
 
-
-  .menu-divider {
-    height: 0;
-  }
-
   #c-thumbnails {
     right: 0;
   }
@@ -53,6 +52,11 @@
     right: var(--body-col1);
   }
 
+  .index-preview {
+    left: 0;
+    width: calc(100% - var(--body-col1));
+    padding-top: 80px;
+  }
 
   #projects-main::after {
     inset: 0 auto 0 0;

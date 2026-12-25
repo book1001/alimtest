@@ -322,6 +322,11 @@ async function loadJson() {
         img.classList.add("thumbnail-img");
         img.src = "./img_thumbnail/" + value;
 
+        const thumbnailNumber = document.createElement("div");
+        thumbnailNumber.className = "thumbnail-number";
+        thumbnailNumber.textContent = String(thumbnailCol.childElementCount + 1).padStart(2, "0");
+
+        atag.appendChild(thumbnailNumber);
         atag.appendChild(img);
         categoryList.appendChild(atag);
         thumbnailCol.appendChild(categoryList);

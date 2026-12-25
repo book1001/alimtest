@@ -44,7 +44,16 @@ hr {
   z-index:5;
 }
 
+figure {  
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
 
+figcaption {
+  font-size: 14px;
+}
 /* ============================================================================= */
 /* Related */
 /* ============================================================================= */
@@ -181,16 +190,28 @@ hr {
   padding: 0 0 0 10px;
   overflow-x: hidden;
   overflow-y: auto;
+  z-index: 3;
 }
 
 .thumbnail {
-  max-width: 100px;
+  position: relative;
+  width: 100px;
   padding: 0;
   /* height: 135px;
   background: black;
   display: flex;
   align-items: center;
   justify-content: center; */
+}
+
+.thumbnail-number {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: -3px;
+  writing-mode: vertical-rl;
+  font-size: 11px;
+  font-variation-settings: "SRFF" 0, "wght" 700, "slnt" 0;
 }
 
 .thumbnail-img {
@@ -202,13 +223,57 @@ hr {
   position: fixed;
   top: 0;
   left: 110px;
-  width: calc(100% - 110px - 110px - 110px);
+  width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
+  height: 100%;
   display: grid; 
   grid-auto-columns: 1fr; 
   grid-auto-rows: 1fr; 
   grid-template-columns: 1fr 1fr; 
-  gap: 0px 0%; 
+  gap: 0px 10px; 
+  overflow-x: hidden;
+  overflow-y: auto;
 }
+
+
+/* ============================================================================= */
+/* About */
+/* ============================================================================= */
+/* .cv-list {
+  position: relative;
+  top: -10px;
+  min-width: 0;
+  padding: 0 0 40px 7px;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  flex: 0 0 100%;
+  font-size: var(--font-size-body);
+} */
+
+#index-list {
+  margin: 20px 0;
+  border-top: 2px solid black;
+}
+
+.list-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 20px;
+  /* margin-left: 9px; */
+  padding: 4px 0 4px 0;
+  border-bottom: 2px solid black;        
+}
+
+.list-year {
+  position: absolute;
+  right: 0;
+}
+
+.list-category {
+  display: none;
+}
+
 
 /* ============================================================================= */
 /* About */

@@ -227,6 +227,14 @@
     padding-top: calc(26px + 10px);
   }
 
+  .cv {
+    width: calc(100% - 14px);
+  }
+
+  .list-item {
+    width: calc(100% - 7px);
+  }
+
   #about-bio {
     grid-template-columns: 3fr 1fr;
   }

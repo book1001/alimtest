@@ -2,6 +2,9 @@
 /* Default */
 /* ============================================================================= */
 html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
   /* font-family: 'NeueHaasGrotesk'; */
   /* font-family: 'ABCRepro'; */
   /* font-family: 'ABCCameraPlain-Medium'; */

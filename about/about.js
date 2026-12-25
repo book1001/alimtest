@@ -57,7 +57,7 @@ function enableGallery(gallery, title) {
     event.preventDefault();
     if (event.type === "click" && moved && event.detail) return;
     preview.src = img.currentSrc || img.src;
-    preview.alt = img.alt;
+    // preview.alt = img.alt;
     img.focus({ preventScroll: true });
     zoom.showModal();
   }

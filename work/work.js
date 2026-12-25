@@ -15,7 +15,7 @@ function enableImageZoom(img, index) {
   function enlarge(event) {
     event.preventDefault();
     preview.src = img.currentSrc || img.dataset.src || img.src;
-    preview.alt = img.alt;
+    // preview.alt = img.alt;
     img.focus({ preventScroll: true });
     zoom.showModal();
   }

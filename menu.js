@@ -1,7 +1,30 @@
+const menuLayout = window.matchMedia("(max-width: 1100px)");
+let menuOffset = 0;
+
+function updateMenuOffset() {
+  const bottom = document.getElementById("c-filter") ||
+    document.querySelector("#menu-container .menu-list");
+  const offset = menuLayout.matches && bottom ? bottom.getBoundingClientRect().bottom : 0;
+  if (offset === menuOffset) return;
+
+  menuOffset = offset;
+  document.documentElement.style.setProperty("--menu-offset", offset + "px");
+  window.dispatchEvent(new Event("menuoffsetchange"));
+}
+
+const menuSizeObserver = new ResizeObserver(updateMenuOffset);
+const menuFilter = document.getElementById("c-filter");
+if (menuFilter) menuSizeObserver.observe(menuFilter, { box: "border-box" });
+window.addEventListener("resize", updateMenuOffset);
+updateMenuOffset();
+
 fetch("/menu.html")
   .then(res => res.text())
   .then(html => {
     document.getElementById("menu-container").innerHTML = html;
+    const menuList = document.querySelector("#menu-container .menu-list");
+    if (menuList) menuSizeObserver.observe(menuList, { box: "border-box" });
+    updateMenuOffset();
 
     // const menuM = document.getElementById("menu-m");
     // const menuMbg = document.getElementById("menu-m-bg");

@@ -202,9 +202,14 @@
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
+@media only screen and (max-width:1100px) {
 
+  /* .main::after {
+    inset: 125px 0 auto;
+  } */
+}
 
-@media only screen and (600px < width <= 900px) {
+@media only screen and (max-width:900px) {
   #c-projects,
   #projects-main {
     background-color: inherit;
@@ -226,7 +231,7 @@
   }
 
   .main > .main-header {
-    top: 125px;
+    top: calc(var(--menu-offset, 0px) + 20px);
   }
 
   .main > .sub-description {
@@ -237,5 +242,16 @@
 
   .main > .sub-description img {
     max-width: 100%;
+  }
+
+  .main::after {
+    display: none;
+  }
+}
+
+
+@media only screen and (max-width:600px) {
+  .thumbnails {
+    margin-top: calc(var(--menu-offset, 0px) + 20px);
   }
 }

@@ -62,8 +62,9 @@
     inset: 0 auto 0 0;
   }
 
-  .main {
-    padding-top: 125px;
+  #projects-main > .mains,
+  #projects-sub .main-header {
+    margin-top: calc(var(--menu-offset, 0px) + 20px);
   }
 
   .main-images {
@@ -71,13 +72,6 @@
     width: calc(100% - 300px - 110px);
   }
 
-  .main::after {
-    inset: 125px 0 auto;
-  }
-
-  .main-header {
-    padding-top: 120px;
-  }
 
   #projects-sub {
     position: fixed;
@@ -132,10 +126,10 @@
   .thumbnail-img {
     margin-left: auto;
   }
-  
-  #projects-main {
+
+  /* #projects-main {
     padding-top: 100px;
-  }
+  } */
   
   /* Give the fixed scroll container the same backdrop as the body. */
   #c-projects,
@@ -154,10 +148,6 @@
 
   .main {
     padding: 0 20px;
-  }
-
-  .main::after {
-    box-shadow: none;
   }
 
   .main-header {
@@ -205,6 +195,7 @@
   .main > .main-header,
   .main > .sub-description {
     /* position: relative; */
+    width: 100%;
     padding: 0 2px;
     box-sizing: border-box;
     color: white;

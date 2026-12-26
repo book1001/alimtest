@@ -40,8 +40,10 @@ async function loadJson() {
   // -------------------------
   // PROJECTS 렌더링
   // -------------------------
-  const thumbnailCol = document.querySelector("#c-thumbnails");
-  thumbnailCol.innerHTML = "";
+  const thumbnailCol = document.getElementById("c-thumbnails");
+  const thumbnailGrid = document.createElement("div");
+  thumbnailGrid.className = "thumbnails";
+  thumbnailCol.replaceChildren(thumbnailGrid);
 
 
   const indexList = document.querySelector("#index-list");
@@ -113,7 +115,7 @@ async function loadJson() {
 
         const thumbnailNumber = document.createElement("div");
         thumbnailNumber.className = "thumbnail-number";
-        thumbnailNumber.textContent = String(thumbnailCol.childElementCount + 1).padStart(2, "0");
+        thumbnailNumber.textContent = String(thumbnailGrid.childElementCount + 1).padStart(2, "0");
 
         atag.appendChild(thumbnailNumber);
         atag.appendChild(img);
@@ -127,7 +129,7 @@ async function loadJson() {
           categoryList.classList.remove("list-match");
         });
 
-        thumbnailCol.appendChild(categoryList);
+        thumbnailGrid.appendChild(categoryList);
       }
 
     });

@@ -98,21 +98,13 @@ async function loadJson() {
   const newsMain = document.querySelector("#news-main");
   const newsBlocks = document.querySelector("#news-blocks");
 
-  const header = document.createElement("div");
-  header.className = "h-top";
-  header.innerHTML = filter.innerHTML;
-  header.querySelectorAll("button").forEach(button => {
-    button.classList.remove("filter-showall", "filter-category");
-    button.removeAttribute("onclick");
-  });
-
   const blocks = document.createElement("div");
   blocks.className = "blocks";
   const mains = document.createElement("div");
   mains.className = "mains";
 
-  newsBlocks.replaceChildren(header, blocks);
-  newsMain.replaceChildren(header.cloneNode(true), mains);
+  newsBlocks.replaceChildren(blocks);
+  newsMain.replaceChildren(mains);
 
   data.Projects.forEach((project, projectIndex) => {
 
@@ -373,8 +365,13 @@ loadJson().then(() => {
   dividerObserver.observe(newsMain);
   cards.forEach(card => dividerObserver.observe(card));
   // dividers.forEach(({ label }) => dividerObserver.observe(label));
-  updateDividers();
 
+  updateMenuOffset();
+  window.addEventListener("menuoffsetchange", () => {
+    updateDividers();
+    updateActiveSub();
+  });
+  updateDividers();
   updateActiveSub();
 
   const savedFilter = localStorage.getItem("activeFilter");
@@ -544,11 +541,9 @@ function parseHashParams() {
 
 function getNewsContentTop(newsMain) {
   const top = newsMain.getBoundingClientRect().top + newsMain.clientTop;
-  const header = newsMain.querySelector(":scope > .h-top");
-  if (!header || !header.getClientRects().length) return top;
-
-  const gap = parseFloat(getComputedStyle(header).marginBottom) || 0;
-  return top + header.getBoundingClientRect().height + gap;
+  const mains = newsMain.querySelector(".mains");
+  const marginTop = mains ? parseFloat(getComputedStyle(mains).marginTop) : 0;
+  return top + (marginTop || 0);
 }
 
 function updateActiveSub() {

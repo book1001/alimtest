@@ -194,11 +194,17 @@ figcaption {
   align-content: start;
   overflow-x: hidden;
   overflow-y: auto;
-  z-index: 2;
+  z-index: 3;
   /* 
   padding: 0 0 0 10px;
   
   z-index: 3; */
+}
+
+#c-thumbnails > .thumbnails {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: inherit;
 }
 
 .thumbnail {

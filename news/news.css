@@ -22,12 +22,6 @@
   display: none !important;
 }
 
-.h-top {
-  display: none;
-  pointer-events: none;
-  width: 100%;
-}
-
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
@@ -162,11 +156,9 @@
 
 
 @media only screen and (max-width:1100px) {
-  .h-top {
-    padding-top: 28px;
-    margin-bottom: 20px;
-    display: flex;
-    flex-wrap: wrap;
+  .blocks,
+  .mains {
+    margin-top: calc(var(--menu-offset, 0px) + 20px);
   }
 
   #c-filter {
@@ -174,8 +166,7 @@
     border-left: none;
   }
 
-  #c-filter button,
-  .h-top button {
+  #c-filter button {
     margin-left: 0;
   }
 

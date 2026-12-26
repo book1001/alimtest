@@ -14,7 +14,7 @@
   left: 0;
   padding-left: calc(var(--body-col1) - 10px);
   box-sizing: content-box;
-  width: calc(100% - var(--body-col1) - var(--body-col1));
+  width: calc(100% - var(--body-col1) - var(--body-col1) + 10px);
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
@@ -253,7 +253,7 @@ cursor: zoom-in;
   }
 
   .cv {
-    width: calc(100% - 14px);
+    width: 100%;
   }
 
   .list-item {
@@ -287,6 +287,10 @@ cursor: zoom-in;
     grid-template-areas: 
       "bio"
       "."; 
+  }
+
+  .cv {
+    width: calc(100% - 14px);
   }
 
   #c-thumbnails {

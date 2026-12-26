@@ -231,8 +231,10 @@ async function loadJson() {
   renderBio(data.Bio || []);
   const aboutCv = document.querySelector("#about-cv");
   aboutCv.innerHTML = "";
-  const thumbnails = document.getElementById("c-thumbnails");
-  thumbnails.replaceChildren();
+  const thumbnailCol = document.getElementById("c-thumbnails");
+  const thumbnailGrid = document.createElement("div");
+  thumbnailGrid.className = "thumbnails";
+  thumbnailCol.replaceChildren(thumbnailGrid);
 
   const fragment = document.createDocumentFragment();
   Object.entries(data).forEach(([objectName, items]) => {
@@ -331,7 +333,7 @@ async function loadJson() {
 
       listItem.appendChild(info);
       addMore(listItem, item);
-      addThumbnail(thumbnails, listItem, item);
+      addThumbnail(thumbnailGrid, listItem, item);
       cvList.appendChild(listItem);
       
     });

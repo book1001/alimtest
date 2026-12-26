@@ -57,7 +57,7 @@ function openProject(target, behavior) {
   thumbnails.classList.add("active");
   loadImagesIn(target);
   projectList.scrollTo({
-    top: target.offsetTop,
+    top: target.offsetTop - menuOffset,
     behavior: mobileWork.matches ? "instant" : behavior
   });
   updateActiveSub();
@@ -121,13 +121,17 @@ async function loadJson() {
   // PROJECTS 렌더링
   // -------------------------
   const projects = document.querySelector("#projects-main");
-  projects.innerHTML = "";
+  const mains = document.createElement("div");
+  mains.className = "mains";
+  projects.replaceChildren(mains);
 
   const descriptionCol = document.querySelector("#projects-sub");
   descriptionCol.innerHTML = "";
 
-  const thumbnailCol = document.querySelector("#c-thumbnails");
-  thumbnailCol.innerHTML = "";
+  const thumbnailCol = document.getElementById("c-thumbnails");
+  const thumbnailGrid = document.createElement("div");
+  thumbnailGrid.className = "thumbnails";
+  thumbnailCol.replaceChildren(thumbnailGrid);
 
 
   data.Projects.forEach((project, projectIndex) => {
@@ -325,17 +329,17 @@ async function loadJson() {
 
         const thumbnailNumber = document.createElement("div");
         thumbnailNumber.className = "thumbnail-number";
-        thumbnailNumber.textContent = String(thumbnailCol.childElementCount + 1).padStart(2, "0");
+        thumbnailNumber.textContent = String(thumbnailGrid.childElementCount + 1).padStart(2, "0");
 
         atag.appendChild(thumbnailNumber);
         atag.appendChild(img);
         categoryList.appendChild(atag);
-        thumbnailCol.appendChild(categoryList);
+        thumbnailGrid.appendChild(categoryList);
       }
 
     });
 
-    projects.appendChild(card);
+    mains.appendChild(card);
     descriptionCol.appendChild(desc);
   });
 
@@ -352,6 +356,8 @@ loadJson().then(() => {
   const projectsMain = document.querySelector("#projects-main");
   projectsMain.addEventListener("scroll", updateActiveSub);
 
+  updateMenuOffset();
+  window.addEventListener("menuoffsetchange", updateActiveSub);
   updateActiveSub();
 
   const savedFilter = localStorage.getItem("activeFilter");
@@ -500,14 +506,14 @@ function parseHashParams() {
 
 
 const subTrigger = 100;
-document.getElementById("projects-main").style.setProperty("--sub-trigger", subTrigger + "px");
+
 
 // All visible dividers share the current body background.
 function updateDividerColor() {
   const background = getComputedStyle(document.body).backgroundColor;
   const [red, green, blue] = background.match(/[0-9.]+/g).map(Number);
   const brightness = 0.299 * red + 0.587 * green + 0.114 * blue;
-  document.body.style.setProperty("--divider-color", brightness < 128 ? "white" : "black");
+  document.body.style.setProperty("--divider-color", brightness < 128 ? "gray" : "black");
 }
 
 updateDividerColor();
@@ -553,7 +559,7 @@ function updateActiveSub() {
     const rect = main.getBoundingClientRect();
     main.classList.toggle("at-top", rect.top <= 0);
 
-    if (rect.top <= subTrigger) {
+    if (rect.top <= Math.max(subTrigger, menuOffset) + 0.5) {
       activeIndex = index;
     }
 

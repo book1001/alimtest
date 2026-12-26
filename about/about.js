@@ -191,31 +191,37 @@ function addRelated(listItem, item) {
   if (related.childElementCount) listItem.appendChild(related);
 }
 
+function expandThumbnailItem(listItem) {
+  const toggle = listItem.querySelector(".more-toggle");
+  if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
+}
+
 function addThumbnail(container, listItem, item) {
   const src = item.Thumbnail?.trim();
   if (!src) return;
 
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "thumbnail";
+  const thumbnail = document.createElement("div");
+  thumbnail.className = "thumbnail";
   const image = document.createElement("img");
   image.className = "thumbnail-img";
   image.src = src;
-  image.alt = [item.Semeter || item.Year, item.Title].filter(Boolean).join(" — ");
-  button.appendChild(image);
-  button.addEventListener("click", () => {
-    const toggle = listItem.querySelector(".more-toggle");
-    if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
-    const panel = listItem.closest(".c-about");
-    const margin = parseFloat(getComputedStyle(listItem).scrollMarginTop) || 0;
-    const offset = listItem.getBoundingClientRect().top - panel.getBoundingClientRect().top;
-    panel.scrollTo({
-      top: panel.scrollTop + offset - margin,
-      left: 0,
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
-    });
+  image.alt = item.Title || "View details";
+
+  listItem.id = "about-item-" + (container.childElementCount + 1);
+  const link = document.createElement("a");
+  link.href = "#" + listItem.id;
+  link.appendChild(image);
+  thumbnail.appendChild(link);
+
+  link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, "", link.href);
+    expandThumbnailItem(listItem);
+    const mobile = window.matchMedia("only screen and (max-width:600px)").matches;
+    listItem.scrollIntoView({ behavior: mobile ? "instant" : "smooth", block: "start" });
   });
-  container.appendChild(button);
+  container.appendChild(thumbnail);
 }
 
 async function loadJson() {
@@ -337,6 +343,12 @@ async function loadJson() {
   });
 
   aboutCv.appendChild(fragment);
+
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.id.startsWith("about-item-") && aboutCv.contains(target)) {
+    expandThumbnailItem(target);
+    target.scrollIntoView();
+  }
 }
 
 

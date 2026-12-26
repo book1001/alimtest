@@ -12,9 +12,9 @@
   position: fixed;
   top: 0;
   left: 0;
-  padding-left: 101px;
+  padding-left: var(--body-col1);
   box-sizing: content-box;
-  width: calc(100% - 110px - 110px);
+  width: calc(100% - var(--body-col1) - var(--body-col1));
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;

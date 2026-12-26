@@ -125,11 +125,14 @@
     grid-template-columns: 1fr 1fr;
   }
 
-  /* #c-thumbnails.active {
-    width: 100%;
-  } */
+  .thumbnail-number {
+    display: block;
+  }
 
-
+  .thumbnail-img {
+    margin-left: auto;
+  }
+  
   #projects-main {
     padding-top: 100px;
   }

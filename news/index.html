@@ -36,27 +36,24 @@
         line-height: 19px;
       }
 
-      .header-title.clickable {
+      .block.clickable {
+        cursor: pointer;
+      }
+
+      .block.clickable .header-title {
         display: flex;
         flex-direction: column;
         text-align: center;
-        cursor: pointer;
         text-shadow: none;
         transition: text-shadow 0.3s ease;
       }
 
-      .block:has(.header-title.clickable:hover) .header-title.clickable,
-      .block:has(.header-title.clickable:hover) .mablockin-date,
-      .block:has(.header-title.clickable:hover) .block-location,
-      .block:has(.header-title.clickable:hover) .block-note,
-      .block.active .header-title.clickable,
-      .block.active .block-date,
-      .block.active .block-location,
-      .block.active .block-note  {
-        color: var(--color-news); 
-        /* text-shadow: 0 0px 6px #f595f3; */
+      .block.clickable:hover,
+      .block.clickable:hover *,
+      .block.clickable.active .header-title,
+      .block.clickable.active .block-note {
+        color: var(--color-news);
       }
-
 
       .header-title .material-symbols-outlined {
         font-size: var(--font-size-body);
@@ -108,11 +105,7 @@
     <div id="c-filter"></div>
 
     <div class="vr vr-news"></div>
-
     <button type="button" id="close" aria-label="Close news" aria-controls="news-main"><span class="material-symbols-outlined">close</span></button>
-
-    <!-- <div class="vr" style="position: fixed; top: 0; left: 50%;"></div> -->
-    <!-- <div class="vr" style="position: fixed; top: 0; right: 110px;"></div> -->
 
     <!-- ============================================================================= -->
     <!-- script -->

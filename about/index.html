@@ -29,46 +29,48 @@
     <!-- ============================================================================= -->
     <style>
 
-      .cv hr {
-        position: static;
-        z-index: auto;
-        border-top-color: white;
-        mix-blend-mode: difference;
-      }
-
       .list-item.has-more {
         grid-template-columns: auto minmax(0, 1fr) auto;
       }
 
 
       /* Keep a visible arrow when the web font is unavailable. */
-      html:not(.symbols-ready) .more-toggle span { font-size: 0; }
+      html:not(.symbols-ready) .more-toggle span { 
+        font-size: 0; 
+      }
+
       html:not(.symbols-ready) .more-toggle span::before {
         content: "";
         border: 6px solid transparent;
         border-bottom: 0;
         border-top-color: currentColor;
       }
-      .more-toggle[aria-expanded="true"] span::before { transform: rotate(180deg); }
+
+      .more-toggle[aria-expanded="true"] span::before { 
+        transform: rotate(180deg); 
+      }
+
       #about-cv .list-item.has-more {
         min-width: 0;
         cursor: s-resize;
       }
+
       #about-cv .list-item.has-more:has(.more-toggle[aria-expanded="true"]) {
         cursor: n-resize;
       }
+
       #about-cv .list-item.has-more.selecting-text:active,
       #about-cv .list-item.has-more.selecting-text:active * {
         cursor: text;
       }
-      .list-item.has-more a { cursor: pointer; }
+
+      .list-item.has-more a { 
+        cursor: pointer; 
+      }
 
 
       
-      .list-item.has-more .website { 
-        /* display: block;  */
-        width: fit-content; 
-      }
+
       .more-media:not([hidden]) {
         grid-column: 1 / -1;
         grid-row: 2;
@@ -83,29 +85,40 @@
         user-select: none;
         -webkit-user-select: none;
       }
-      .list-item:has(.semester) .more-media { padding-left: 122px; }
+
+      .list-item:has(.semester) .more-media { 
+        padding-left: 122px; 
+      }
 
       dialog:-internal-dialog-in-top-layer::backdrop {
         background-color: transparent !important;
       }
-      .more-media > * { flex: none; width: min(320px, 68vw); margin: 0; }
-      .more-media figure :is(img, video) { width: 100%; }
-      .more-media :is(img, video) { display: block; height: auto; }
-      /* .more-media img { cursor: zoom-in; } */
-      .more-media.dragging, .more-media.dragging img { cursor: grabbing; }
-      .more-media figcaption { 
-        text-align: center; 
-        font-size: var(--font-size-h5);
-        margin-top: 6px; 
-      }
-      .more-media figcaption a { margin-left: .3em; }
 
+      .more-media > * { 
+        flex: none; 
+        width: min(320px, 68vw); 
+        margin: 0; 
+      }
+
+      .more-media figure :is(img, video) { 
+        width: 100%; 
+      }
+
+      .more-media :is(img, video) { 
+        display: block; 
+        height: auto; 
+      }
 
 
 
       /* Let clicks pass through the empty part of the fixed menu. */
-      #menu-container .menu-list { pointer-events: none; }
-      #menu-container .menu-list button { pointer-events: auto; }
+      #menu-container .menu-list { 
+        pointer-events: none; 
+      }
+
+      #menu-container .menu-list button { 
+        pointer-events: auto; 
+      }
 
       .list-item > .related {
         position: absolute;
@@ -119,21 +132,6 @@
         font-size: var(--font-size-h5);
         line-height: 20px;
       }
-
-      #c-thumbnails.active {
-        flex-direction: column;
-        flex-wrap: nowrap;
-        width: 100px;
-      }
-
-      /* .thumbnail {
-        max-width: 100px;
-        background: black;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      } */
-
 
     </style>
 

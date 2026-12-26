@@ -106,8 +106,13 @@ async function loadJson() {
     button.removeAttribute("onclick");
   });
 
-  newsBlocks.replaceChildren(header);
-  newsMain.replaceChildren(header.cloneNode(true));
+  const blocks = document.createElement("div");
+  blocks.className = "blocks";
+  const mains = document.createElement("div");
+  mains.className = "mains";
+
+  newsBlocks.replaceChildren(header, blocks);
+  newsMain.replaceChildren(header.cloneNode(true), mains);
 
   data.Projects.forEach((project, projectIndex) => {
 
@@ -164,7 +169,7 @@ async function loadJson() {
         atag.href = "#" + project.Identifier;
 
         if (descriptionHTML) {
-          categoryList.style.cursor = "pointer";
+          categoryList.classList.add("clickable");
         }
 
         categoryList.addEventListener("click", (e) => {
@@ -229,8 +234,6 @@ async function loadJson() {
             icon.textContent = "arrow_forward";
 
             title.appendChild(icon);
-
-            title.classList.add("clickable");
           }
 
           blcokHeader.appendChild(title);
@@ -307,15 +310,15 @@ async function loadJson() {
         categoryList.dataset.index = projectIndex;
         categoryList.dataset.identifier = project.Identifier;
 
-        newsBlocks.appendChild(categoryList);
+        blocks.appendChild(categoryList);
       }
 
     });
 
     if (descriptionHTML) {
-      newsMain.appendChild(card);
+      mains.appendChild(card);
     }
-    // newsMain.appendChild(card);
+
   });
 
   initProjectImageObserver();
@@ -539,6 +542,15 @@ function parseHashParams() {
 }
 
 
+function getNewsContentTop(newsMain) {
+  const top = newsMain.getBoundingClientRect().top + newsMain.clientTop;
+  const header = newsMain.querySelector(":scope > .h-top");
+  if (!header || !header.getClientRects().length) return top;
+
+  const gap = parseFloat(getComputedStyle(header).marginBottom) || 0;
+  return top + header.getBoundingClientRect().height + gap;
+}
+
 function updateActiveSub() {
 
   // 클릭으로 이동 중일 때는 active 변경 금지
@@ -554,7 +566,7 @@ function updateActiveSub() {
     return;
   }
 
-  const newsMainTop = newsMain.getBoundingClientRect().top;
+  const newsMainTop = getNewsContentTop(newsMain);
 
   let activeMain = mains[0];
 
@@ -711,7 +723,7 @@ async function openProject(identifier, behavior = "smooth") {
 
   function alignTarget() {
     const top = newsMain.scrollTop + target.getBoundingClientRect().top
-      - newsMain.getBoundingClientRect().top - newsMain.clientTop;
+      - getNewsContentTop(newsMain);
     newsMain.scrollTo({ top, behavior });
   }
 

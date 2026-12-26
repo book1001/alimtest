@@ -138,6 +138,11 @@
   z-index: 2;
 }
 
+.cv-header hr {
+  border: 1px solid white;
+  mix-blend-mode: difference;
+}
+
 
 /* ============================================================================= */
 /* cv-list */
@@ -216,6 +221,25 @@
 
 .more img {
   filter: invert(1);
+}
+
+.more-media.dragging, 
+.more-media.dragging img { 
+  cursor: grabbing; 
+}
+
+/* .more-media img { 
+cursor: zoom-in; 
+} */
+
+.more-media figcaption { 
+  font-size: var(--font-size-h5);
+  text-align: center; 
+  margin-top: 6px; 
+}
+
+.more-media figcaption a {
+  margin-left: 3px; 
 }
 
 /* ============================================================================= */

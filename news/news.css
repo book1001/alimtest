@@ -67,7 +67,7 @@
 .block-date,
 .block-location,
 .block-note {
-  text-align: center;
+  /* text-align: center; */
 }
 
 .block-header {
@@ -96,7 +96,7 @@
 }
 
 .block-note {
-  margin: 9px 0 20px 0;
+  margin: 9px 0 20px 8px;
   font-size: 13px;
   /* font-variation-settings: "SRFF" 10, "wght" 350, "slnt" 0; */
   font-variation-settings: "SRFF" 0, "wght" 400, "slnt" 0;

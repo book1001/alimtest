@@ -192,7 +192,6 @@ figcaption {
   height: 100dvh;
   display: grid;
   align-content: start;
-  gap: 10px 0;
   overflow-x: hidden;
   overflow-y: auto;
   z-index: 2;
@@ -204,6 +203,7 @@ figcaption {
 
 .thumbnail {
   position: relative;
+  margin-bottom: 10px;
   font-size: 0;
   /* position: relative;
   width: 100px;

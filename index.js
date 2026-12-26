@@ -208,7 +208,7 @@ function filterSender(filterName) {
   });
   
 
-  updateActiveSub();
+  // updateActiveSub();
 }
 
 

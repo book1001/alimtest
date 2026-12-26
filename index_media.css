@@ -121,19 +121,15 @@
   }
 
   #c-thumbnails {
-    display: ruby;
-    width: 100%;
+    width: calc(100% - 10px);
+    grid-template-columns: 1fr 1fr;
     padding-top: 100px;
   }
 
-  #c-thumbnails.active {
+  /* #c-thumbnails.active {
     width: 100%;
-  }
+  } */
 
-  .thumbnail {
-    max-width: none;
-    width: 50%;
-  }
 
   #projects-main {
     padding-top: 100px;
@@ -199,10 +195,10 @@
     z-index: 10;
   }
 
-  #c-thumbnails, #c-thumbnails.active {
+  /* #c-thumbnails, #c-thumbnails.active {
     width: 100%;
     box-sizing: border-box;
-  }
+  } */
 
   .main > .main-header,
   .main > .sub-description {

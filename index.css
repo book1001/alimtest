@@ -161,7 +161,7 @@ figcaption {
   position: fixed;
   top: 0;
   right: 0;
-  width: 110px;
+  width: var(--body-col1);
   height: 100%;
   padding: 2px 0 0 0;
   overflow-x: hidden;
@@ -185,34 +185,45 @@ figcaption {
 /*Thumbnails */
 /* ============================================================================= */
 #c-thumbnails {
-  display: flex;
+  position: fixed;
+  top: 0;
+  right: var(--body-col1);
+  width: var(--body-col1);
+  height: 100dvh;
+  display: grid;
+  gap: 10px 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
   gap: 10px;
-  position: fixed;
-  top: 0;
-  right: var(--body-col1);
-  height: 100%;
+  
+  
+  
+  
   padding: 0 0 0 10px;
-  overflow-x: hidden;
-  overflow-y: auto;
-  z-index: 3;
+  
+  z-index: 3; */
 }
 
 .thumbnail {
   position: relative;
+  font-size: 0;
+  /* position: relative;
   width: 100px;
   padding: 0;
+  transition: filter 0.3s ease-in-out, opacity 0.3s ease-in-out; */
   /* height: 135px;
   background: black;
-  display: flex;
+  
   align-items: center;
   justify-content: center; */
 }
 
 .thumbnail-number {
-  display: none;
+  /* display: none; */
   position: absolute;
   top: 0;
   right: -1px;
@@ -222,8 +233,8 @@ figcaption {
 }
 
 .thumbnail-img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
+  width: calc(100% - 10px);
+  aspect-ratio: 500 / 333;
   object-fit: contain;
   background: black;
 }

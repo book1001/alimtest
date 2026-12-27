@@ -4,10 +4,6 @@
     "<p>Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.</p>",
     "<p>By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.</p>"
   ],
-  "Text2": [
-    "<p>Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.</p>",
-    "<p>By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.</p>"
-  ],
   "Img1": [
     "/work/img_zoom/Detail_2016_Experiment_1.png",
     "/work/#Experiment"
@@ -21,20 +17,12 @@
     "/work/#InterPrint"
   ],
   "Img4": [
-    "/work/img_main/Detail_2025_AnotherDay_2.jpeg",
-    "/work/#AnotherDay"
-  ],
-  "Img5": [
-    "/work/img_main/Detail_2025_AnotherDay_window.jpeg",
-    "/work/#AnotherDay"
+    "/0_icon/footer_m.svg",
+    "/work/#WritingMachine"
   ]
 },
 {
   "Text1": [
-    "<p>Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.</p>",
-    "<p>By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.</p>"
-  ],
-  "Text2": [
     "<p>Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.</p>",
     "<p>By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.</p>"
   ],
@@ -43,20 +31,38 @@
     "/work/#Experiment"
   ],
   "Img2": [
-    "/work/img_main/Detail_2025_Drops_1.png",
-    "/work/#Drops"
+    "/work/img_main/Detail_2022_DotDotDot.png",
+    "/work/#DotDotDot"
   ],
   "Img3": [
-    "/work/img_main/Detail_2019_Five_sketch2.png",
-    "/work/#PalmTree"
+    "/work/img_zoom/Detail_2022_DotDotDot_ruler1.png",
+    "/work/#DotDotDot"
   ],
   "Img4": [
-    "/work/img_main/Detail_2025_AnotherDay_2.jpeg",
-    "/work/#AnotherDay"
+    "/0_icon/footer_m.svg",
+    "/work/#WritingMachine"
+  ]
+},
+{
+  "Text1": [
+    "<p>Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.</p>",
+    "<p>By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.</p>"
   ],
-  "Img5": [
-    "/work/img_main/Detail_2025_AnotherDay_window.jpeg",
-    "/work/#AnotherDay"
+  "Img1": [
+    "/work/img_zoom/Detail_2016_Experiment_1.png",
+    "/work/#Experiment"
+  ],
+  "Img2": [
+    "/work/img_main/Detail_2025_InterPrint_side.jpeg",
+    "/work/#InterPrint"
+  ],
+  "Img3": [
+    "/work/img_main/Detail_2015_SpookyDecember_ink.png",
+    "/work/#SpookyDecember"
+  ],
+  "Img4": [
+    "/0_icon/footer_m.svg",
+    "/work/#WritingMachine"
   ]
 }
 ]

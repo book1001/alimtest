@@ -1,10 +1,23 @@
 @media only screen and (max-width:1600px) {
-  #index-preview {
+  #index-preview  {  
     grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "col1 col2";
   }
 
-  .preview-wide {
+  .footer {
     display: none;
+  }
+
+  #index-img1 {
+    position: static;
+    width: 100%;
+  }
+
+  #index-list {
+    margin: 20px 0 20px 0;
+    width: 100%;
   }
 
 }
@@ -66,7 +79,7 @@
   #index-preview {
     left: 0;
     width: calc(100% - var(--body-col1));
-    padding-top: 80px;
+    padding-top: calc(var(--menu-offset, 0px) + 20px);
   }
 
   #projects-main::after {
@@ -135,7 +148,7 @@
   .thumbnails {
     margin-top: calc(var(--menu-offset, 0px) + 20px);
   }
-  
+
   .thumbnail-number {
     display: block;
   }

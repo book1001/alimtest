@@ -250,8 +250,3 @@
 }
 
 
-@media only screen and (max-width:600px) {
-  .thumbnails {
-    margin-top: calc(var(--menu-offset, 0px) + 20px);
-  }
-}

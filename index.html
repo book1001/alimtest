@@ -14,13 +14,12 @@
     <link rel="stylesheet" href="/index.css">
     <link rel="stylesheet" href="/index_media.css">
     <style>
-      #index-list .list-item {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0;
-        padding: 0;
-        overflow-wrap: anywhere;
+      #index-preview [id^="index-img"] img {
+        display: block;
+        width: 100%;
+        height: auto;
       }
+
 
       #index-list .list-number {
         font-variant-numeric: tabular-nums;
@@ -50,37 +49,27 @@
   
     <div id="c-thumbnails"></div>
 
-    <div class="index-preview">
+    <div id="index-preview">
       <div style="padding-top: 2px;">
-        <div style="padding-left: 12px;">
-          <p>
-            Hello, my name is Halim. I am a multidisciplinary graphic designer originally from Seoul, South Korea. I have a background as a mobile UX Designer at Samsung and completed my MFA degree at the Rhode Island School of Design.
-          </p>
-          <p>
-            By embracing diverse media, from print to digital, I strive to explore new possibilities in graphic design. I love to weave humor, storytelling, and poetic computation together, and utilize this mix to advocate for the power of positivity and brightness.
-          </p>
-        </div>
-        <figure>
-           <img style="width: 100%;" src="/work/img_main/Detail_2022_DotDotDot.png">
-          <!-- <img style="width: 100%;" src="/work/img_main/Detail_2025_Drops_1.png"> -->
-          <!-- <figcaption>Drops from the Air—2025</figcaption> -->
-        </figure>
-        <figure>
-          <img style="width: 100%;" src="/work/img_main/Detail_2025_InterPrint_poster1.jpg">
-          <!-- <img style="width: 100%;" src="/work/img_main/Detail_2019_Five_sketch2.png"> -->
-          <!-- <figcaption>Drops from the Air—2025</figcaption> -->
-        </figure>
+        <div id="index-text1" style="padding-left: 12px;"></div>
+        <div id="index-img2" style="margin-bottom: 20px;"></div>
+        <div id="index-img3"></div>
       </div>
 
-      <div>
-        <figure>
-          <img style="width: 100%;" src="/work/img_zoom/Detail_2016_Experiment_1.png">
-          <!-- <figcaption>Experiment—2016</figcaption> -->
-        </figure>
-
+      <div style="position: relative;">
+        <div id="index-img1"></div>
         <div id="index-list"></div>
+        <div style="position: absolute; left: 50%; bottom: 0px; transform: translate(-50%, 0);">
+          <img src="./0_icon/footer_2.svg" style="height: 25px;">
+          <!-- <img src="./0_icon/footer_1.svg" style="height: 10px;"> -->
+        </div>
       </div>
 
+      <div class="preview-wide">
+        <div id="index-text2"></div>
+        <div id="index-img4" style="margin-bottom: 20px;"></div>
+        <div id="index-img5"></div>
+      </div>
     </div>
 
     <!-- ============================================================================= -->

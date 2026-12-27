@@ -1,3 +1,65 @@
+async function loadIndexPreview() {
+  const response = await fetch("./index.json");
+  if (!response.ok) throw new Error("index.json: " + response.status);
+  const entries = await response.json();
+  if (!entries.length) return;
+
+  const key = "indexPreview:lastIndex";
+  let previous = -1;
+  try {
+    previous = Number(sessionStorage.getItem(key) ?? -1);
+  } catch {
+    // Storage may be disabled. Still render a random preview.
+  }
+
+  const choices = entries.map((_, index) => index)
+    .filter(index => entries.length === 1 || index !== previous);
+  const selected = choices[Math.floor(Math.random() * choices.length)];
+  const entry = entries[selected];
+
+  const preview = document.getElementById("index-preview");
+  const fallback = preview.lastElementChild || preview;
+
+  for (const [field, value] of Object.entries(entry)) {
+    if (!/^(Text|Img)\d+$/.test(field)) continue;
+
+    const id = "index-" + field.toLowerCase();
+    let slot = document.getElementById(id);
+    if (!slot) {
+      slot = document.createElement("div");
+      slot.id = id;
+      fallback.appendChild(slot);
+    }
+
+    if (field.startsWith("Text")) {
+      slot.innerHTML = Array.isArray(value) ? value.join("") : value ?? "";
+      continue;
+    }
+
+    if (!Array.isArray(value) || !value[0]) continue;
+    const [src, href] = value;
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = href ? href.split("#")[1] || "View project" : "";
+    if (href) {
+      const link = document.createElement("a");
+      link.href = href;
+      link.appendChild(img);
+      slot.replaceChildren(link);
+    } else {
+      slot.replaceChildren(img);
+    }
+  }
+
+  try {
+    sessionStorage.setItem(key, String(selected));
+  } catch {
+    // The preview remains usable without storage.
+  }
+}
+
+loadIndexPreview().catch(console.error);
+
 async function loadJson() {
   const data = await fetch("./work/work.json")
     .then(res => res.json());

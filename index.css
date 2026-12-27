@@ -240,21 +240,18 @@ figcaption {
   background: black;
 }
 
-.index-preview {
+#index-preview {
   position: fixed;
   top: 0;
   left: 110px;
   width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
   height: 100%;
   display: grid; 
-  grid-auto-columns: 1fr; 
-  grid-auto-rows: 1fr; 
-  grid-template-columns: 1fr 1fr; 
+  grid-template-columns: 1fr 1fr 1fr; 
   gap: 0px 10px; 
   overflow-x: hidden;
   overflow-y: auto;
 }
-
 
 /* ============================================================================= */
 /* About */
@@ -276,6 +273,14 @@ figcaption {
   border-top: 2px solid black;
 }
 
+
+#index-list .list-item {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  gap: 0;
+  padding: 0;
+}
+
 .list-item {
   position: relative;
   display: grid;
@@ -284,11 +289,6 @@ figcaption {
   /* margin-left: 9px; */
   padding: 4px 0 4px 0;
   border-bottom: 2px solid black;        
-}
-
-.list-year {
-  position: absolute;
-  right: 0;
 }
 
 .list-category {

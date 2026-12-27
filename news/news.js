@@ -226,8 +226,8 @@ async function loadJson() {
             icon.textContent = "circle";
             // icon.textContent = "○";
 
-            title.prepend(icon);
-            // title.appendChild(icon);
+            // title.prepend(icon);
+            title.appendChild(icon);
           }
 
           blcokHeader.appendChild(title);

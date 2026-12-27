@@ -57,17 +57,17 @@
 
 .block-img {
   width: 100%;
-  background: black;
+  /* background: black;
+  aspect-ratio: 3 / 4;
+  object-fit: contain; */
 }
 
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
 .block-header,
-.block-date,
-.block-location,
 .block-note {
-  /* text-align: center; */
+  text-align: center;
 }
 
 .block-header {
@@ -96,7 +96,7 @@
 }
 
 .block-note {
-  margin: 9px 0 20px 8px;
+  margin: 9px 0 20px 0;
   font-size: 13px;
   /* font-variation-settings: "SRFF" 10, "wght" 350, "slnt" 0; */
   font-variation-settings: "SRFF" 0, "wght" 400, "slnt" 0;

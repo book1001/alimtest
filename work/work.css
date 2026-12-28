@@ -230,8 +230,14 @@
     padding: 0 2px;
   }
 
+  .main {
+    --work-header-top: calc(var(--menu-offset, 0px) + 20px);
+    display: flex;
+    flex-direction: column;
+  }
+
   .main > .main-header {
-    top: calc(var(--menu-offset, 0px) + 20px);
+    top: var(--work-header-top);
   }
 
   .main > .sub-description {
@@ -245,8 +251,21 @@
     max-width: 100%;
   }
 
-  .main::after {
-    display: none;
+  /* Place the generated divider before the title without shifting the content. */
+  #projects-main .main::after {
+    order: -1;
+    position: sticky;
+    inset: var(--work-header-top) auto auto;
+    visibility: visible;
+    flex: 0 0 1px;
+    margin-bottom: -1px;
+    transform: translateY(-8px);
+  }
+}
+
+@media only screen and (max-width:600px) {
+  #projects-main .main::after {
+    margin-inline: -20px;
   }
 }
 

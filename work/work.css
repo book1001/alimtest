@@ -210,9 +210,16 @@
 }
 
 @media only screen and (max-width:900px) {
+  /* Give the fixed scroll container the body's backdrop for difference blending. */
+  #c-projects,
+  #c-projects > #projects-main,
   #c-projects .mains,
   #c-projects .main {
     background-color: inherit;
+  }
+
+  #c-projects > #projects-main {
+    transition: none;
   }
 
   #c-projects > #projects-sub,
@@ -230,14 +237,8 @@
     padding: 0 2px;
   }
 
-  .main {
-    --work-header-top: calc(var(--menu-offset, 0px) + 20px);
-    display: flex;
-    flex-direction: column;
-  }
-
   .main > .main-header {
-    top: var(--work-header-top);
+    top: calc(var(--menu-offset, 0px) + 20px);
   }
 
   .main > .sub-description {
@@ -246,26 +247,27 @@
     mix-blend-mode: difference;
   }
 
+  .main > .main-header,
+  .main > .sub-description {
+    /* position: relative; */
+    width: 100%;
+    padding: 0 2px;
+    box-sizing: border-box;
+    color: white;
+    mix-blend-mode: difference;
+  }
 
-  .main > .sub-description img {
+
+  /* .main > .sub-description img {
     max-width: 100%;
+  } */
+
+  .sub-description img {
+    display: none !important;
   }
 
-  /* Place the generated divider before the title without shifting the content. */
-  #projects-main .main::after {
-    order: -1;
-    position: sticky;
-    inset: var(--work-header-top) auto auto;
-    visibility: visible;
-    flex: 0 0 1px;
-    margin-bottom: -1px;
-    transform: translateY(-8px);
-  }
-}
-
-@media only screen and (max-width:600px) {
-  #projects-main .main::after {
-    margin-inline: -20px;
+  .main::after {
+    display: none;
   }
 }
 

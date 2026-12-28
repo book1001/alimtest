@@ -245,23 +245,6 @@
     box-sizing: border-box;
   } */
 
-  .main > .main-header,
-  .main > .sub-description {
-    /* position: relative; */
-    width: 100%;
-    padding: 0 2px;
-    box-sizing: border-box;
-    color: white;
-    mix-blend-mode: difference;
-  }
-
-  .main > .sub-description {
-    margin-top: 17px;
-  }
-
-  .sub-description img {
-    display: none !important;
-  }
 
   .main .main-images {
     width: 100%;

@@ -336,12 +336,22 @@ loadJson().then(() => {
   const newsMain = document.querySelector("#news-main");
   // Exclude the first pixel so a 1px rule disappears at the viewport edge.
   const dividerObserver = new IntersectionObserver(entries => {
+    if (mobileNews.matches) return;
     for (const entry of entries) {
       entry.target.style.visibility = entry.boundingClientRect.top <= 0 ? "hidden" : "";
     }
   }, { root: newsMain, rootMargin: "-1px 0px 0px 0px", threshold: 0.01 });
 
-  newsMain.querySelectorAll(".news-divider hr").forEach(hr => dividerObserver.observe(hr));
+  const rules = newsMain.querySelectorAll(".news-divider hr");
+  function syncDividerVisibility() {
+    dividerObserver.disconnect();
+    for (const hr of rules) {
+      if (mobileNews.matches) hr.style.removeProperty("visibility");
+      else dividerObserver.observe(hr);
+    }
+  }
+  mobileNews.addEventListener("change", syncDividerVisibility);
+  syncDividerVisibility();
 
   newsMain.addEventListener("scroll", updateActiveSub, { passive: true });
   updateMenuOffset();

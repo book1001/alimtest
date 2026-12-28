@@ -245,12 +245,219 @@ figcaption {
   top: 0;
   left: 110px;
   width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
+  /* height: 100%; */
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  /* display: grid;
+  box-sizing: border-box;
+  padding: 10px;
+  gap: 10px 20px;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: 1fr auto;
+
+  grid-template-areas:
+    "col1 b c"
+    "col1 f f"; */
+}
+
+.index-grid {
+  display: grid;
+  min-height: 100%;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  gap: 20px 10px;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: 1fr auto;
+
+  grid-template-areas:
+    "col1 b c"
+    "col1 f f";
+}
+
+.index-grid img {
+  margin: auto;
+}
+
+/* .col1 {
+  grid-area: col1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+} */
+
+.a,
+.b,
+.c,
+.d {
+  /* background: yellow; */
+}
+
+.e,
+.f {
+  /* background: cyan; */
+}
+
+.a {
+  flex-shrink: 0;
+}
+
+.b {
+  grid-area: b;
+  align-self: start;
+}
+
+.c {
+  grid-area: c;
+  align-self: start;
+}
+
+.col1 {
+  grid-area: col1;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  min-width: 0;
+}
+
+.d {
+  width: 100%;
+}
+
+#index-img3,
+#index-img3 > a {
+  display: block;
+  width: 100%;
+}
+
+#index-preview #index-img3 img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* .col1 {
+  grid-area: col1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 10px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.d {
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: lime;
+}
+
+#index-img3,
+#index-img3 > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#index-preview #index-img3 img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+} */
+
+.f {
+  grid-area: f;
+}
+
+#index-icon1 {
+  display: flex;
+}
+#index-icon1 img {
+  width: 25px;
+}
+
+/* #index-preview {
+  position: fixed;
+  top: 0;
+  left: 110px;
+  width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  display: grid;
+  width: 100%;
+  height: 100dvh;
+  box-sizing: border-box;
+  padding: 10px;
+  gap: 10px 20px;
+
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto 1fr auto;
+
+  grid-template-areas:
+    "a b c"
+    "d f f"
+    "e f f";
+}
+
+.box1,
+.box2,
+.box3 {
+  align-self: start;
+}
+
+.box1 {
+  grid-area: a;
+  background: yellow;
+}
+
+.box2 {
+  grid-area: b;
+  background: yellow;
+}
+
+.box3 {
+  grid-area: c;
+  background: yellow;
+}
+
+.box4 {
+  grid-area: d;
+  background: lime;
+}
+
+.box5 {
+  grid-area: e;
+  background: cyan;
+}
+
+.box6 {
+  grid-area: f;
+  align-self: end;
+  background: cyan;
+} */
+
+
+/* #index-preview {
+  position: fixed;
+  top: 0;
+  left: 110px;
+  width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
   height: 100%;
   overflow-x: hidden;
   overflow-y: auto;
   display: grid;
   grid-template-columns: 1fr 2fr;
-  grid-template-rows: auto auto;
+  grid-template-rows: 1fr auto;
   gap: 0px 10px;
   grid-template-areas:
     "col1 col2"
@@ -289,9 +496,21 @@ figcaption {
 #index-img4 {
   position: absolute;
   left: 0;
-  bottom: 0;
+  bottom: 30px;
   width: 100%;
 }
+
+#index-icon1 {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0);
+  height: 30px;
+}
+
+#index-icon1 img {
+  height: 20px;
+} */
 
 /* ============================================================================= */
 /* About */
@@ -299,7 +518,7 @@ figcaption {
 #index-list {
   margin: 9px 0 20px 0;
   border-top: 2px solid black;
-  width: calc(50% - 5px);
+  width: 100%;
 }
 
 

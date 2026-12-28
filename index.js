@@ -37,9 +37,12 @@ async function loadIndexPreview() {
     }
 
     if (!Array.isArray(value) || !value[0]) continue;
-    const [src, href] = value;
+    const [src, href, style] = value;
     const img = document.createElement("img");
     img.src = src;
+    if (typeof style === "string" && style.trim()) {
+      img.setAttribute("style", style);
+    }
     img.alt = href ? href.split("#")[1] || "View project" : "";
     if (href) {
       const link = document.createElement("a");

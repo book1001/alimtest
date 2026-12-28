@@ -36,7 +36,8 @@
   ],
   "Img3": [
     "/work/img_zoom/Detail_2022_DotDotDot_ruler1.png",
-    "/work/#DotDotDot"
+    "/work/#DotDotDot",
+    "width: 60%; margin-top: 10%;"
   ],
   "Img4": [
     "/0_icon/footer_m.svg",
@@ -58,7 +59,8 @@
   ],
   "Img3": [
     "/work/img_main/Detail_2015_SpookyDecember_ink.png",
-    "/work/#SpookyDecember"
+    "/work/#SpookyDecember",
+    "width: 35%; margin-top: 15%;"
   ],
   "Img4": [
     "/0_icon/footer_m.svg",

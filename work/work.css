@@ -210,8 +210,8 @@
 }
 
 @media only screen and (max-width:900px) {
-  #c-projects,
-  #projects-main {
+  #c-projects .mains,
+  #c-projects .main {
     background-color: inherit;
   }
 
@@ -239,6 +239,7 @@
     color: white;
     mix-blend-mode: difference;
   }
+
 
   .main > .sub-description img {
     max-width: 100%;

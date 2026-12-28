@@ -138,9 +138,9 @@
   height: 1px;
   pointer-events: none;
   z-index: 3;
-  background: red;
-  /* background: white;
-  mix-blend-mode: difference; */
+  /* background: red; */
+  background: white;
+  mix-blend-mode: difference;
 }
 
 #news-main p {

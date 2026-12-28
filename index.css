@@ -259,7 +259,7 @@ figcaption {
   --preview-left: 110px;
   --preview-right: calc(var(--body-col1) * 2);
 
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;

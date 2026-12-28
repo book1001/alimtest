@@ -78,7 +78,8 @@
       /* Span both columns without changing either scroll area. */
       .news-divider {
         position: fixed;
-        inset: var(--news-top, -1px) 0 auto;
+        inset: 0 0 auto;
+        transform: translateY(-1px);
         height: 1px;
         pointer-events: none;
         z-index: 3;

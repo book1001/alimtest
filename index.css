@@ -129,9 +129,23 @@ figcaption {
 }
 
 .menu-blur {
+  -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black var(--menu-offset),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    black var(--menu-offset),
+    transparent 100%
+  );
   pointer-events: none;
   z-index: 3;
+  /* backdrop-filter: blur(5px);
+  pointer-events: none;
+  z-index: 3; */
 }
 
 .menu-border {
@@ -167,7 +181,7 @@ figcaption {
   overflow-x: hidden;
   overflow-y: auto;
   mix-blend-mode: difference;
-  z-index: 2;
+  z-index: 4;
 }
 
 #c-filter button {

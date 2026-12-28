@@ -325,7 +325,7 @@ async function loadJson() {
 loadJson().then(() => {
 
   const newsMain = document.querySelector("#news-main");
-  newsMain.addEventListener("scroll", updateActiveSub);
+
 
   const cards = [...newsMain.querySelectorAll(".main")];
   // Blend against the full page, outside the fixed project column.
@@ -343,26 +343,28 @@ loadJson().then(() => {
   });
 
   function updateDividers() {
-    const bounds = cards.map(card => card.getBoundingClientRect());
-    // const heights = dividers.map(({ label }) => label.offsetHeight);
+    // Read all positions before writing transforms. Keep fractional scroll offsets.
+    const tops = cards.map(card => card.getBoundingClientRect().top);
+    const viewportHeight = window.innerHeight;
     dividers.forEach(({ line, label }, index) => {
-      const rect = bounds[index];
-      const top = Math.round(rect.top);
-      const position = top > 0 && top < window.innerHeight ? top + "px" : "-1px";
-      if (line.style.getPropertyValue("--news-top") !== position) {
-        line.style.setProperty("--news-top", position);
-      }
-      // CSS adds 1px below the divider. Pin the label until the card pushes it up.
-      // const stickyTop = Math.min(Math.max(top + 1, 0), rect.bottom - heights[index]);
-      // const labelTop = (stickyTop - 1) + "px";
-      const labelTop = top + "px";
-      if (label.style.getPropertyValue("--news-top") !== labelTop) {
-        label.style.setProperty("--news-top", labelTop);
-      }
+      const top = tops[index];
+      const transform = `translateY(${top}px)`;
+      const lineTransform = top > 0 && top < viewportHeight ? transform : "translateY(-1px)";
+      if (line.style.transform !== lineTransform) line.style.transform = lineTransform;
+      if (label.style.transform !== transform) label.style.transform = transform;
     });
   }
 
-  newsMain.addEventListener("scroll", updateDividers, { passive: true });
+  let scrollFrame = 0;
+  newsMain.addEventListener("scroll", () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      updateDividers();
+      updateActiveSub();
+    });
+  }, { passive: true });
+
   const dividerObserver = new ResizeObserver(updateDividers);
   dividerObserver.observe(newsMain);
   cards.forEach(card => dividerObserver.observe(card));

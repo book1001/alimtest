@@ -266,7 +266,8 @@ figcaption {
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
-  pointer-events: none;
+  box-sizing: border-box;
+  /* pointer-events: none; */
 }
 
 .index-grid {
@@ -277,7 +278,7 @@ figcaption {
   margin-bottom: 10px;
   box-sizing: border-box;
   gap: 20px 10px;
-  pointer-events: auto;
+  /* pointer-events: auto; */
 
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: 1fr auto;

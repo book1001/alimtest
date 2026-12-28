@@ -236,11 +236,13 @@
 
   .news-open #news-blocks {
     visibility: hidden;
+    /* pointer-events: none; */
   }
 
   .news-open #news-main,
   .news-open #close {
     display: block;
+    pointer-events: auto;
   }
 
   body:not(.news-open) .news-divider {

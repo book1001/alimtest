@@ -244,12 +244,12 @@
 
   #news-main .news-divider {
     left: 0;
-    width: auto;
+    width: 100%;
     right: calc(-1 * var(--news-gutter));
   }
 
   #news-main .mains {
-    width: calc(100% - var(--news-gutter));
+    width: 100%;
   }
 
   .news-open #news-blocks {
@@ -267,6 +267,9 @@
     padding: 0 20px;
   }
 
+  .news-side-label {
+    right: 0;
+  }
 }
 
 @media only screen and (max-width:450px) {

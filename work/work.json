@@ -45,8 +45,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_1.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2025_Drops_3.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2000\" height=\"2500\" src=\"./img_main/Detail_2025_Drops_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2000\" height=\"1400\" src=\"./img_main/Detail_2025_Drops_3.png\" style=\"width: 100%;\">\n</div>",
         "<div class=\"workview1\">\n<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" src=\"./img_main/Detail_2025_Drops_2.mp4\" onclick=\"zoomIn(this)\" style=\"width: 100%;\"></video>\n</div>"
       ],
       "Images_Sub": []
@@ -109,8 +109,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_ScrapWorld_1.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1000\" height=\"625\" src=\"./img_main/Detail_2024_ScrapWorld_2.png\" style=\"width: 100%;\">\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3583\" height=\"2190\" src=\"./img_main/Detail_2024_ScrapWorld_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1920\" height=\"1080\" src=\"./img_main/Detail_2024_ScrapWorld_2.png\" style=\"width: 100%;\">\n</div>"
       ]
     },
     {
@@ -148,14 +148,14 @@
       "Thumbnail": "Thumbnail_2023_FrozenIslandLive.png",
       "Description": [
         "This publication translates <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button> <button onclick=\"window.open('https://frozenisland.live','_blank')\" class=\"font-description-btn\">(–frozenisland.live)</button> into a physical form. As a gift from <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button>, a set of perforated, lick-and-stick stamps is presented on its cover.",
-        "<img src=\"./img_main/Detail_2023_FrozenIslandLive_tagging.gif\" style=\"width: 100%; display: block;\">",
+        "<img width=\"300\" height=\"450\" src=\"./img_main/Detail_2023_FrozenIslandLive_tagging.gif\" style=\"width: 100%; display: block;\">",
         "Each stamp is a mini-portal that takes readers to surprising moments on Google Maps. By tagging the stamp with their phones, people can travel to strange and beautiful places in the world.",
         "The oval circles used throughout “Frozen Island. Live” are indicative of the Earth, the viewing eyes of users, and the idea of a portal."
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<div><img class=\"center\" src=\"./img_main/Detail_2023_FrozenIslandLive_cover_open.gif\" style=\"width: 50%; padding-bottom: 10%;\"></div>\n</div>",
-        "<div class=\"workview2\" style=\"column-gap: 0px; padding-bottom: 100px;\">\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.3,4.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.7,8.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2023_FrozenIslandLive_body.gif\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.37,38.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"center\" src=\"./img_main/Detail_2023_FrozenIslandLive_cover_flip.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2023_FrozenIslandLive_stamps.png\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<div><img class=\"center\" width=\"1140\" height=\"1520\" src=\"./img_main/Detail_2023_FrozenIslandLive_cover_open.gif\" style=\"width: 50%; padding-bottom: 10%;\"></div>\n</div>",
+        "<div class=\"workview2\" style=\"column-gap: 0px; padding-bottom: 100px;\">\n<div><img class=\"zoomIn center\" width=\"1500\" height=\"2000\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.3,4.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1500\" height=\"2000\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.7,8.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1400\" height=\"1520\" src=\"./img_main/Detail_2023_FrozenIslandLive_body.gif\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1500\" height=\"2000\" src=\"./img_main/Detail_2023_FrozenIslandLive_p.37,38.png\" style=\"width: 100%; padding-bottom: 20%;\"></div>\n<div><img class=\"center\" width=\"1500\" height=\"1050\" src=\"./img_main/Detail_2023_FrozenIslandLive_cover_flip.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1500\" height=\"1050\" src=\"./img_main/Detail_2023_FrozenIslandLive_stamps.png\" style=\"width: 100%;\"></div>\n</div>"
       ]
     },
     {
@@ -172,13 +172,13 @@
         "As an open canvas, anyone can type what they want on the website. During the class, it was used as a chat room, drawing tool, sign-up sheet, Q&A, and a space to complain about being hungry. Further, this website encourages visitors to connect with students and their work. When visitors click on the names floating on the website, they can visit students' Instagram pages.",
         "In addition to these social purposes, it was utilized as a shortcut to collect class materials that are scattered in Google Drives and Are.na.",
         "<button onclick=\"window.open('https://toolsupsidedown.com','_blank')\" class=\"font-description-btn\">–toolsupsidedown.com</button>",
-        "<p class=\"font-description\">\n<img class=\"left\" src=\"./img_main/Detail_2023_TUD_type_1.gif\" style=\"width: calc(100% - 10px); display: block;\">\n<br>\nCourse Description ↓\n<br><br>\n“Tools Upside Down” discovers new ways to use tools by hacking, twisting, and flipping them. Including contemporary digital tools, students will be encouraged to bring the tools from their own fields of expertise. By exploring and subverting all the tools we use, the course places a strong emphasis on experimental processes and outcomes.\n<br><br>\nCo-taught with <button onclick=\"window.open('https://dowonyoo.com','_blank')\" class=\"font-description-btn\">Dowon Yoo</button>\n<br><br>\n</p>"
+        "<p class=\"font-description\">\n<img class=\"left\" width=\"300\" height=\"200\" src=\"./img_main/Detail_2023_TUD_type_1.gif\" style=\"width: calc(100% - 10px); display: block;\">\n<br>\nCourse Description ↓\n<br><br>\n“Tools Upside Down” discovers new ways to use tools by hacking, twisting, and flipping them. Including contemporary digital tools, students will be encouraged to bring the tools from their own fields of expertise. By exploring and subverting all the tools we use, the course places a strong emphasis on experimental processes and outcomes.\n<br><br>\nCo-taught with <button onclick=\"window.open('https://dowonyoo.com','_blank')\" class=\"font-description-btn\">Dowon Yoo</button>\n<br><br>\n</p>"
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2023_TUD_1.gif\" style=\"width: 100%;\"></div>\n</div>",
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2023_TUD_2.gif\" style=\"width: 100%;\"></div>\n</div>",
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2023_TUB_signup_1.gif\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1500\" height=\"844\" src=\"./img_main/Detail_2023_TUD_1.gif\" style=\"width: 100%;\"></div>\n</div>",
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1500\" height=\"844\" src=\"./img_main/Detail_2023_TUD_2.gif\" style=\"width: 100%;\"></div>\n</div>",
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1462\" height=\"1106\" src=\"./img_main/Detail_2023_TUB_signup_1.gif\" style=\"width: 100%;\"></div>\n</div>"
       ]
     },
     {
@@ -197,8 +197,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main//Detail_2020_iAm_p.3,4,5.jpg\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview2\">\n<div><img class=\"zoomIn\" src=\"./img_main//Detail_2020_iAm_p.6,7.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main//Detail_2020_iAm_p.12,13.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2020_iAm_p.8,9.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2020_iAm_p.14,15.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2020_iAm_p.8,10,11.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2020_iAm_p.16,17.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2020_iAm_p.18,19.jpg\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main//Detail_2020_iAm_p.3,4,5.jpg\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview2\">\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main//Detail_2020_iAm_p.6,7.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main//Detail_2020_iAm_p.12,13.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main/Detail_2020_iAm_p.8,9.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main/Detail_2020_iAm_p.14,15.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main/Detail_2020_iAm_p.8,10,11.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main/Detail_2020_iAm_p.16,17.jpg\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"2000\" height=\"1360\" src=\"./img_main/Detail_2020_iAm_p.18,19.jpg\" style=\"width: 100%;\"></div>\n</div>"
       ]
     },
     {
@@ -218,8 +218,8 @@
       "Description_Kr": [],
       "Images": [
         "<div class=\"video-16-9\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/387102413?color=ffffff&title=0&byline=0&portrait=0\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2018_BarcodeBand_R1.gif\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview2\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2018_BarcodeBand_2.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2018_BarcodeBand_6.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2018_BarcodeBand_3.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2018_BarcodeBand_4.png\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"900\" height=\"507\" src=\"./img_main/Detail_2018_BarcodeBand_R1.gif\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview2\">\n<div><img class=\"zoomIn\" width=\"900\" height=\"507\" src=\"./img_main/Detail_2018_BarcodeBand_2.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"900\" height=\"507\" src=\"./img_main/Detail_2018_BarcodeBand_6.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"900\" height=\"507\" src=\"./img_main/Detail_2018_BarcodeBand_3.gif\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn\" width=\"1920\" height=\"1080\" src=\"./img_main/Detail_2018_BarcodeBand_4.png\" style=\"width: 100%;\"></div>\n</div>"
       ]
     },
     {
@@ -255,14 +255,12 @@
         "“able”, which implies ability and possibility, is a variable font of which users can change the width freely.",
         "From the idea that “able” looks like rubber bands, I made a webpage where users can play around with the font. The width of “able” changes with the movement of the user’s mouse, and whenever users hit the Random button, a random word and image related to the versatile uses of rubber bands pop up.",
         "<img width=\"1080 \" height=\"1529\" src=\"./img_main/Detail_2021_able_PhantomGlide.jpg\" style=\"width: 80%; height: auto; display: block;\">",
-        "Every single page can be printed as a postcard, and the original website where the images were downloaded can be shown when the mouse moves to the bottom-right most area.",
-        "<img width=\"1080 \" height=\"1080\" src=\"./img_main/Detail_2021_able_StudioDogu_1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
-        "<img width=\"1080 \" height=\"1080\" src=\"./img_main/Detail_2021_able_StudioDogu_2.jpg\" style=\"width: 80%; height: auto; display: block;\">"
+        "Every single page can be printed as a postcard, and the original website where the images were downloaded can be shown when the mouse moves to the bottom-right most area."
       ],
       "Description_Kr": [],
       "Images": [
         "<div class=\"video-16-10\" style=\"padding-bottom: 40px;\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/700106058?h=d26e8e47dd\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2021_able.svg\" style=\"width: 100%;\">\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1960\" height=\"1000\" src=\"./img_main/Detail_2021_able.svg\" style=\"width: 100%;\">\n</div>"
       ]
     },
     {
@@ -276,7 +274,7 @@
       "Thumbnail": "Thumbnail_2022_AndOn.png",
       "Description": [
         "“And On And On” was created by following the process of office work.",
-        "<img class=\"left\" src=\"./img_main/Detail_2022_AndOn_printer.gif\" style=\"width: calc(100% - 10px); display: block;\">",
+        "<img class=\"left\" width=\"300 \" height=\"300\" src=\"./img_main/Detail_2022_AndOn_printer.gif\" style=\"width: calc(100% - 10px); display: block;\">",
         "Each letter was designed by using Google Sheets and then printed out with a home printer. I glued the edges of the papers together, put the connected papers into the printer, and hit the print button while making a loop of the papers.",
         "<img class=\"center\" src=\"./img_main/Detail_2022_AndOn_roll.jpg\" style=\"width: 50%; display: block;\">",
         "As a printer does not recognize the end of the loop, it continuously prints, and the letters of the expression “And On And On” automatically go through the printer over and over."
@@ -304,7 +302,7 @@
       "Description_Kr": [],
       "Images": [
         "<div class=\"video-16-9\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/722226260?h=4aabd4e909\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"workview1\">\n<img class=\"center\" src=\"./img_main/Detail_2022_ThePortal_Open.gif\" style=\"width: 80%;\">\n<img class=\"center\" src=\"./img_main/Detail_2022_ThePortal_Providence,Eiffel.gif\" style=\"width: 80%;\">\n</div>"
+        "<div class=\"workview1\">\n<img class=\"center\" width=\"540 \" height=\"304\" src=\"./img_main/Detail_2022_ThePortal_Open.gif\" style=\"width: 80%;\">\n<img class=\"center\" width=\"540 \" height=\"304\" src=\"./img_main/Detail_2022_ThePortal_Providence,Eiffel.gif\" style=\"width: 80%;\">\n</div>"
       ]
     },
     {
@@ -318,7 +316,7 @@
       "Thumbnail": "Thumbnail_2021_IceAndFire.png",
       "Description": [
         "“A Song of Ice and Fire” is a book generated by code. When I run the script, the pages of the book are automatically created, and the images on the left side of the book are converted into the images on the right side.",
-        "<img src=\"./img_main/Detail_2021_IceAndFire_animated.gif\" style=\"width: calc(100% - 10px); display: block;\">",
+        "<img width=\"626 \" height=\"441\" src=\"./img_main/Detail_2021_IceAndFire_animated.gif\" style=\"width: calc(100% - 10px); display: block;\">",
         "The facial expressions of the generated images reminded me of the sense of madness I felt when watching “Game of Thrones.” As a result, I named my book after the original novel behind the TV series — “A Song of Ice and Fire.”"
       ],
       "Description_Kr": [],
@@ -341,13 +339,13 @@
       "Description": [
         "\"Nemo Nemo\" is a script that converts videos into pixelated illustrations, which allows you to produce/derive animated gif images or png sequences from the original video.",
         "I put the pixelated cat generated by \"Nemo Nemo\" onto my MacBook touch bar to create a motion poster.",
-        "<img class=\"left\" src=\"./img_main/Detail_2022_NemoNemo1.gif\" style=\"width: calc(100% - 10px);\">"
+        "<img class=\"left\" width=\"1099 \" height=\"300\" src=\"./img_main/Detail_2022_NemoNemo1.gif\" style=\"width: calc(100% - 10px);\">"
       ],
       "Description_Kr": [],
       "Images": [
         "<div class=\"video-16-10\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/688606851?h=d3201d4ec6\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
         "<div class=\"video-16-10\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/688606936?h=cf34a31fc8\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"mobileView font-description\">\n<img src=\"./img_main/Detail_2022_NemoNemo1.gif\" style=\"width: 100%; padding-bottom: 40px;\">\n\"Nemo Nemo\" is a script that converts videos into pixelated illustrations, which allows you to produce/derive animated gif images or png sequences from the original video.\n<br><br>\nI put the pixelated cat generated by \"Nemo Nemo\" onto my MacBook touch bar to create a motion poster.\n</div>"
+        "<div class=\"mobileView font-description\">\n<img width=\"1099 \" height=\"300\" src=\"./img_main/Detail_2022_NemoNemo1.gif\" style=\"width: 100%; padding-bottom: 40px;\">\n\"Nemo Nemo\" is a script that converts videos into pixelated illustrations, which allows you to produce/derive animated gif images or png sequences from the original video.\n<br><br>\nI put the pixelated cat generated by \"Nemo Nemo\" onto my MacBook touch bar to create a motion poster.\n</div>"
       ]
     },
     {
@@ -361,7 +359,7 @@
       "Thumbnail": "Thumbnail_2019_Five.png",
       "Description": [
         "In “Now We Are Five”, one of David Sedaris’ essays, he reminisces about his lost sister and reflects on his previous indifference toward her.",
-        "<img class=\"left zoomIn\" src=\"./img_main/Detail_2019_Five_Sedaris.svg\" style=\"width: 50%; display: block;\">",
+        "<img class=\"left zoomIn\" width=\"166 \" height=\"983\" src=\"./img_main/Detail_2019_Five_Sedaris.svg\" style=\"width: 50%; display: block;\">",
         "Throughout “Now We Are Five”, Sedaris apologizes for his indifference toward Tiffany. In my writing, \"Five”, I apologize for forgetting my aunts."
       ],
       "Description_Kr": [],
@@ -418,7 +416,7 @@
       "Thumbnail": "Thumbnail_2015_Numbering.png",
       "Description": [
         "Numbering is a participatory form of typography that users can do themselves. People can draw figures and characters freely on grids that consist of circular and rectangular shapes.",
-        "<img class=\"center\" src=\"./img_main/Detail_2015_Numbering_moving.gif\" style=\"width: 90%; display: block;\">",
+        "<img class=\"center\" width=\"500 \" height=\"500\" src=\"./img_main/Detail_2015_Numbering_writing.gif\" style=\"width: 90%; display: block;\">",
         "<img class=\"center\" src=\"./img_main/Detail_2015_Numbering_alim.png\" style=\"width: 85%; display: block;\">"
       ],
       "Description_Kr": [],
@@ -438,7 +436,7 @@
       "Thumbnail": "Thumbnail_2015_SpookyDecember.png",
       "Description": [
         "By only using Riso black ink, I intended to give the impression of neon spot colors. The pink graphic on the poster is made using pink color paper.",
-        "<img class=\"center\" src=\"./img_main/Detail_2015_SpookyDecember_ink.png\" style=\"width: 50%; display: block;\">"
+        "<img class=\"center\" width=\"150 \" height=\"500\" src=\"./img_main/Detail_2015_SpookyDecember_ink.png\" style=\"width: 50%; display: block;\">"
       ],
       "Description_Kr": [],
       "Images": [
@@ -465,28 +463,6 @@
       ]
     },
     {
-      "Identifier": "CubeZeroZeroSix",
-      "Title": "Cube Zero Zero × Six",
-      "Category": "Digital, Website",
-      "Year": "2019",
-      "Related_Work": "",
-      "Bg": "white",
-      "Color": "black",
-      "Thumbnail": "Thumbnail_2019_CubeZeroZeroSix.png",
-      "Description": [
-        "Cube Zero Zero × Six takes its motif from the film Cube (1997).",
-        "<img class=\"left\" src=\"./img_main/Detail_2019_CubeZeroZeroSix_R1.gif\" style=\"width: calc(100% - 10px); display: block;\">",
-        "When users type any film title on the search bar, reviews of the film are sorted into negative and positive categories by machine learning. While positive reviews are represented as blue cubes, negative reviews are shown as red cubes.",
-        "Based on the web data, Cube Zero Zero × Six continuously grows as an artificial web organism."
-      ],
-      "Description_Kr": [],
-      "Images": [
-        "<div class=\"video-16-10\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/387108036\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"workview1\">\n<div><img src=\"./img_main/Detail_2019_CubeZeroZeroSix_1.gif\" style=\"width: 100%;\"></div>\n</div>",
-        "<div class=\"workview1\">\n<div><img src=\"./img_main/Detail_2019_CubeZeroZeroSix_2.png\" style=\"width: 100%;\"></div>\n</div>"
-      ]
-    },
-    {
       "Identifier": "Experiment",
       "Title": "Experiment",
       "Category": "Poster, Practice",
@@ -497,7 +473,7 @@
       "Thumbnail": "Thumbnail_2016_Experiment.png",
       "Description": [
         "“Experiment” was created as a project for cost-efficiency. Using my old home printer, I produced prints similar to screen-printing outcomes.",
-        "<img class=\"left\" src=\"./img_main/Detail_2016_Experiment_pinter.png\" style=\"width: 90%; display: block;\">"
+        "<img class=\"left\" width=\"250 \" height=\"253\" src=\"./img_main/Detail_2016_Experiment_pinter.png\" style=\"width: 90%; display: block;\">"
       ],
       "Description_Kr": [],
       "Images": [
@@ -518,8 +494,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2021_KIAS_SoundStudy.gif\" style=\"width: 100%;\"></div>\n</div>",
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2021_KIAS_Universality.gif\" style=\"width: 100%;\"></div>\n</div>",
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1900 \" height=\"1000\" src=\"./img_main/Detail_2021_KIAS_SoundStudy.gif\" style=\"width: 100%;\"></div>\n</div>",
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1900 \" height=\"760\" src=\"./img_main/Detail_2021_KIAS_Universality.gif\" style=\"width: 100%;\"></div>\n</div>",
         "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2021_KIAS_Infosphere.jpg\" style=\"width: 100%;\"></div>\n</div>"
       ]
     }

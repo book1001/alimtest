@@ -100,10 +100,17 @@
   }
 
   #index-preview {
+    --preview-left: 0px;
+    --preview-right: var(--body-col1);
+
+    padding-top: calc(var(--menu-offset, 0px) + 20px);
+  }
+
+  /* #index-preview {
     left: 0;
     width: calc(100% - var(--body-col1));
     padding-top: calc(var(--menu-offset, 0px) + 20px);
-  }
+  } */
 
   #projects-main::after {
     inset: 0 auto 0 0;

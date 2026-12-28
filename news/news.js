@@ -334,6 +334,15 @@ async function loadJson() {
 loadJson().then(() => {
 
   const newsMain = document.querySelector("#news-main");
+  // Exclude the first pixel so a 1px rule disappears at the viewport edge.
+  const dividerObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.style.visibility = entry.boundingClientRect.top <= 0 ? "hidden" : "";
+    }
+  }, { root: newsMain, rootMargin: "-1px 0px 0px 0px", threshold: 0.01 });
+
+  newsMain.querySelectorAll(".news-divider hr").forEach(hr => dividerObserver.observe(hr));
+
   newsMain.addEventListener("scroll", updateActiveSub, { passive: true });
   updateMenuOffset();
   window.addEventListener("menuoffsetchange", updateActiveSub);

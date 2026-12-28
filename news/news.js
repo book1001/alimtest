@@ -134,10 +134,7 @@ async function loadJson() {
 
     const descriptionHTML = formatNewsDescription(project.Description)
       + formatNewsDescription(project.Description_Kr);
-    if (descriptionHTML) {
-      card.innerHTML = prepareLazyImages(descriptionHTML);
-      applyNewsTypography(card);
-    }
+
 
 
 
@@ -315,7 +312,12 @@ async function loadJson() {
       const label = document.createElement("div");
       label.className = "news-side-label";
       renderNewsText(label, [project.Title, project.Date].filter(Boolean).join(" — "));
-      card.append(line, label);
+      const contents = document.createElement("div");
+      contents.className = "news-contents";
+      contents.innerHTML = prepareLazyImages(descriptionHTML);
+      applyNewsTypography(contents);
+
+      card.append(line, label, contents);
       mains.appendChild(card);
     }
 

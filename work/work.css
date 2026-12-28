@@ -250,14 +250,16 @@
   .main > .main-header,
   .main > .sub-description {
     /* position: relative; */
-    width: 100%;
+    width: calc(100% - 110px);
     padding: 0 2px;
     box-sizing: border-box;
     color: white;
     mix-blend-mode: difference;
   }
 
-
+  .main {
+    padding: 0 20px;
+  }
   /* .main > .sub-description img {
     max-width: 100%;
   } */
@@ -272,3 +274,9 @@
 }
 
 
+@media only screen and (max-width:600px) {
+  .main > .main-header,
+  .main > .sub-description {
+    width: 100%;
+  }
+}

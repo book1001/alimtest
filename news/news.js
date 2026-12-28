@@ -130,7 +130,6 @@ async function loadJson() {
       ...years
     );
     card.dataset.index = projectIndex;
-    card.dataset.sideLabel = [project.Title, project.Date].filter(Boolean).join(" — ");
     card.id = project.Identifier;
 
     const descriptionHTML = formatNewsDescription(project.Description)
@@ -310,6 +309,13 @@ async function loadJson() {
     });
 
     if (descriptionHTML) {
+      const line = document.createElement("div");
+      line.className = "news-divider";
+      line.setAttribute("aria-hidden", "true");
+      const label = document.createElement("div");
+      label.className = "news-side-label";
+      renderNewsText(label, [project.Title, project.Date].filter(Boolean).join(" — "));
+      card.append(line, label);
       mains.appendChild(card);
     }
 
@@ -325,57 +331,9 @@ async function loadJson() {
 loadJson().then(() => {
 
   const newsMain = document.querySelector("#news-main");
-
-
-  const cards = [...newsMain.querySelectorAll(".main")];
-  // Blend against the full page, outside the fixed project column.
-  const dividers = cards.map(card => {
-    const line = document.createElement("div");
-    line.className = "news-divider";
-    line.setAttribute("aria-hidden", "true");
-    // Keep the pink text outside the divider's difference blend.
-    const label = document.createElement("div");
-    label.className = "news-side-label";
-    renderNewsText(label, card.dataset.sideLabel);
-    document.body.appendChild(line);
-    card.appendChild(label);
-    return { line, label };
-  });
-
-  function updateDividers() {
-    // Read all positions before writing transforms. Keep fractional scroll offsets.
-    const tops = cards.map(card => card.getBoundingClientRect().top);
-    const viewportHeight = window.innerHeight;
-    dividers.forEach(({ line, label }, index) => {
-      const top = tops[index];
-      const transform = `translateY(${top}px)`;
-      const lineTransform = top > 0 && top < viewportHeight ? transform : "translateY(-1px)";
-      if (line.style.transform !== lineTransform) line.style.transform = lineTransform;
-      if (label.style.transform !== transform) label.style.transform = transform;
-    });
-  }
-
-  let scrollFrame = 0;
-  newsMain.addEventListener("scroll", () => {
-    if (scrollFrame) return;
-    scrollFrame = requestAnimationFrame(() => {
-      scrollFrame = 0;
-      updateDividers();
-      updateActiveSub();
-    });
-  }, { passive: true });
-
-  const dividerObserver = new ResizeObserver(updateDividers);
-  dividerObserver.observe(newsMain);
-  cards.forEach(card => dividerObserver.observe(card));
-  // dividers.forEach(({ label }) => dividerObserver.observe(label));
-
+  newsMain.addEventListener("scroll", updateActiveSub, { passive: true });
   updateMenuOffset();
-  window.addEventListener("menuoffsetchange", () => {
-    updateDividers();
-    updateActiveSub();
-  });
-  updateDividers();
+  window.addEventListener("menuoffsetchange", updateActiveSub);
   updateActiveSub();
 
   const savedFilter = localStorage.getItem("activeFilter");

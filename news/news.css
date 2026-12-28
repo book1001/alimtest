@@ -106,20 +106,40 @@
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
+/* Keep the scrollport page-wide so each card's rule can span both columns.
+   Only the content column receives input. Leave z-index auto for blending. */
 #news-main {
-  position: fixed;
-  top: 0;
-  right: 110px;
-  width: calc((100% - var(--body-col1) - var(--body-col1)) / 2);
+  --news-gutter: var(--body-col1);
+  position: absolute;
+  inset: 0 0 auto;
   height: 100dvh;
+  overflow-x: hidden;
   overflow-y: auto;
-  font-size: 0;
-  transition: background-color 0.6s ease-in-out;
+  pointer-events: none;
   font-size: 16px;
-  z-index: 2;
-  /* border-left: 1px solid gray; */
-  /* mix-blend-mode: difference;
-  color: white; */
+}
+
+#news-main .mains {
+  width: calc(50% - var(--news-gutter));
+  margin-left: auto;
+  margin-right: var(--news-gutter);
+  pointer-events: auto;
+}
+
+#news-main .main {
+  position: relative;
+}
+
+.news-divider {
+  position: absolute;
+  top: 0;
+  right: calc(-1 * var(--news-gutter));
+  width: 100vw;
+  height: 1px;
+  pointer-events: none;
+  z-index: 3;
+  background: white;
+  mix-blend-mode: difference;
 }
 
 #news-main p {
@@ -131,8 +151,8 @@
 } */
 
 .news-side-label {
-  position: fixed;
-  right: 99px;
+  position: absolute;
+  right: -11px;
   top: 1px;
   writing-mode: vertical-rl;
   white-space: nowrap;
@@ -180,17 +200,11 @@
   }
 
   #news-main {
-    right: 10px;
-    width: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    pointer-events: none;
+    --news-gutter: 10px;
   }
 
-  .mains {
+  #news-main .mains {
     width: calc(50% - 5px);
-    pointer-events: all;
   }
 
   .main {
@@ -198,7 +212,7 @@
   }
 
   .news-side-label {
-    right: 0;
+    right: -10px;
   }
 
   .block {
@@ -222,16 +236,11 @@
 
   #news-main {
     display: none;
-    /* top: 64px;
-    left: 0; */
-    width: calc(100% - 10px);
-    padding-top: 0;
-    border-left: none;
     overscroll-behavior: contain;
   }
 
-  .mains {
-    width: 100%;
+  #news-main .mains {
+    width: calc(100% - var(--news-gutter));
   }
 
   .news-open #news-blocks {
@@ -245,9 +254,6 @@
     pointer-events: auto;
   }
 
-  body:not(.news-open) .news-divider {
-    display: none;
-  }
 }
 
 @media only screen and (max-width:450px) {

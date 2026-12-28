@@ -237,6 +237,15 @@
   #news-main {
     display: none;
     overscroll-behavior: contain;
+    /* Give the difference-blended rule an opaque backdrop across both gutters. */
+    background-color: white;
+    isolation: isolate;
+  }
+
+  #news-main .news-divider {
+    left: 0;
+    width: auto;
+    right: calc(-1 * var(--news-gutter));
   }
 
   #news-main .mains {

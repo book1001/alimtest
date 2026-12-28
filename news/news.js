@@ -309,6 +309,7 @@ async function loadJson() {
       const line = document.createElement("div");
       line.className = "news-divider";
       line.setAttribute("aria-hidden", "true");
+      line.appendChild(document.createElement("hr"));
       const label = document.createElement("div");
       label.className = "news-side-label";
       renderNewsText(label, [project.Title, project.Date].filter(Boolean).join(" — "));

@@ -54,7 +54,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
+    width: calc(100% - var(--body-col1));
     height: calc(var(--menu-offset) + 28px);
     padding: 2px 0 0 0;
     overflow-x: hidden;

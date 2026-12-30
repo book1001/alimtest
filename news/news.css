@@ -34,6 +34,7 @@
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
+  z-index: 2;
   /* mix-blend-mode: difference;
   color: white; */
 }
@@ -120,7 +121,9 @@
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
-  pointer-events: none;
+
+  pointer-events: auto;
+  /* pointer-events: none; */
   font-size: 16px;
 }
 
@@ -205,12 +208,12 @@
 
   #news-blocks {
     left: 0;
-    width: 100%;
-  }
-
-  .blocks {
     width: 50%;
   }
+
+  /* .blocks {
+    width: 50%;
+  } */
 
   #news-main {
     --news-gutter: 10px;

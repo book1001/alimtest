@@ -11,6 +11,27 @@
 /* ============================================================================= */
 /*  */
 /* ============================================================================= */
+#projects-main{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  /* left: 410px;
+  width: calc(100% - 110px - 520px); */
+  height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-size: 0;
+  transition: background-color 0.6s ease-in-out;
+  /* z-index: 2; */
+  /* background: black; */
+  /* padding-top: 30px; */
+  /* display: flex;
+  flex-direction: column;
+  gap: 100px; */
+}
+
+
 /* The menu blurs the divider. The description blurs only its background. */
 #projects-main::after {
   content: "";

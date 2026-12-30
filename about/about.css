@@ -173,7 +173,7 @@
 }
 
 .list-item.has-more {
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr 45px;
 }
 
 
@@ -212,8 +212,8 @@
 }
 
 .more-toggle {
-  grid-column: 3;
-  grid-row: 1;
+  /* grid-column: 3;
+  grid-row: 1; */
   align-self: center;
   padding: 0 10px;
   line-height: 0;

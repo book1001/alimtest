@@ -29,43 +29,6 @@
     <!-- ============================================================================= -->
     <style>
 
-      /* Keep a visible arrow when the web font is unavailable. */
-      html:not(.symbols-ready) .more-toggle span { 
-        font-size: 0; 
-      }
-
-      html:not(.symbols-ready) .more-toggle span::before {
-        content: "";
-        border: 6px solid transparent;
-        border-bottom: 0;
-        border-top-color: currentColor;
-      }
-
-      .more-toggle[aria-expanded="true"] span::before { 
-        transform: rotate(180deg); 
-      }
-
-      #about-cv .list-item.has-more {
-        min-width: 0;
-        cursor: s-resize;
-      }
-
-      #about-cv .list-item.has-more:has(.more-toggle[aria-expanded="true"]) {
-        cursor: n-resize;
-      }
-
-      #about-cv .list-item.has-more.selecting-text:active,
-      #about-cv .list-item.has-more.selecting-text:active * {
-        cursor: text;
-      }
-
-      .list-item.has-more a { 
-        cursor: pointer; 
-      }
-
-
-      
-
       .more-media:not([hidden]) {
         grid-column: 1 / -1;
         grid-row: 2;
@@ -79,10 +42,6 @@
         cursor: grab;
         user-select: none;
         -webkit-user-select: none;
-      }
-
-      .list-item:has(.semester) .more-media { 
-        padding-left: 122px; 
       }
 
       dialog:-internal-dialog-in-top-layer::backdrop {
@@ -104,29 +63,15 @@
         height: auto; 
       }
 
-
-
       /* Let clicks pass through the empty part of the fixed menu. */
-      #menu-container .menu-list { 
+      /* #menu-container .menu-list { 
         pointer-events: none; 
       }
 
       #menu-container .menu-list button { 
         pointer-events: auto; 
-      }
+      } */
 
-      .list-item > .related {
-        position: absolute;
-        top: 4px;
-        right: calc(100% + 4px);
-        width: 102px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 2px;
-        font-size: var(--font-size-h5);
-        line-height: 20px;
-      }
 
     </style>
 

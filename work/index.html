@@ -34,22 +34,6 @@
         visibility: hidden;
       }
 
-
-
-      .header-title {
-        font-size: var(--font-size-body);
-        text-align: left;
-        /* transition: all .3s ease; */
-        font-weight: 400;
-        margin-block-start: 0;
-        margin-block-end: 0;
-        color: white;
-      }
-
-      .header-year {
-        color: white;
-      }
-
       /* Start the sticky track at the same threshold as the description. */
       .sub-track {
         position: absolute;
@@ -93,18 +77,6 @@
       .sub-images img {
         object-position: left 100%;
       }
-
-      /* #projects-sub {
-        position: fixed;
-        top: 0;
-        left: var(--body-col1);
-        width: 300px;
-        height: 100%;
-        overflow-y: auto;
-        mix-blend-mode: difference;
-        color: white;
-        z-index: 2;
-      } */
       
       #close-projects {
         display: none;
@@ -113,26 +85,6 @@
         right: 0;
         z-index: 3;
         cursor: pointer;
-      }
-
-      .sub {
-        position: absolute;
-        visibility: hidden;
-        pointer-events: none;
-        /* display: none; */
-        top: 0;
-        left: 0;
-        width: calc(100% - 2px);
-        height: 100%;
-        /* left: var(--col1-width);
-        width: var(--col2-1-width); */
-        
-        padding: 0 2px 0 2px;
-        overflow-y: auto;
-        /* padding: 10px calc(10px - var(--scrollbar-left)) 0 10px; */
-        /* background: white; */
-        /* transition: all .3s ease; */
-        /* color: white; */
       }
 
       .sub.active {
@@ -156,18 +108,14 @@
         z-index: -1;
       }
 
-      
-
-
-
-      .main-images img { cursor: zoom-in; }
-      #media-zoom:not([open]) { display: none; }
+      #media-zoom:not([open]) { 
+        display: none; 
+      }
     </style>
    
     <div id="c-projects">
       <div id="projects-main"></div>
       <div id="projects-sub"></div>
-      <!-- <div class="vr"></div> -->
     </div>
 
     <div id="c-thumbnails"></div>

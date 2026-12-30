@@ -8,7 +8,7 @@
 }
 
 /* ============================================================================= */
-/* Menu > Filter */
+/* Common: c-filter */
 /* ============================================================================= */
 #c-filter{
   border-left: 1px solid gray;
@@ -23,7 +23,7 @@
 }
 
 /* ============================================================================= */
-/*  */
+/* #c-news > #news-blocks */
 /* ============================================================================= */
 #news-blocks {
   position: fixed;
@@ -57,6 +57,10 @@
   font-size: 0;
 }
 
+
+/* ============================================================================= */
+/* #c-news > #news-blocks > .blocks > block */
+/* ============================================================================= */
 .block-img {
   width: 100%;
   /* background: black;
@@ -64,9 +68,6 @@
   object-fit: contain; */
 }
 
-/* ============================================================================= */
-/*  */
-/* ============================================================================= */
 .block-header,
 .block-note {
   text-align: center;
@@ -84,13 +85,8 @@
   writing-mode: vertical-rl;
   text-orientation: sideways;
   font-size: 10px;
-  color: #999999;
-}
-
-.block-date,
-.block-location { 
-  /* font-size: 13px; */
   font-variation-settings: "SRFF" 0, "wght" 450, "slnt" 0;
+  color: #999999;
 }
 
 .block-location {
@@ -105,8 +101,9 @@
   line-height: 16px;
 }
       
+
 /* ============================================================================= */
-/*  */
+/* #c-news > #news-main */
 /* ============================================================================= */
 /* Keep the scrollport page-wide so each card's rule can span both columns.
    Only the content column receives input. Leave z-index auto for blending. */
@@ -121,9 +118,7 @@
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
-
   pointer-events: auto;
-  /* pointer-events: none; */
   font-size: 16px;
 }
 
@@ -136,7 +131,26 @@
 
 #news-main .main {
   position: relative;
+  margin-bottom: 100px;
+  text-align: center;
   background-color: white;
+}
+
+
+/* ============================================================================= */
+/* #c-news > #news-main > .mains > main */
+/* ============================================================================= */
+.news-side-label {
+  position: absolute;
+  right: -11px;
+  top: 1px;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  font-size: 11px;
+  line-height: 1;
+  color: var(--color-news); 
+  pointer-events: none;
+  z-index: 5;
 }
 
 .news-divider {
@@ -158,30 +172,23 @@
   background: white;
 }
 
+.main img {
+  width: 100%;
+  height: auto;
+  margin: auto;
+}
+
+.main h2 {
+  text-align: center;
+}
+
 #news-main p {
   font-size: 16px;
 }
 
-/* #news-main img {
-  filter: invert(1);
-} */
-
-.news-side-label {
-  position: absolute;
-  right: -11px;
-  top: 1px;
-  writing-mode: vertical-rl;
-  white-space: nowrap;
-  font-size: 11px;
-  line-height: 1;
-  color: var(--color-news); 
-  pointer-events: none;
-  z-index: 5;
-}
-
 
 /* ============================================================================= */
-/* Media */
+/* Media: max-width:1400px */
 /* ============================================================================= */
 @media only screen and (max-width:1400px) {
   .block {
@@ -191,12 +198,10 @@
 }
 
 
+/* ============================================================================= */
+/* Media: max-width:1100px */
+/* ============================================================================= */
 @media only screen and (max-width:1100px) {
-  .blocks,
-  .mains {
-    margin-top: calc(var(--menu-offset, 0px) + 20px);
-  }
-
   #c-filter {
     width: 100%;
     border-left: none;
@@ -211,16 +216,21 @@
     width: 50%;
   }
 
-  /* .blocks {
-    width: 50%;
-  } */
-
   #news-main {
     --news-gutter: 10px;
   }
 
+  .blocks,
+  .mains {
+    margin-top: calc(var(--menu-offset, 0px) + 20px);
+  }
+
   #news-main .mains {
     width: calc(50% - 10px);
+  }
+
+  .block {
+    width: calc(33.33333% - 10px);
   }
 
   .main {
@@ -231,11 +241,12 @@
     right: -10px;
   }
 
-  .block {
-    width: calc(33.33333% - 10px);
-  }
 }
 
+
+/* ============================================================================= */
+/* Media: max-width:750px */
+/* ============================================================================= */
 @media only screen and (max-width:750px) {
   .vr-news {
     display: none;
@@ -259,12 +270,6 @@
     isolation: isolate;
   }
 
-  #news-main .news-divider {
-    left: 0;
-    width: 100%;
-    right: auto;
-  }
-
   #news-main .mains {
     width: 100%;
   }
@@ -280,21 +285,34 @@
     pointer-events: auto;
   }
 
+  .news-side-label {
+    right: 0;
+  }
+
+  .news-divider {
+    left: 0;
+    width: 100%;
+    right: auto;
+  }
+
   .news-contents {
     padding: 0 20px;
   }
 
-  .news-side-label {
-    right: 0;
-  }
 }
 
+/* ============================================================================= */
+/* Media: max-width:450px */
+/* ============================================================================= */
 @media only screen and (max-width:450px) {
   .block {
     width: calc(50% - 10px);
   }
 }
 
+/* ============================================================================= */
+/* Media: max-width:300px */
+/* ============================================================================= */
 @media only screen and (max-width:300px) {
   .block {
     width: 100%;
@@ -302,6 +320,12 @@
 }
 /* Older Safari ignores flex gap. The card widths already reserve this space. */
 @supports not (aspect-ratio: 1 / 1) {
-  .blocks { gap: 0; }
-  .blocks > .block { margin-right: 10px; }
+  .blocks { 
+    gap: 0; 
+  }
+
+  .blocks > .block { 
+    margin-right: 10px; 
+  }
+  
 }

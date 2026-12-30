@@ -1,22 +1,22 @@
 /* ============================================================================= */
-/*  */
+/* Common: #c-thumbnails */
 /* ============================================================================= */
 #c-thumbnails {
   right: 0;
 }
 
 /* ============================================================================= */
-/*  */
+/* c-about */
 /* ============================================================================= */
 .c-about {
   position: fixed;
   top: 0;
   left: 0;
-  padding-left: calc(var(--body-col1) - 10px);
-  box-sizing: content-box;
   width: calc(100% - var(--body-col1) - var(--body-col1) + 10px);
   height: 100vh;
   height: 100dvh;
+  padding-left: calc(var(--body-col1) - 10px);
+  box-sizing: content-box;
   overflow-x: hidden;
   overflow-y: auto;
   z-index: 3;
@@ -30,18 +30,14 @@
   overflow-y: auto;
   box-sizing: border-box;
   z-index: 2;
-  font-size: var(--font-size-body);
-
-  /* display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  column-gap: 20px; */
-
+  
   display: grid; 
   grid-template-columns: 2fr 1fr 1fr; 
   gap: 0 20px; 
   grid-template-areas: 
     "bio . ."; 
 
+  font-size: var(--font-size-body);
   color: white;
 }
 
@@ -59,7 +55,7 @@
 
 
 /* ============================================================================= */
-/* bio */
+/* c-about > about-bio > bio */
 /* ============================================================================= */
 .bio { 
   grid-area: bio; 
@@ -67,7 +63,7 @@
 
 
 /* ============================================================================= */
-/* cv */
+/* c-about > about-bio > cv */
 /* ============================================================================= */
 .cv {
   display: flex;
@@ -78,7 +74,7 @@
 }
 
 /* ============================================================================= */
-/* cv-header */
+/* c-about > about-bio > cv > cv-header */
 /* ============================================================================= */
 .cv-header {
   position: -webkit-sticky;
@@ -121,7 +117,7 @@
   pointer-events: none;
 }
 
-.cv-header-bg {
+/* .cv-header-bg {
   display: none;
   position: absolute;
   width: 100%;
@@ -139,7 +135,7 @@
   -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
   z-index: 2;
-}
+} */
 
 .cv-header hr {
   border: 1px solid white;
@@ -148,7 +144,7 @@
 
 
 /* ============================================================================= */
-/* cv-list */
+/* c-about > about-bio > cv > cv-list */
 /* ============================================================================= */
 .cv-list {
   position: relative;
@@ -172,13 +168,45 @@
   border-bottom: 2px solid white;        
 }
 
+.list-item > .related {
+  position: absolute;
+  top: 4px;
+  right: calc(100% + 4px);
+  width: 102px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 2px;
+  font-size: var(--font-size-h5);
+  line-height: 20px;
+}
+
+.list-item:has(.semester) .more-media { 
+  padding-left: 122px; 
+}
+
 .list-item.has-more {
+  min-width: 0;
   grid-template-columns: auto 1fr 45px;
+  cursor: s-resize;
+}
+
+.list-item.has-more:has(.more-toggle[aria-expanded="true"]) {
+  cursor: n-resize;
+}
+
+.list-item.has-more.selecting-text:active,
+.list-item.has-more.selecting-text:active * {
+  cursor: text;
+}
+
+.list-item.has-more a { 
+  cursor: pointer; 
 }
 
 
 /* ============================================================================= */
-/* Table > Cell  */
+/* c-about > about-bio > cv > cv-list > list-item  */
 /* ============================================================================= */
 .year-semester {
   display: flex;
@@ -205,7 +233,7 @@
 }
 
 /* ============================================================================= */
-/* More  */
+/* c-about > about-bio > cv > cv-list > .list-item.has-more  */
 /* ============================================================================= */
 .more { 
   display: contents;
@@ -221,10 +249,26 @@
   color: white;
 }
 
+.more-toggle[aria-expanded="true"] span::before { 
+  transform: rotate(180deg); 
+}
+
 .more-toggle .material-symbols-outlined { 
   pointer-events: none; 
   transform: translateY(3px);
   line-height: 0;
+}
+
+/* Keep a visible arrow when the web font is unavailable. */
+html:not(.symbols-ready) .more-toggle span { 
+  font-size: 0; 
+}
+
+html:not(.symbols-ready) .more-toggle span::before {
+  content: "";
+  border: 6px solid transparent;
+  border-bottom: 0;
+  border-top-color: currentColor;
 }
 
 .more img {
@@ -250,14 +294,19 @@ cursor: zoom-in;
   margin-left: 3px; 
 }
 
+
 /* ============================================================================= */
-/* Media */
+/* Media: (max-width:1100px) */
 /* ============================================================================= */
 @media only screen and (max-width:1100px) {
   .c-about {
     padding-left: 0;
     width: calc(100% - 110px);
     padding-top: calc(26px + 10px);
+  }
+
+  #about-bio {
+    grid-template-columns: 3fr 1fr;
   }
 
   .cv {
@@ -268,10 +317,6 @@ cursor: zoom-in;
     width: calc(100% - 7px);
   }
 
-  #about-bio {
-    grid-template-columns: 3fr 1fr;
-  }
-  
   .semester {
     display: none;
   }
@@ -285,7 +330,14 @@ cursor: zoom-in;
 }
 
 
+/* ============================================================================= */
+/* Media: (max-width:750px) */
+/* ============================================================================= */
 @media only screen and (max-width:750px) {
+  #c-thumbnails {
+    display: none;
+  }
+
   .c-about {
     width: 100%;
   }
@@ -299,9 +351,5 @@ cursor: zoom-in;
 
   .cv {
     width: calc(100% - 14px);
-  }
-
-  #c-thumbnails {
-    display: none;
   }
 }

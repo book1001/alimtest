@@ -256,18 +256,18 @@ async function loadJson() {
     cvHeaderName.classList.add("cv-header-name");
     cvHeaderName.textContent = objectName.replace(/_/g, " ");
 
-    const cvHeaderBg = document.createElement("div");
-    cvHeaderBg.classList.add("cv-header-bg");
+    // const cvHeaderBg = document.createElement("div");
+    // cvHeaderBg.classList.add("cv-header-bg");
 
-    const cvHeadeBlur = document.createElement("div");
-    cvHeadeBlur.classList.add("cv-header-blur");
+    // const cvHeadeBlur = document.createElement("div");
+    // cvHeadeBlur.classList.add("cv-header-blur");
 
     const hr = document.createElement("hr");
 
     cv.appendChild(cvHeader);
     cvHeader.appendChild(cvHeaderName);
-    cvHeader.appendChild(cvHeaderBg);
-    cvHeader.appendChild(cvHeadeBlur);
+    // cvHeader.appendChild(cvHeaderBg);
+    // cvHeader.appendChild(cvHeadeBlur);
     cvHeader.appendChild(hr);
 
     // ------------------------------------------------

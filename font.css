@@ -111,18 +111,21 @@ h2 {
 }
 
 h3 {
+  margin: 0;
   margin-block-start: 0;
   margin-block-end: 0;
   font-weight: 400;
 }
 
 h4 {
+  margin: 0;
   margin-block-start: 0;
   margin-block-end: 0;
   font-size: var(--font-size-body);
 }
 
 h5 {
+  margin: 0;
   margin-block-start: 0;
   margin-block-end: 0;
   font-size: var(--font-size-h5);

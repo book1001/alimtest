@@ -51,24 +51,29 @@
   .menu-border,
   .menu-opacity,
   .menu-bg {
-    position: fixed;
+    /* position: fixed;
     top: 0;
-    left: 0;
+    left: 0; */
     width: calc(100% - var(--body-col1));
-    height: calc(var(--menu-offset) + 28px);
+    height: auto;
+    /* height: calc(var(--menu-offset) + 28px); */
     padding: 2px 0 0 0;
-    overflow-x: hidden;
-    overflow-y: auto;
+    /* overflow-x: hidden;
+    overflow-y: auto; */
   }
 
   .menu-list {
-    display: flex;
-    flex-direction: row;
+    /* display: flex;
+    flex-direction: row; */
     border-right: none;
   }
 
+  .menu-list button {
+    display: inline-block;
+  }
+
   .menu-divider {
-    height: 0;
+    display: none;
   }
 
   #c-filter {

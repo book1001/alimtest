@@ -7,8 +7,8 @@ async function loadIndexPreview() {
   const key = "indexPreview:lastIndex";
   let previous = -1;
   try {
-    previous = Number(sessionStorage.getItem(key) ?? -1);
-  } catch {
+    previous = Number(sessionStorage.getItem(key) || -1);
+  } catch (error) {
     // Storage may be disabled. Still render a random preview.
   }
 
@@ -32,7 +32,7 @@ async function loadIndexPreview() {
     }
 
     if (field.startsWith("Text")) {
-      slot.innerHTML = Array.isArray(value) ? value.join("") : value ?? "";
+      slot.innerHTML = Array.isArray(value) ? value.join("") : (value == null ? "" : value);
       continue;
     }
 
@@ -48,15 +48,17 @@ async function loadIndexPreview() {
       const link = document.createElement("a");
       link.href = href;
       link.appendChild(img);
-      slot.replaceChildren(link);
+      slot.textContent = "";
+      slot.appendChild(link);
     } else {
-      slot.replaceChildren(img);
+      slot.textContent = "";
+      slot.appendChild(img);
     }
   }
 
   try {
     sessionStorage.setItem(key, String(selected));
-  } catch {
+  } catch (error) {
     // The preview remains usable without storage.
   }
 }
@@ -86,7 +88,7 @@ async function loadJson() {
 
   for (const group of ["Category", "Year"]) {
     const items = data.Filter[group];
-    if (!items?.length) continue;
+    if (!items || !items.length) continue;
 
     const divider = document.createElement("div");
     divider.className = "menu-divider";
@@ -108,11 +110,12 @@ async function loadJson() {
   const thumbnailCol = document.getElementById("c-thumbnails");
   const thumbnailGrid = document.createElement("div");
   thumbnailGrid.className = "thumbnails";
-  thumbnailCol.replaceChildren(thumbnailGrid);
+  thumbnailCol.textContent = "";
+  thumbnailCol.appendChild(thumbnailGrid);
 
 
   const indexList = document.querySelector("#index-list");
-  indexList.replaceChildren();
+  indexList.textContent = "";
 
   data.Projects.forEach((project, projectIndex) => {
     const item = document.createElement("div");
@@ -128,7 +131,7 @@ async function loadJson() {
     for (const [name, value] of Object.entries(fields)) {
       const span = document.createElement("span");
       span.className = "list-" + name;
-      span.textContent = value ?? "";
+      span.textContent = (value == null ? "" : value);
       item.appendChild(span);
     }
 

@@ -204,6 +204,7 @@ figcaption {
   top: 0;
   right: var(--body-col1);
   width: var(--body-col1);
+  height: 100vh;
   height: 100dvh;
   display: grid;
   align-content: start;
@@ -263,6 +264,7 @@ figcaption {
   top: 0;
   left: 0;
   width: 100%;
+  height: 100vh;
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
@@ -293,6 +295,7 @@ figcaption {
   top: 0;
   left: 110px;
   width: calc(100% - var(--body-col1) - var(--body-col1) - 110px);
+  height: 100vh;
   height: 100dvh;
   overflow-x: hidden;
   overflow-y: auto;
@@ -452,6 +455,7 @@ figcaption {
 
   display: grid;
   width: 100%;
+  height: 100vh;
   height: 100dvh;
   box-sizing: border-box;
   padding: 10px;
@@ -688,4 +692,24 @@ figcaption {
   cursor: pointer;
   mix-blend-mode: difference;
   color: white;
+}
+/* The native dialog layer is unavailable on older Safari. */
+#media-zoom.legacy-zoom:not([open]) {
+  display: none;
+}
+
+#media-zoom.legacy-zoom[open] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+@supports not (height: 100dvh) {
+  #index-preview, #c-thumbnails, #news-main, #news-blocks, #projects-main,
+  .c-about, .more-media, #media-zoom {
+    -webkit-overflow-scrolling: touch;
+  }
 }

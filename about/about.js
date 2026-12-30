@@ -1,4 +1,5 @@
 const zoom = document.getElementById("media-zoom");
+prepareImageDialog(zoom);
 const preview = zoom.querySelector("img");
 zoom.addEventListener("click", () => zoom.close());
 zoom.addEventListener("close", () => preview.removeAttribute("src"));
@@ -10,7 +11,9 @@ function enableGallery(gallery, title) {
     img.tabIndex = 0;
     img.setAttribute("role", "button");
     img.setAttribute("aria-haspopup", "dialog");
-    img.alt ||= img.closest("figure")?.querySelector("figcaption")?.textContent || title + " " + (index + 1);
+    const figure = img.closest("figure");
+    const caption = figure && figure.querySelector("figcaption");
+    img.alt = img.alt || (caption && caption.textContent) || title + " " + (index + 1);
   });
 
   gallery.addEventListener("wheel", event => {
@@ -32,7 +35,7 @@ function enableGallery(gallery, title) {
     drag = { id: event.pointerId, x: event.clientX, left: gallery.scrollLeft };
   });
   gallery.addEventListener("pointermove", event => {
-    if (drag?.id !== event.pointerId || !(event.buttons & 1)) return;
+    if (!drag || drag.id !== event.pointerId || !(event.buttons & 1)) return;
     const dx = event.clientX - drag.x;
     if (!moved && Math.abs(dx) < 5) return;
     if (!moved) {
@@ -43,7 +46,7 @@ function enableGallery(gallery, title) {
     gallery.scrollLeft = drag.left - dx;
   });
   function finish(event) {
-    if (event.pointerId !== drag?.id) return;
+    if (!drag || event.pointerId !== drag.id) return;
     drag = null;
     gallery.classList.remove("dragging");
   }
@@ -69,7 +72,7 @@ function enableGallery(gallery, title) {
 
 function renderBio(rows) {
   const bio = document.querySelector("#about-bio");
-  bio.replaceChildren();
+  bio.textContent = "";
   for (const row of rows) {
     const text = document.createElement("div");
     text.className = "bio";
@@ -82,7 +85,7 @@ function renderBio(rows) {
     const contact = document.createElement("div");
     contact.innerHTML = row.Contact || "";
     bio.append(text, contact);
-    if (row.Info?.trim()) {
+    if (row.Info && row.Info.trim()) {
       const info = document.createElement("div");
       info.className = "bio-info";
       info.innerHTML = row.Info.trim();
@@ -93,7 +96,7 @@ function renderBio(rows) {
 
 let galleryId = 0;
 function addMore(listItem, item) {
-  const html = item.More?.trim();
+  const html = item.More && item.More.trim();
   if (!html) return;
   const template = document.createElement("template");
   template.innerHTML = html;
@@ -136,8 +139,8 @@ function addMore(listItem, item) {
     draggedText = false;
     if (event.button !== 0 || event.target.closest("a, button, .more-media")) return;
 
-    const controller = new AbortController();
-    const options = { capture: true, signal: controller.signal };
+    const endEvents = ["pointerup", "pointercancel", "blur", "dragend", "pointerdown"];
+    const options = { capture: true };
     function trackSelection() {
       const selection = window.getSelection();
       if (selection && !selection.isCollapsed && listItem.contains(selection.anchorNode)) {
@@ -148,10 +151,11 @@ function addMore(listItem, item) {
     function finish() {
       trackSelection();
       listItem.classList.remove("selecting-text");
-      controller.abort();
+      document.removeEventListener("selectionchange", trackSelection, options);
+      endEvents.forEach(type => window.removeEventListener(type, finish, options));
     }
     document.addEventListener("selectionchange", trackSelection, options);
-    for (const type of ["pointerup", "pointercancel", "blur", "dragend", "pointerdown"]) {
+    for (const type of endEvents) {
       window.addEventListener(type, finish, options);
     }
   });
@@ -162,7 +166,7 @@ function addMore(listItem, item) {
   });
 }
 
-document.fonts?.load('24px "Material Symbols Outlined"').then(faces => {
+if (document.fonts && document.fonts.load) document.fonts.load('24px "Material Symbols Outlined"').then(faces => {
   if (faces.length) document.documentElement.classList.add("symbols-ready");
 }).catch(() => { /* CSS fallback */ });
 
@@ -193,11 +197,11 @@ function addRelated(listItem, item) {
 
 function expandThumbnailItem(listItem) {
   const toggle = listItem.querySelector(".more-toggle");
-  if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
+  if (toggle && toggle.getAttribute("aria-expanded") === "false") toggle.click();
 }
 
 function addThumbnail(container, listItem, item) {
-  const src = item.Thumbnail?.trim();
+  const src = item.Thumbnail && item.Thumbnail.trim();
   if (!src) return;
 
   const thumbnail = document.createElement("div");
@@ -219,7 +223,8 @@ function addThumbnail(container, listItem, item) {
     if (location.hash !== link.hash) history.pushState(null, "", link.href);
     expandThumbnailItem(listItem);
     const mobile = window.matchMedia("only screen and (max-width:600px)").matches;
-    listItem.scrollIntoView({ behavior: mobile ? "instant" : "smooth", block: "start" });
+    if (!("scrollBehavior" in document.documentElement.style)) listItem.scrollIntoView(true);
+    else listItem.scrollIntoView({ behavior: mobile ? "instant" : "smooth", block: "start" });
   });
   container.appendChild(thumbnail);
 }
@@ -234,7 +239,8 @@ async function loadJson() {
   const thumbnailCol = document.getElementById("c-thumbnails");
   const thumbnailGrid = document.createElement("div");
   thumbnailGrid.className = "thumbnails";
-  thumbnailCol.replaceChildren(thumbnailGrid);
+  thumbnailCol.textContent = "";
+  thumbnailCol.appendChild(thumbnailGrid);
 
   const fragment = document.createDocumentFragment();
   Object.entries(data).forEach(([objectName, items]) => {
@@ -347,7 +353,7 @@ async function loadJson() {
   aboutCv.appendChild(fragment);
 
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.id.startsWith("about-item-") && aboutCv.contains(target)) {
+  if (target && target.id.startsWith("about-item-") && aboutCv.contains(target)) {
     expandThumbnailItem(target);
     target.scrollIntoView();
   }

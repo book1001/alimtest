@@ -220,7 +220,7 @@ async function loadJson() {
 
           const container = document.querySelector("#projects-main");
 
-          container.scrollTo({
+          scrollPanel(container, {
             top: target.offsetTop,
             behavior: "smooth"
           });
@@ -339,7 +339,7 @@ function initProjectImageObserver() {
   const container = document.querySelector("#projects-main");
 
   if (!window.IntersectionObserver) {
-    document.querySelectorAll(".main-images").forEach(loadImagesIn);
+    watchNearbyCards(container, loadImagesIn);
     return;
   }
 
@@ -518,8 +518,7 @@ function goToHash() {
   loadImagesIn(target);
 
   requestAnimationFrame(() => {
-    document.querySelector("#projects-main")
-      .scrollTo({
+    scrollPanel(document.querySelector("#projects-main"), {
         top: target.offsetTop,
         behavior: "auto"
       });

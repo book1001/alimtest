@@ -1,6 +1,7 @@
 let projectImageObserver = null;
 
 const zoom = document.getElementById("media-zoom");
+prepareImageDialog(zoom);
 const preview = zoom.querySelector("img");
 zoom.addEventListener("click", () => zoom.close());
 zoom.addEventListener("close", () => preview.removeAttribute("src"));
@@ -10,7 +11,9 @@ function enableImageZoom(img, index) {
   img.tabIndex = 0;
   img.setAttribute("role", "button");
   img.setAttribute("aria-haspopup", "dialog");
-  img.alt ||= img.closest("figure")?.querySelector("figcaption")?.textContent || "Project image " + (index + 1);
+  const figure = img.closest("figure");
+  const caption = figure && figure.querySelector("figcaption");
+  img.alt = img.alt || (caption && caption.textContent) || "Project image " + (index + 1);
 
   function enlarge(event) {
     event.preventDefault();
@@ -56,7 +59,7 @@ function openProject(target, behavior) {
   projectsPanel.classList.add("active");
   thumbnails.classList.add("active");
   loadImagesIn(target);
-  projectList.scrollTo({
+  scrollPanel(projectList, {
     top: target.offsetTop - menuOffset,
     behavior: mobileWork.matches ? "instant" : behavior
   });
@@ -67,12 +70,12 @@ document.getElementById("close").addEventListener("click", () => {
   filterSender(localStorage.getItem("activeFilter") || "all", null);
 });
 
-inlineDescription.addEventListener("change", () => {
+onMediaChange(inlineDescription, () => {
   placeDescriptions();
   updateActiveSub();
 });
 
-mobileWork.addEventListener("change", () => {
+onMediaChange(mobileWork, () => {
   goToHash();
   updateActiveSub();
 });
@@ -101,7 +104,7 @@ async function loadJson() {
 
   for (const group of ["Category", "Year"]) {
     const items = data.Filter[group];
-    if (!items?.length) continue;
+    if (!items || !items.length) continue;
 
     const divider = document.createElement("div");
     divider.className = "menu-divider";
@@ -123,7 +126,8 @@ async function loadJson() {
   const projects = document.querySelector("#projects-main");
   const mains = document.createElement("div");
   mains.className = "mains";
-  projects.replaceChildren(mains);
+  projects.textContent = "";
+  projects.appendChild(mains);
 
   const descriptionCol = document.querySelector("#projects-sub");
   descriptionCol.innerHTML = "";
@@ -131,7 +135,8 @@ async function loadJson() {
   const thumbnailCol = document.getElementById("c-thumbnails");
   const thumbnailGrid = document.createElement("div");
   thumbnailGrid.className = "thumbnails";
-  thumbnailCol.replaceChildren(thumbnailGrid);
+  thumbnailCol.textContent = "";
+  thumbnailCol.appendChild(thumbnailGrid);
 
 
   data.Projects.forEach((project, projectIndex) => {
@@ -185,7 +190,7 @@ async function loadJson() {
 
     const subImg = document.createElement("div");
     subImg.classList.add("sub-images");
-    if (project.Images_Sub?.length) {
+    if (project.Images_Sub && project.Images_Sub.length) {
       const track = document.createElement("div");
       track.className = "sub-track";
       track.setAttribute("aria-hidden", "true");
@@ -388,7 +393,7 @@ function initProjectImageObserver() {
   const container = document.querySelector("#projects-main");
 
   if (!window.IntersectionObserver) {
-    document.querySelectorAll(".main-images").forEach(loadImagesIn);
+    watchNearbyCards(container, loadImagesIn);
     return;
   }
 
@@ -548,7 +553,7 @@ function updateActiveSub() {
 
   const previousImage = document.querySelector(".sub-images.active");
   if (mains.length === 0) {
-    previousImage?.classList.remove("active");
+    if (previousImage) previousImage.classList.remove("active");
     return;
   }
 
@@ -605,7 +610,7 @@ function updateActiveSub() {
   );
 
   const image = activeMain.querySelector(".sub-images");
-  if (previousImage !== image) previousImage?.classList.remove("active");
+  if (previousImage && previousImage !== image) previousImage.classList.remove("active");
   if (targetSub) {
     if (image) {
       image.classList.add("active");

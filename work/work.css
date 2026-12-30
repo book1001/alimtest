@@ -15,6 +15,9 @@
 #projects-main::after {
   content: "";
   position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 110px;
   inset: 0 auto 0 110px;
   width: 300px;
   pointer-events: none;
@@ -34,6 +37,9 @@
 .main::after {
   content: "";
   position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
   inset: 0 0 auto;
   height: 1px;
   pointer-events: none;

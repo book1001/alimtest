@@ -16,13 +16,13 @@ function applyNewsTypography(root) {
 // Only allow inline formatting and safe links in the thumbnail and side label.
 function renderNewsText(root, value) {
   const template = document.createElement("template");
-  template.innerHTML = Array.isArray(value) ? value.join("") : String(value ?? "");
+  template.innerHTML = Array.isArray(value) ? value.join("") : String((value == null ? "" : value));
   for (const el of template.content.querySelectorAll("*")) {
     if (!["B", "I", "S", "U", "A", "BR"].includes(el.tagName)) {
       el.replaceWith(...el.childNodes);
       continue;
     }
-    const href = el.getAttribute("href")?.trim();
+    const href = (el.getAttribute("href") || "").trim();
     const newTab = el.getAttribute("target") === "_blank";
     for (const attr of el.getAttributeNames()) el.removeAttribute(attr);
     if (el.tagName !== "A") continue;
@@ -37,7 +37,8 @@ function renderNewsText(root, value) {
     }
     el.style.pointerEvents = "auto";
   }
-  root.replaceChildren(template.content);
+  root.textContent = "";
+  root.appendChild(template.content);
   applyNewsTypography(root);
 }
 
@@ -45,7 +46,7 @@ function renderNewsText(root, value) {
 function formatNewsDescription(value) {
   const entries = Array.isArray(value) ? value : [value];
   return entries.map(entry => {
-    const text = String(entry ?? "");
+    const text = String(entry == null ? "" : entry);
     if (!text.trim()) return "";
     if (/<\/?[a-z][\w:-]*(?:\s[^>]*)?\/?>|<!--/i.test(text)) return text;
     return "<p>" + text + "</p>";
@@ -76,7 +77,7 @@ async function loadJson() {
 
   for (const group of ["Category", "Year"]) {
     const items = data.Filter[group];
-    if (!items?.length) continue;
+    if (!items || !items.length) continue;
 
     const divider = document.createElement("div");
     divider.className = "menu-divider";
@@ -103,8 +104,10 @@ async function loadJson() {
   const mains = document.createElement("div");
   mains.className = "mains";
 
-  newsBlocks.replaceChildren(blocks);
-  newsMain.replaceChildren(mains);
+  newsBlocks.textContent = "";
+  newsBlocks.appendChild(blocks);
+  newsMain.textContent = "";
+  newsMain.appendChild(mains);
 
   data.Projects.forEach((project, projectIndex) => {
 
@@ -247,7 +250,7 @@ async function loadJson() {
         }
 
         // Location
-        const locations = [project.Location].flat().filter(value => String(value ?? "").trim());
+        const locations = [].concat(project.Location).filter(value => String((value == null ? "" : value)).trim());
         if (locations.length) {
           const blockLocation = document.createElement("div");
           blockLocation.className = "block-location";
@@ -335,22 +338,32 @@ loadJson().then(() => {
 
   const newsMain = document.querySelector("#news-main");
   // Exclude the first pixel so a 1px rule disappears at the viewport edge.
-  const dividerObserver = new IntersectionObserver(entries => {
-    if (mobileNews.matches) return;
-    for (const entry of entries) {
-      entry.target.style.visibility = entry.boundingClientRect.top <= 0 ? "hidden" : "";
-    }
-  }, { root: newsMain, rootMargin: "-1px 0px 0px 0px", threshold: 0.01 });
-
   const rules = newsMain.querySelectorAll(".news-divider hr");
-  function syncDividerVisibility() {
-    dividerObserver.disconnect();
-    for (const hr of rules) {
-      if (mobileNews.matches) hr.style.removeProperty("visibility");
-      else dividerObserver.observe(hr);
-    }
+  function applyDividerVisibility(hr, top) {
+    hr.style.visibility = !mobileNews.matches && top <= 0 ? "hidden" : "";
   }
-  mobileNews.addEventListener("change", syncDividerVisibility);
+  const dividerObserver = window.IntersectionObserver
+    ? new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          applyDividerVisibility(entry.target, entry.boundingClientRect.top);
+        }
+      }, { root: newsMain, rootMargin: "-1px 0px 0px 0px", threshold: 0.01 })
+    : null;
+
+  function syncDividerVisibility() {
+    if (dividerObserver) dividerObserver.disconnect();
+    rules.forEach(hr => {
+      if (mobileNews.matches) hr.style.removeProperty("visibility");
+      else if (dividerObserver) dividerObserver.observe(hr);
+      else applyDividerVisibility(hr, hr.getBoundingClientRect().top);
+    });
+  }
+  if (!dividerObserver) {
+    newsMain.addEventListener("scroll", syncDividerVisibility, { passive: true });
+    newsMain.addEventListener("load", syncDividerVisibility, true);
+    window.addEventListener("resize", syncDividerVisibility);
+  }
+  onMediaChange(mobileNews, syncDividerVisibility);
   syncDividerVisibility();
 
   newsMain.addEventListener("scroll", updateActiveSub, { passive: true });
@@ -386,7 +399,7 @@ function initProjectImageObserver() {
   const newsMain = document.querySelector("#news-main");
 
   if (!window.IntersectionObserver) {
-    document.querySelectorAll(".main-images").forEach(loadImagesIn);
+    watchNearbyCards(newsMain, loadImagesIn);
     return;
   }
 
@@ -438,7 +451,7 @@ document.getElementById("close").addEventListener("click", () => {
   filterSender(localStorage.getItem("activeFilter") || "all", null);
 });
 
-mobileNews.addEventListener("change", () => {
+onMediaChange(mobileNews, () => {
   navigationToken++;
   isNavigating = false;
   closeNews();
@@ -703,30 +716,38 @@ async function openProject(identifier, behavior = "smooth") {
   function alignTarget() {
     const top = newsMain.scrollTop + target.getBoundingClientRect().top
       - getNewsContentTop(newsMain);
-    newsMain.scrollTo({ top, behavior });
+    scrollPanel(newsMain, { top, behavior });
   }
 
   // 모바일에서는 즉시 이동하고 사용자가 스크롤하면 위치 보정을 중단한다.
-  const controller = new AbortController();
+  const cancelEvents = ["touchstart", "wheel", "pointerdown"];
+  function stopListening() {
+    cancelEvents.forEach(type => newsMain.removeEventListener(type, cancelAlignment));
+  }
+  function cancelAlignment() {
+    stopListening();
+    if (token !== navigationToken) return;
+    navigationToken++;
+    isNavigating = false;
+  }
   if (mobileNews.matches) {
     alignTarget();
-    const cancelAlignment = () => {
-      controller.abort();
-      if (token !== navigationToken) return;
-      navigationToken++;
-      isNavigating = false;
-    };
-    for (const type of ["touchstart", "wheel", "pointerdown"]) {
-      newsMain.addEventListener(type, cancelAlignment, { passive: true, signal: controller.signal });
-    }
+    cancelEvents.forEach(type => {
+      newsMain.addEventListener(type, cancelAlignment, { passive: true });
+    });
   }
 
-  // 이미지 크기가 확정될 때까지 대기
-  await Promise.allSettled(
-    images.map(img => img.decode())
-  );
+  // Older Safari may not support decode(). A failed image must not block navigation.
+  await Promise.all(images.map(img => {
+    if (img.decode) return img.decode().catch(() => {});
+    if (img.complete) return;
+    return new Promise(resolve => {
+      img.addEventListener("load", resolve, { once: true });
+      img.addEventListener("error", resolve, { once: true });
+    });
+  }));
 
-  controller.abort();
+  stopListening();
   // 다른 프로젝트를 클릭했다면 이전 이동 취소
   if (token !== navigationToken) return;
 

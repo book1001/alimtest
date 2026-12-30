@@ -82,6 +82,7 @@
       }
 
       .sub-images {
+        position: -webkit-sticky;
         position: sticky;
         top: 0;
         width: 100%;
@@ -104,7 +105,7 @@
       }
 
       .sub-images.active { visibility: visible; }
-      .sub-images > * { position: absolute; inset: 0; }
+      .sub-images > * { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
       .sub-images img {
         display: block;
         width: 100%;

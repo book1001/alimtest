@@ -383,8 +383,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_sketch2.png\" style=\"width: 60%;\">\n</div>",
-        "<div id=\"filter_Five_sketch1\" class=\"filterDiv illustration 2019 show\">\n<div class=\"work-padding-title\"></div>\n\n<div class=\"workview1\">\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_sketch1.png\" style=\"width: 60%;\">\n</div>\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn center\" width=\"2000\" height=\"2028\" src=\"./img_main/Detail_2019_Five_sketch2.png\" style=\"width: 60%;\">\n</div>",
+        "<div id=\"filter_Five_sketch1\" class=\"filterDiv illustration 2019 show\">\n<div class=\"work-padding-title\"></div>\n\n<div class=\"workview1\">\n<img class=\"zoomIn center\" width=\"2000\" height=\"2117\" src=\"./img_main/Detail_2019_Five_sketch1.png\" style=\"width: 60%;\">\n</div>\n</div>"
       ]
     },
     {
@@ -497,7 +497,7 @@
       "Images": [
         "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1900 \" height=\"1000\" src=\"./img_main/Detail_2021_KIAS_SoundStudy.gif\" style=\"width: 100%;\"></div>\n</div>",
         "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1900 \" height=\"760\" src=\"./img_main/Detail_2021_KIAS_Universality.gif\" style=\"width: 100%;\"></div>\n</div>",
-        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2021_KIAS_Infosphere.jpg\" style=\"width: 100%;\"></div>\n</div>"
+        "<div class=\"workview1\">\n<div><img class=\"zoomIn\" width=\"1900 \" height=\"800\" src=\"./img_main/Detail_2021_KIAS_Infosphere.jpg\" style=\"width: 100%;\"></div>\n</div>"
       ]
     }
   ]

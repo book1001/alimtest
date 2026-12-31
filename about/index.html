@@ -27,52 +27,6 @@
     <!-- ============================================================================= -->
     <!-- Sheets -->
     <!-- ============================================================================= -->
-    <style>
-
-      .more-media:not([hidden]) {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        display: flex;
-        align-items: flex-start;
-        min-width: 0;
-        gap: 14px;
-        padding: 10px 6px 5px 62px;
-        overflow-x: auto;
-        overscroll-behavior-x: contain;
-        cursor: grab;
-        user-select: none;
-        -webkit-user-select: none;
-      }
-
-      dialog:-internal-dialog-in-top-layer::backdrop {
-        background-color: transparent !important;
-      }
-
-      .more-media > * { 
-        flex: none; 
-        width: min(320px, 68vw); 
-        margin: 0; 
-      }
-
-      .more-media figure img, .more-media figure video { 
-        width: 100%; 
-      }
-
-      .more-media img, .more-media video { 
-        display: block; 
-        height: auto; 
-      }
-
-      /* Let clicks pass through the empty part of the fixed menu. */
-      /* #menu-container .menu-list { 
-        pointer-events: none; 
-      }
-
-      #menu-container .menu-list button { 
-        pointer-events: auto; 
-      } */
-    </style>
-
     <div class="c-about">
       <div id="about-bio"></div>
       <div id="about-cv"></div>

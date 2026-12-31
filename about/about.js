@@ -200,6 +200,15 @@ function expandThumbnailItem(listItem) {
   if (toggle && toggle.getAttribute("aria-expanded") === "false") toggle.click();
 }
 
+function scrollAboutToItem(item, behavior = "instant") {
+  const container = item.closest(".c-about");
+  if (!container) return;
+
+  const top = container.scrollTop + item.getBoundingClientRect().top
+    - container.getBoundingClientRect().top - container.clientTop;
+  scrollPanel(container, { top, behavior });
+}
+
 function addThumbnail(container, listItem, item) {
   const src = item.Thumbnail && item.Thumbnail.trim();
   if (!src) return;
@@ -223,8 +232,7 @@ function addThumbnail(container, listItem, item) {
     if (location.hash !== link.hash) history.pushState(null, "", link.href);
     expandThumbnailItem(listItem);
     const mobile = window.matchMedia("only screen and (max-width:600px)").matches;
-    if (!("scrollBehavior" in document.documentElement.style)) listItem.scrollIntoView(true);
-    else listItem.scrollIntoView({ behavior: mobile ? "instant" : "smooth", block: "start" });
+    scrollAboutToItem(listItem, mobile ? "instant" : "smooth");
   });
   container.appendChild(thumbnail);
 }
@@ -355,7 +363,7 @@ async function loadJson() {
   const target = document.getElementById(location.hash.slice(1));
   if (target && target.id.startsWith("about-item-") && aboutCv.contains(target)) {
     expandThumbnailItem(target);
-    target.scrollIntoView();
+    scrollAboutToItem(target);
   }
 }
 

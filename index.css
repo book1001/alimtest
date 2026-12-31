@@ -108,6 +108,15 @@ figure {
   pointer-events: none;
 }
 
+/* Let clicks pass through the empty part of the fixed menu. */
+/* #menu-container .menu-list { 
+  pointer-events: none; 
+}
+
+#menu-container .menu-list button { 
+  pointer-events: auto; 
+} */
+
 /* .menu-blur {
   -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px);
@@ -247,11 +256,17 @@ figure {
   overflow-x: hidden;
   overflow-y: auto;
   background: transparent;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
   cursor: zoom-out;
 }
 
+#media-zoom:not([open]) {
+  display: none;
+}
+
 #media-zoom::backdrop {
-  backdrop-filter: blur(4px);
+  background: transparent;
 }
 
 #media-zoom img {
@@ -273,7 +288,6 @@ figure {
   left: 0;
   z-index: 100;
   background: rgba(255, 255, 255, 0.8);
-  -webkit-backdrop-filter: blur(4px);
 }
 
 

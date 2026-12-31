@@ -40,8 +40,8 @@
       "Color": "white",
       "Thumbnail": "Thumbnail_2025_Drops.png",
       "Description": [
-        "<p>Drops from the Air translates “Air–Drop,” my interactive work exhibited at the Open M Art Fair in May 2025, into the form of a publication. At the fair, visitors exchanged hand-drawn messages through “Air–Drop”; this volume invites readers to glimpse those messages again via the QR code inside.</p>",
-        "<p>abC (art book in China), the organizer of the Open M Art Fair and the interview featured in this book, is a major inspiration for its creation. Drops from the Air sends deep gratitude to those who support cultural communities and nurture cross-border friendships among creators.</p>"
+        "Drops from the Air translates “Air–Drop,” the interactive work exhibited at the Open M Art Fair in May 2025, into the form of a publication. At the fair, visitors exchanged hand-drawn messages through “Air–Drop”; this volume invites readers to glimpse those messages again via the QR code inside.",
+        "<a href=\"https://a-b-c.work/\" target=\"_blank\" rel=\"noopener noreferrer\">abC</a> (art book in China), the organizer of the Open M Art Fair and the interview featured in this book, is a major inspiration for its creation. Drops from the Air sends deep gratitude to those who support cultural communities and nurture cross-border friendships among creators. Special thanks to <a href=\"https://draw-down.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Draw Down Books</a> for their generous support and advice."
       ],
       "Description_Kr": [],
       "Images": [
@@ -86,7 +86,7 @@
       "Color": "black",
       "Thumbnail": "Thumbnail_2024_WritingMachine.png",
       "Description": [
-        "<p>Participated in the Korean Society of Typography's exhibition The Typesetter's Bridge➰! The exhibition theme was to design a poster using writer Yuni Haam’s story \"The Typesetter's Bridge\". The title of my poster is ➰Writing Machine. In the story, there’s a description about a typeface that stands out from all others—crude, unrefined, and almost impossible to decipher. I imagined that the mysterious typesetter who printed the typeface might be an automata writing machine. I tried to visualize the sense of the story: undecipherable mark recognized as type and the metal roof press over the arch-shaped wooden bridge. The title \"Writing Machine\" also carries the meaning of a “press”. I designed this poster using my previous font i.Am.</p>",
+        "Participated in the Korean Society of Typography&#39;s exhibition The Typesetter&#39;s Bridge. The exhibition theme was to design a poster using writer Yuni Haam’s story &quot;The Typesetter&#39;s Bridge&quot;. The title of my poster is Writing Machine. In the story, there’s a description about a typeface that stands out from all others—crude, unrefined, and almost impossible to decipher. I imagined that the mysterious typesetter who printed the typeface might be an automata writing machine. I tried to visualize the sense of the story: undecipherable mark recognized as type and the metal roof press over the arch-shaped wooden bridge. The title &quot;Writing Machine&quot; also carries the meaning of a “press”. I designed this poster using my previous font i.Am.",
         "<img width=\"1080\" height=\"1529\" src=\"./img_main/Detail_2024_WritingMachine_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">"
       ],
       "Description_Kr": [],
@@ -105,8 +105,10 @@
       "Color": "black",
       "Thumbnail": "Thumbnail_2024_ScrapWorld.png",
       "Description": [
-        "Hello everyone from all around the world! Though we are physically disconnected, the magic of the web brings us together here. In “Scrap the World,” we can even combine the landscapes of our cities to build a digitally constructed new village. Scan the QR code below and upload a photo of your city’s landscape. The world you scrap will be immediately stored in “Scrap the World.” ",
-        "Currently, the objects that are available to upload are building signs, trees, flowers, and streetlights, though I will keep updating to make more objects available. If no new item is uploaded, it may be because the items listed above weren’t recognized. Try adjusting the camera angle and giving it another shot! You'll have better recognition by photographing one object at a time."
+        "Though we are physically disconnected, the magic of the web brings us together here. &quot;Scrap the World&quot; is an ongoing experimental website that allows people from around the world to create a single digital village by combining their city landscapes. When a photo of a city landscape is taken with a smartphone, it is instantly saved to &quot;Scrap the World.&quot;",
+        "Currently, the objects that can be uploaded include buildings, trees, flowers, and streetlights, with more objects to be added soon. When a photo of a building is uploaded, the text on the sign is recognized and reflected on the house sign created on the website. By clicking on the house, a room opens where messages can be left on the walls, allowing people to leave messages in any house.",
+        "The streetlight includes an Easter egg that lets the light be turned off with a click. More Easter eggs will be added to other objects as well.",
+        "This project has been introduced and demonstrated at Inscript.tf and the Korean Society of Typography’s academic conference. The rooms currently on the site contain texts left by participants from the seminars."
       ],
       "Description_Kr": [],
       "Images": [
@@ -170,7 +172,7 @@
       "Thumbnail": "Thumbnail_2023_TUD.png",
       "Description": [
         "“Tools Upside Down” was a Wintersession course taught at Rhode Island School of Design in 2023. This class website was designed to enhance the creative environment which was one of the necessary footholds of the class.",
-        "As an open canvas, anyone can type what they want on the website. During the class, it was used as a chat room, drawing tool, sign-up sheet, Q&A, and a space to complain about being hungry. Further, this website encourages visitors to connect with students and their work. When visitors click on the names floating on the website, they can visit students' Instagram pages.",
+        "As an open canvas, anyone can type what they want on the website. During the class, it was used as a chat room, drawing tool, sign-up sheet, Q&amp;A, and a space to complain about being hungry. Further, this website encourages visitors to connect with students and their work. When visitors click on the names floating on the website, they can visit students&#39; Instagram pages.",
         "In addition to these social purposes, it was utilized as a shortcut to collect class materials that are scattered in Google Drives and Are.na.",
         "<button onclick=\"window.open('https://toolsupsidedown.com','_blank')\" class=\"font-description-btn\">–toolsupsidedown.com</button>",
         "<p class=\"font-description\">\n<img class=\"left\" width=\"300\" height=\"200\" src=\"./img_main/Detail_2023_TUD_type_1.gif\" style=\"width: calc(100% - 10px); display: block;\">\n<br>\nCourse Description ↓\n<br><br>\n“Tools Upside Down” discovers new ways to use tools by hacking, twisting, and flipping them. Including contemporary digital tools, students will be encouraged to bring the tools from their own fields of expertise. By exploring and subverting all the tools we use, the course places a strong emphasis on experimental processes and outcomes.\n<br><br>\nCo-taught with <button onclick=\"window.open('https://dowonyoo.com','_blank')\" class=\"font-description-btn\">Dowon Yoo</button>\n<br><br>\n</p>"
@@ -296,7 +298,7 @@
       "Thumbnail": "Thumbnail_2022_Portal.png",
       "Description": [
         "Today, many countries still have travel restrictions. Due to self-isolation related to the pandemic or the ongoing war in Ukraine, people nowadays lose the freedom of mobility.",
-        "“Portal” opens the gate to the world on the walls within your own home. Now you can go anywhere in the world by saying the names of the places you care about. This could mean your hometown that you haven't been to in a long time or a new travel destination. The portal was made from Google Maps, therefore you can traverse virtual streets in the “Portal”.",
+        "“Portal” opens the gate to the world on the walls within your own home. Now you can go anywhere in the world by saying the names of the places you care about. This could mean your hometown that you haven&#39;t been to in a long time or a new travel destination. The portal was made from Google Maps, therefore you can traverse virtual streets in the “Portal”.",
         "Technically, “Portal” is not a real portal. It was made using web programming language and then projected on the wall. A smartphone is used as a controller when you traverse virtual streets on Google Maps.",
         "However, this piece does not articulate the truth. “Portal” is a doorway to the new world. It is a piece about pursuing freedom under restrictions. By tweaking the truth, “Portal” generates magic and makes our lives more fun and pleasurable."
       ],
@@ -338,8 +340,8 @@
       "Color": "white",
       "Thumbnail": "Thumbnail_2022_NemoNemo.gif",
       "Description": [
-        "\"Nemo Nemo\" is a script that converts videos into pixelated illustrations, which allows you to produce/derive animated gif images or png sequences from the original video.",
-        "I put the pixelated cat generated by \"Nemo Nemo\" onto my MacBook touch bar to create a motion poster.",
+        "&quot;Nemo Nemo&quot; is a script that converts videos into pixelated illustrations, which allows you to produce/derive animated gif images or png sequences from the original video.",
+        "I put the pixelated cat generated by &quot;Nemo Nemo&quot; onto my MacBook touch bar to create a motion poster.",
         "<img class=\"left\" width=\"1099 \" height=\"300\" src=\"./img_main/Detail_2022_NemoNemo1.gif\" style=\"width: calc(100% - 10px);\">"
       ],
       "Description_Kr": [],
@@ -361,7 +363,7 @@
       "Description": [
         "In “Now We Are Five”, one of David Sedaris’ essays, he reminisces about his lost sister and reflects on his previous indifference toward her.",
         "<img class=\"left zoomIn\" width=\"166 \" height=\"983\" src=\"./img_main/Detail_2019_Five_Sedaris.svg\" style=\"width: 50%; display: block;\">",
-        "Throughout “Now We Are Five”, Sedaris apologizes for his indifference toward Tiffany. In my writing, \"Five”, I apologize for forgetting my aunts."
+        "Throughout “Now We Are Five”, Sedaris apologizes for his indifference toward Tiffany. In my writing, &quot;Five”, I apologize for forgetting my aunts."
       ],
       "Description_Kr": [],
       "Images": [

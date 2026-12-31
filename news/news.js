@@ -3,16 +3,6 @@ let projectImageObserver = null;
 let isNavigating = false;
 let navigationToken = 0;
 
-// Keep the page's variable font settings while overriding the formatted axes.
-function applyNewsTypography(root) {
-  for (const el of root.querySelectorAll("b, i")) {
-    const settings = ["var(--font-variable-news-note)"];
-    if (el.closest("b")) settings.push('"wght" 700');
-    if (el.closest("i")) settings.push('"slnt" -14');
-    el.style.fontVariationSettings = settings.join(", ");
-  }
-}
-
 // Only allow inline formatting and safe links in the thumbnail and side label.
 function renderNewsText(root, value) {
   const template = document.createElement("template");
@@ -39,7 +29,6 @@ function renderNewsText(root, value) {
   }
   root.textContent = "";
   root.appendChild(template.content);
-  applyNewsTypography(root);
 }
 
 // Keep existing markup intact and wrap each plain-text entry separately.
@@ -319,7 +308,6 @@ async function loadJson() {
       const contents = document.createElement("div");
       contents.className = "news-contents";
       contents.innerHTML = prepareLazyImages(descriptionHTML);
-      applyNewsTypography(contents);
 
       card.append(line, label, contents);
       mains.appendChild(card);

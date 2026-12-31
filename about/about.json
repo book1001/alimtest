@@ -230,11 +230,10 @@
       "Title": "DM-1563 ✕ GRAPH-1563 Tools Upside Down",
       "Location": "Rhode Island School of Design, RI, US",
       "Website": "toolsupsidedown.com",
-      "Thumbnail": "../work/img_thumbnail/Thumbnail_2023_TUD.png",
-      "More": "<figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_thumbnail/Thumbnail_2023_TUD.png\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure><figure><img src=\"../work/img_main/Detail_2023_TUB_signup_1.gif\"><figcaption>Jane Doe<a href=\"https://example.com\">@jane</a></figcaption></figure>",
+      "Thumbnail": "",
+      "More": "<figure><img src=\"../work/img_main/Detail_2023_TUD_2.png\"><figcaption>Class Website</figcaption></figure>",
       "Related_Work": [
-        "#TUD",
-        "#InterPrint"
+        "#TUD"
       ],
       "Related_News": [],
       "Related_Gifts": []
@@ -590,9 +589,7 @@
         "#Drops"
       ],
       "Related_News": [],
-      "Related_Gifts": [
-        "#Drops"
-      ]
+      "Related_Gifts": []
     },
     {
       "Year": 2026,
@@ -609,7 +606,7 @@
       "Title": "PLATES Magazine #3 — Conditions of Migration",
       "Website": "",
       "Thumbnail": "",
-      "More": "<figure><img src=\"../news/img_thumbnail/Thumbnail_2026_Tender.jpg\"></figure><figure><img src=\"../news/img_main/Main_2026_Tender_poster1.jpg\"></figure>",
+      "More": "",
       "Related_Work": [],
       "Related_News": [],
       "Related_Gifts": []

@@ -264,7 +264,7 @@ async function loadJson() {
         const subDescription = document.createElement("div");
         subDescription.classList.add("sub-description");
 
-        subDescription.innerHTML = prepareLazyImages(value.join(""));
+        subDescription.innerHTML = prepareLazyImages(formatWorkDescription(value));
 
         desc.appendChild(subDescription);
       }
@@ -376,6 +376,19 @@ loadJson().then(() => {
 
 });
 
+
+// Keep block markup and media intact. Inline formatting belongs inside the paragraph.
+function formatWorkDescription(value) {
+  const entries = Array.isArray(value) ? value : [value];
+  return entries.map(entry => {
+    const text = String(entry == null ? "" : entry).trim();
+    if (!text) return "";
+    if (/<\/?(?:p|div|h[1-6]|ul|ol|li|blockquote|pre|table|section|article|figure|img|picture|video|audio|iframe|svg|hr)\b/i.test(text)) {
+      return text;
+    }
+    return "<p>" + text + "</p>";
+  }).join("");
+}
 
 function prepareLazyImages(html) {
 

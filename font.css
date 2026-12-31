@@ -36,6 +36,11 @@
 }
 
 @font-face {
+  font-family: 'ABCArizonaFlare-Medium';
+  src: url('./0_font/ABCArizonaFlare-Medium.otf') format('opentype');
+}
+
+@font-face {
   font-family: 'ABCArizona';
   src: url('./0_font/ABCArizonaVariable.ttf') format('truetype');
 }

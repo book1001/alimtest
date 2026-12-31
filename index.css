@@ -108,7 +108,7 @@ figure {
   height: 100dvh;
   padding: 2px 0 0 6px;
   mix-blend-mode: difference;
-  z-index: 4;
+  z-index: 6;
   border-right: 1px solid gray;
 }
 

@@ -60,6 +60,14 @@
     display: none !important;
   }
 
+  .menu-list {
+    width: calc(100% - 6px);
+  }
+
+  #c-filter {
+    width: calc(100% - 6px);
+  }
+
   .vr-thumbnails {
     display: none;
   }

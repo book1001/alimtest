@@ -19,7 +19,7 @@
   box-sizing: content-box;
   overflow-x: hidden;
   overflow-y: auto;
-  z-index: 3;
+  z-index: 5;
   mix-blend-mode: difference;
 }
 

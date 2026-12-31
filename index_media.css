@@ -10,14 +10,15 @@
   } */
 
   .menu-list {
-    width: calc(100% - var(--body-col1));
+    width: calc(100% - var(--body-col1) - 6px);
     height: auto;
-    padding: 2px 0 0 0;
     border-right: none;
   }
 
-  .menu-list button {
+  .menu-list button,
+  #c-filter button {
     display: inline-block;
+    padding: 0 6px 4px 0;
   }
 
   .menu-divider {
@@ -28,14 +29,12 @@
     position: fixed;
     top: 26px;
     left: 0;
-    width: calc(100% - 110px);
+    width: calc(100% - var(--body-col1) - 6px);
     height: auto;
-    padding: 2px 0 0 0;
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow-y: hidden;
 
-    display: flex;
-    flex-wrap: wrap;
+    /* display: flex;
+    flex-wrap: wrap; */
   }
 
   .filter-year {

@@ -37,6 +37,13 @@ body {
 }
 
 button {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-variation-settings: var(--font-variable-body);
   cursor: pointer;
 }
 
@@ -96,17 +103,19 @@ figure {
   position: fixed;
   top: 0;
   left: 0;
-  width: var(--body-col1);
+  width: calc(var(--body-col1) - 6px);
   height: 100vh;
   height: 100dvh;
-  padding: 2px 0 0 0;
+  padding: 2px 0 0 6px;
   mix-blend-mode: difference;
   z-index: 4;
   border-right: 1px solid gray;
 }
 
-.menu-list button {
+.menu-list button,
+#c-filter button {
   display: block;
+  padding: 0 6px 2px 0;
   font-size: var(--font-size-body);
   color: white;
 }
@@ -169,19 +178,13 @@ figure {
   position: fixed;
   top: 0;
   right: 0;
-  width: var(--body-col1);
+  width: calc(var(--body-col1) - 6px);
   height: 100%;
-  padding: 2px 0 0 0;
+  padding: 2px 0 0 6px;
   overflow-x: hidden;
   overflow-y: auto;
   mix-blend-mode: difference;
   z-index: 4;
-}
-
-#c-filter button {
-  display: block;
-  font-size: var(--font-size-body);
-  color: white;
 }
 
 

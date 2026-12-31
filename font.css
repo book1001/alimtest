@@ -91,14 +91,6 @@ a:hover {
   color: var(--color-gifts-in);
 }
 
-button {
-  background-color: transparent;
-  border: none;
-  cursor: pointer;
-  font-family: var(--font-body);
-  font-variation-settings: var(--font-variable-body);
-}
-
 p {
   margin: 0 0 1em 0;
   margin-block-start: 0;

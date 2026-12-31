@@ -28,6 +28,14 @@ body {
   height: 0;
 }
 
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
 button {
   cursor: pointer;
 }

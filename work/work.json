@@ -62,7 +62,7 @@
       "Thumbnail": "Thumbnail_2025_InterPrint.png",
       "Description": [
         "<p>Inter–Print explores the evolving relationship between the web and print, highlighting experimental form-making, process-driven design, and the often-overlooked behind-the-scenes aspects of graphic design practice. Rather than showcasing finalized works, Inter–Print frames graphic design as an active, evolving discipline—one that prioritizes exploration, iteration, and redefinition.</p>",
-        "<img width=\"4032\" height=\"3024\" src=\"./img_main/Detail_2025_InterPrint_side.jpeg\" style=\"width: 80%; height: auto; display: block;\">",
+        "<img width=\"2500\" height=\"1875\" src=\"./img_main/Detail_2025_InterPrint_side.jpeg\" style=\"width: 80%; height: auto; display: block;\">",
         "<p>At its core, Inter–Print is an inquiry into web and print publishing within graphic design. The exhibition examines how digital and physical formats intersect, influence one another, and open up new creative possibilities. Through collaboration and production, Inter–Print seeks to expand the definition of graphic design beyond surface aesthetics, inviting deeper engagement with the tools, technologies, and collective efforts that shape the field today.</p>",
         "<img width=\"834\" height=\"1301\" src=\"./img_main/Detail_2025_InterPrint_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
         "<p>More than a showcase of printed artifacts, Inter–Print cultivates an inclusive, community-driven space that highlights the collaborative and iterative nature of graphic design. By making behind-the-scenes moments visible, the exhibition invites viewers to reconsider the role of experimentation, process, and shared knowledge in shaping contemporary graphic design.</p>",
@@ -70,9 +70,9 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_1.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_2.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"3584 \" height=\"2240\" src=\"./img_main/Detail_2025_InterPrint_3.png\" style=\"width: 100%;\">\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2400 \" height=\"1500\" src=\"./img_main/Detail_2025_InterPrint_1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2400 \" height=\"1500\" src=\"./img_main/Detail_2025_InterPrint_2.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"2400 \" height=\"1500\" src=\"./img_main/Detail_2025_InterPrint_3.png\" style=\"width: 100%;\">\n</div>"
       ],
       "Images_Sub": []
     },
@@ -239,8 +239,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\" style=\"padding-bottom: 40px;\">\n<img class=\"zoomIn left\" src=\"./img_main/Detail_2022_DotDotDot.png\" style=\"width: 96%;\">\n</div>",
-        "<div class=\"workview2\">\n<div><img class=\"zoomIn right\" src=\"./img_main/Detail_2022_DotDotDot_1.png\" style=\"width: 90%;\"></div>\n<div><img class=\"zoomIn left\" src=\"./img_main/Detail_2022_DotDotDot_pixelated_1.png\" style=\"width: 90%;\"></div>\n<div><img class=\"zoomIn right\" src=\"./img_main/Detail_2022_DotDotDot_2.png\" style=\"width: 90%;\"></div>\n<div><img class=\"zoomIn left\" src=\"./img_main/Detail_2022_DotDotDot_pixelated_2.png\" style=\"width: 90%;\"></div>\n<div><img class=\"zoomIn right\" src=\"./img_main/Detail_2022_DotDotDot_3.png\" style=\"width: 90%;\"></div>\n<div><img class=\"zoomIn left\" src=\"./img_main/Detail_2022_DotDotDot_pixelated_3.png\" style=\"width: 90%;\"></div>\n</div>"
+        "<div class=\"workview1\" style=\"padding-bottom: 40px;\">\n<img class=\"zoomIn left\" width=\"2500\" height=\"1723\" src=\"./img_main/Detail_2022_DotDotDot.png\" style=\"width: 96%;\">\n</div>",
+        "<div class=\"workview1\" style=\"padding-bottom: 40px;\">\n<img class=\"zoomIn left\" width=\"2500\" height=\"1739\" src=\"./img_main/Detail_2022_DotDotDot_back.png\" style=\"width: 96%;\">\n</div>"
       ]
     },
     {
@@ -277,12 +277,12 @@
         "“And On And On” was created by following the process of office work.",
         "<img class=\"left\" width=\"300 \" height=\"300\" src=\"./img_main/Detail_2022_AndOn_printer.gif\" style=\"width: calc(100% - 10px); display: block;\">",
         "Each letter was designed by using Google Sheets and then printed out with a home printer. I glued the edges of the papers together, put the connected papers into the printer, and hit the print button while making a loop of the papers.",
-        "<img class=\"center\" src=\"./img_main/Detail_2022_AndOn_roll.jpg\" style=\"width: 50%; display: block;\">",
+        "<img class=\"center\" width=\"379 \" height=\"1000\" src=\"./img_main/Detail_2022_AndOn_roll.jpg\" style=\"width: 50%; display: block;\">",
         "As a printer does not recognize the end of the loop, it continuously prints, and the letters of the expression “And On And On” automatically go through the printer over and over."
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview3\">\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2022_AndOn_1.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2022_AndOn_2.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2022_AndOn_3.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2022_AndOn_4.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2022_AndOn_5.png\" style=\"width: 100%;\"></div>\n<div></div>\n</div>"
+        "<div class=\"workview3\">\n<div><img class=\"zoomIn center\" width=\"1292 \" height=\"1760\" src=\"./img_main/Detail_2022_AndOn_1.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1292 \" height=\"1760\" src=\"./img_main/Detail_2022_AndOn_2.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1292 \" height=\"1760\" src=\"./img_main/Detail_2022_AndOn_3.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1292 \" height=\"1760\" src=\"./img_main/Detail_2022_AndOn_4.png\" style=\"width: 100%;\"></div>\n<div><img class=\"zoomIn center\" width=\"1292 \" height=\"1760\" src=\"./img_main/Detail_2022_AndOn_5.png\" style=\"width: 100%;\"></div>\n<div></div>\n</div>"
       ]
     },
     {
@@ -324,8 +324,8 @@
       "Images": [
         "<div class=\"video-16-9\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/718869891?h=b8488fd411\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
         "<div class=\"video-16-9\">\n<iframe class=\"video-responsive\" src=\"https://player.vimeo.com/video/699950863?h=45ce026e8a\" frameborder=\"0\" allowfullscreen></iframe>\n</div>",
-        "<div class=\"workview2\" style=\"padding-top: 80px; padding-bottom: 80px;\">\n<img class=\"zoomIn right\" src=\"./img_main/Detail_2021_IceAndFire_p.1.png\" style=\"width: 93%;\">\n<img class=\"zoomIn left\" src=\"./img_main/Detail_2021_IceAndFire_p.14.png\" style=\"width: 93%;\">\n</div>",
-        "<div class=\"workview1\">\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2021_IceAndFire_p.8,9.png\" style=\"width: 93%;\">\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2021_IceAndFire_p.10,11.png\" style=\"width: 93%;\">\n</div>"
+        "<div class=\"workview2\" style=\"padding-top: 80px; padding-bottom: 80px;\">\n<img class=\"zoomIn right\" width=\"1275 \" height=\"1794\" src=\"./img_main/Detail_2021_IceAndFire_p.1.png\" style=\"width: 93%;\">\n<img class=\"zoomIn left\" width=\"1275 \" height=\"1794\" src=\"./img_main/Detail_2021_IceAndFire_p.14.png\" style=\"width: 93%;\">\n</div>",
+        "<div class=\"workview1\">\n<img class=\"zoomIn center\" width=\"2608\" height=\"1837\" src=\"./img_main/Detail_2021_IceAndFire_p.8,9.png\" style=\"width: 93%;\">\n<img class=\"zoomIn center\" width=\"2608\" height=\"1837\" src=\"./img_main/Detail_2021_IceAndFire_p.10,11.png\" style=\"width: 93%;\">\n</div>"
       ]
     },
     {
@@ -365,8 +365,8 @@
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview1\">\n<img class=\"zoomIn\" src=\"./img_main/Detail_2019_Five_p.1.png\" style=\"width: 100%;\">\n</div>",
-        "<div class=\"workview3_07-1-2\">\n<div>\n<img class=\"zoomIn\" src=\"./img_main/Detail_2019_Five_Me.svg\" style=\"width: 100%;\">\n</div>\n<div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_1.png\" style=\"width: 80%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_2.png\" style=\"width: 80%; padding-bottom: 50px;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_children.svg\" style=\"width: 80%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn center\" src=\"./img_main/Detail_2019_Five_particles.svg\" style=\"width: 30%; padding-bottom: 20px;\"></div>\n</div>\n<div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2019_Five_p.4-4,4-5.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2019_Five_p.5-6,6-1.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn\" src=\"./img_main/Detail_2019_Five_p.6-4,6-5.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n</div>\n</div>"
+        "<div class=\"workview1\">\n<img class=\"zoomIn\" width=\"1500\" height=\"933\" src=\"./img_main/Detail_2019_Five_p.1.png\" style=\"width: 100%;\">\n</div>",
+        "<div class=\"workview3_07-1-2\">\n<div>\n<img class=\"zoomIn\" width=\"228\" height=\"903\" src=\"./img_main/Detail_2019_Five_Me.svg\" style=\"width: 100%;\">\n</div>\n<div>\n<div><img class=\"zoomIn center\" width=\"1028\" height=\"1374\" src=\"./img_main/Detail_2019_Five_1.png\" style=\"width: 80%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn center\" width=\"1028\" height=\"891\" src=\"./img_main/Detail_2019_Five_2.png\" style=\"width: 80%; padding-bottom: 50px;\"></div>\n<div><img class=\"zoomIn center\" width=\"513\" height=\"287\" src=\"./img_main/Detail_2019_Five_children.svg\" style=\"width: 80%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn center\" width=\"197\" height=\"202\" src=\"./img_main/Detail_2019_Five_particles.svg\" style=\"width: 30%; padding-bottom: 20px;\"></div>\n</div>\n<div>\n<div><img class=\"zoomIn\" width=\"1500\" height=\"933\" src=\"./img_main/Detail_2019_Five_p.4-4,4-5.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn\" width=\"1500\" height=\"933\" src=\"./img_main/Detail_2019_Five_p.5-6,6-1.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n<div><img class=\"zoomIn\" width=\"1500\" height=\"933\" src=\"./img_main/Detail_2019_Five_p.6-4,6-5.png\" style=\"width: 100%; padding-bottom: 20px;\"></div>\n</div>\n</div>"
       ]
     },
     {
@@ -398,12 +398,12 @@
       "Thumbnail": "Thumbnail_2015_TheLibraryProject.png",
       "Description": [
         "The Google Books Library Project was started in order to digitize every book in the world. Since the idea came out in 2004, the project has generated controversy regarding the demise of paper books. “The Library Project” is an outline of the Google Books Library Project.",
-        "<img class=\"left\" src=\"./img_main/Detail_2015_TheLibraryProject_10.png\" style=\"width: 75%; display: block;\">"
+        "<img class=\"left\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_10.png\" style=\"width: 75%; display: block;\">"
       ],
       "Description_Kr": [],
       "Images": [
-        "<div class=\"workview3_11-7-7\" style=\"padding-bottom: 50px;\">\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_layout_1.png\" style=\"width: 65%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_2.png\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_3.png\" style=\"width: 100%;\">\n</div>\n</div>",
-        "<div class=\"workview3_11-7-7\" style=\"padding-bottom: 50px;\">\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_moving.gif\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_8.png\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" src=\"./img_main/Detail_2015_TheLibraryProject_9.png\" style=\"width: 100%;\">\n</div>\n</div>"
+        "<div class=\"workview3_11-7-7\" style=\"padding-bottom: 50px;\">\n<div>\n<img class=\"zoomIn center\" width=\"1723\" height=\"2634\" src=\"./img_main/Detail_2015_TheLibraryProject_layout_1.png\" style=\"width: 65%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_2.png\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_3.png\" style=\"width: 100%;\">\n</div>\n</div>",
+        "<div class=\"workview3_11-7-7\" style=\"padding-bottom: 50px;\">\n<div>\n<img class=\"zoomIn center\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_motion.gif\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_8.png\" style=\"width: 100%;\">\n</div>\n<div>\n<img class=\"zoomIn center\" width=\"1655\" height=\"2636\" src=\"./img_main/Detail_2015_TheLibraryProject_9.png\" style=\"width: 100%;\">\n</div>\n</div>"
       ]
     },
     {
@@ -474,7 +474,7 @@
       "Thumbnail": "Thumbnail_2016_Experiment.png",
       "Description": [
         "“Experiment” was created as a project for cost-efficiency. Using my old home printer, I produced prints similar to screen-printing outcomes.",
-        "<img class=\"left\" width=\"250 \" height=\"253\" src=\"./img_main/Detail_2016_Experiment_pinter.png\" style=\"width: 90%; display: block;\">"
+        "<img class=\"left\" width=\"1600 \" height=\"1617\" src=\"./img_main/Detail_2016_Experiment_pinter.png\" style=\"width: 90%; display: block;\">"
       ],
       "Description_Kr": [],
       "Images": [

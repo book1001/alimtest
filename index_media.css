@@ -1,70 +1,18 @@
-@media only screen and (max-width:1600px) {
-  .index-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto 1fr auto;
-
-    grid-template-areas:
-      "col1 c"
-      "col1 b"
-      "f    f";
-  }
-
-  .col1 {
-    grid-template-rows: auto 1fr auto;
-  }
-
-  .b,
-  .c {
-    align-self: start;
-  }
-
-  #index-list {
-    margin: 0;
-  }
-
-  /* #index-preview  {  
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto auto;
-    grid-template-areas:
-      "col1 col2"
-      "footer footer";
-  }
-
-  #index-img1 {
-    position: static;
-    width: 100%;
-  }
-
-  #index-img4 {
-    position: static;
-  }
-
-  #index-list {
-    margin: 20px 0 20px 0;
-  } */
-
-}
-
 @media only screen and (max-width:1100px) {
-  .menu-list,
+  /* .menu-list,
   .menu-blur,
   .menu-border,
   .menu-opacity,
   .menu-bg {
-    /* position: fixed;
-    top: 0;
-    left: 0; */
     width: calc(100% - var(--body-col1));
     height: auto;
-    /* height: calc(var(--menu-offset) + 28px); */
     padding: 2px 0 0 0;
-    /* overflow-x: hidden;
-    overflow-y: auto; */
-  }
+  } */
 
   .menu-list {
-    /* display: flex;
-    flex-direction: row; */
+    width: calc(100% - var(--body-col1));
+    height: auto;
+    padding: 2px 0 0 0;
     border-right: none;
   }
 
@@ -104,64 +52,13 @@
     right: var(--body-col1);
   }
 
-  #index-preview {
-    --preview-left: 0px;
-    --preview-right: var(--body-col1);
-
-    padding-top: calc(var(--menu-offset, 0px) + 20px);
-  }
-
-  /* #index-preview {
-    left: 0;
-    width: calc(100% - var(--body-col1));
-    padding-top: calc(var(--menu-offset, 0px) + 20px);
-  } */
-
-  #projects-main::after {
-    top: 0;
-    bottom: 0;
-    left: 0;
-    inset: 0 auto 0 0;
-  }
-
-  #projects-main > .mains,
-  #projects-sub .main-header {
-    margin-top: calc(var(--menu-offset, 0px) + 20px);
-  }
-
-  .main-images {
-    margin-left: 300px;
-    width: calc(100% - 300px - 110px);
-  }
-
-
-  #projects-sub {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 300px;
-    height: 100%;
-    overflow-y: auto;
-    mix-blend-mode: difference;
-    color: white;
-    z-index: 2;
-  }
-
 
 }
 
 
 @media only screen and (max-width:600px) {
-  /* body {
-    background: black;
-  } */
-
   .m-no {
     display: none !important;
-  }
-
-  #index-preview {
-    display: none;
   }
 
   .vr-thumbnails {
@@ -170,10 +67,6 @@
 
   #c-filter {
     width: 100%;
-  }
-
-  #c-projects {
-    display: none;
   }
 
   #c-thumbnails {
@@ -195,45 +88,6 @@
     margin-left: auto;
   }
 
-  /* #projects-main {
-    padding-top: 100px;
-  } */
-  
-  /* Give the fixed scroll container the same backdrop as the body. */
-  #c-projects,
-  #c-projects > #projects-main {
-    background-color: inherit;
-  }
-
-  #c-projects > #projects-main {
-    z-index: 2;
-    transition: none;
-  }
-
-  #projects-main::after {
-    display: none;
-  }
-
-
-
-  .main-header {
-    position: sticky;
-    top: 0;
-  }
-
-  .main-images {
-    margin-left: 0;
-    width: 100%;
-  }
-
-  .sub-track {
-    display: none;
-  }
-  
-  #projects-sub {
-    display: none;
-  }
-
 
 
   #c-projects.active,
@@ -247,25 +101,4 @@
     display: none;
   }
 
-  #close {
-    background: transparent;
-    border: 0;
-    z-index: 10;
-  }
-
-  /* #c-thumbnails, #c-thumbnails.active {
-    width: 100%;
-    box-sizing: border-box;
-  } */
-
-
-  .main .main-images {
-    width: 100%;
-    margin-left: 0;
-    padding: 0;
-  }
-
-  .main img {
-    max-width: 100%;
-  }
 }

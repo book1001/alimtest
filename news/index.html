@@ -29,17 +29,6 @@
     <!-- Sheets -->
     <!-- ============================================================================= -->
     <style>
-
-      .header-title{
-        /* font-variation-settings: "SRFF" 10, "wght" 350, "slnt" 0; */
-        font-variation-settings: "SRFF" 20, "wght" 370, "slnt" 0;
-        line-height: 19px;
-      }
-
-      .block.clickable {
-        cursor: pointer;
-      }
-
       .block.clickable .header-title {
         display: flex;
         flex-direction: column;
@@ -48,22 +37,6 @@
         transition: text-shadow 0.3s ease;
       }
 
-      .block.clickable:hover,
-      .block.clickable:hover *,
-      .block.clickable.active .header-title,
-      .block.clickable.active .block-note {
-        color: var(--color-news);
-      }
-
-      .header-title .material-symbols-outlined {
-        font-size: 6px;
-        transform: translateY(-3px);
-        font-variation-settings:'FILL' 1, 'wght' 700, 'GRAD' 200,'opsz' 20;
-        display: none;
-        /* font-size: 18px;
-        transform: translateY(5px);
-        margin-left: 2px; */
-      }
 
       .block.clickable.active .material-symbols-outlined {
         font-variation-settings:'FILL' 1, 'wght' 700, 'GRAD' 200,'opsz' 20;
@@ -80,7 +53,10 @@
     <div id="c-filter"></div>
 
     <div class="vr vr-news"></div>
-    <button type="button" id="close" aria-label="Close news" aria-controls="news-main"><span class="material-symbols-outlined">close</span></button>
+    
+    <button type="button" id="close" aria-label="Close news" aria-controls="news-main">
+      <span class="material-symbols-outlined">close</span>
+    </button>
 
     <!-- ============================================================================= -->
     <!-- script -->

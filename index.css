@@ -4,18 +4,15 @@
 html, body {
   width: 100%;
   height: 100%;
-  overflow: hidden;
+  margin: 0;
+  padding: 0;
   /* font-family: 'NeueHaasGrotesk'; */
   /* font-family: 'ABCRepro'; */
   /* font-family: 'ABCCameraPlain-Medium'; */
   font-family: var(--font-body);
   font-variation-settings: var(--font-variable-body);
   overflow: hidden;
-  /* width: 100%;
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
+  /* 
   background: white;
   mix-blend-mode: multiply; */
 }
@@ -49,15 +46,14 @@ hr {
 }
 
 figure {  
+  margin: 0;
   margin-block-start: 0;
   margin-block-end: 0;
   margin-inline-start: 0;
   margin-inline-end: 0;
 }
 
-figcaption {
-  font-size: 14px;
-}
+
 /* ============================================================================= */
 /* Related */
 /* ============================================================================= */
@@ -150,7 +146,7 @@ figcaption {
 
 
 /* ============================================================================= */
-/* Filter */
+/* #c-filter: Index / Work / News */
 /* ============================================================================= */
 #c-filter{
   position: fixed;
@@ -173,7 +169,7 @@ figcaption {
 
 
 /* ============================================================================= */
-/*Thumbnails */
+/* #c-thumbnails: Index / Work / About */
 /* ============================================================================= */
 #c-thumbnails {
   position: fixed;
@@ -219,57 +215,24 @@ figcaption {
   background: black;
 }
 
-
 /* ============================================================================= */
-/* About */
+/* Close: Work / News */
 /* ============================================================================= */
-.list-item {
-  position: relative;
-  display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: 20px;
-  /* margin-left: 9px; */
-  padding: 4px 0 4px 0;
-  border-bottom: 2px solid black;        
-}
-
-.list-category {
+#close {
   display: none;
-}
-
-
-/* ============================================================================= */
-/* Related */
-/* ============================================================================= */
-.related {
-  font-size: 0;
-}
-
-/* ============================================================================= */
-/* Projects */
-/* ============================================================================= */
-#c-projects .vr {
   position: fixed;
   top: 0;
-  left: 410px;
+  right: 0;
+  padding: 0 1px 5px 5px;
   z-index: 4;
+  cursor: pointer;
+  mix-blend-mode: difference;
+  color: white;
 }
 
 
 /* ============================================================================= */
-/* News, Gifts */
-/* ============================================================================= */
-.main-header {
-  font-size: var(--font-size-body);
-}
-
-.main-note {
-  font-size: 13px;
-}
-
-
-/* ============================================================================= */
-/* Modal */
+/* Zoom In: Work / About */
 /* ============================================================================= */
 #media-zoom {
   width: 100%;
@@ -277,14 +240,14 @@ figcaption {
   padding: 0;
   margin: 0;
   border: 0;
-  background: transparent;
-  cursor: zoom-out;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0;
   overflow-x: hidden;
   overflow-y: auto;
+  background: transparent;
+  cursor: zoom-out;
 }
 
 #media-zoom::backdrop {
@@ -299,26 +262,6 @@ figcaption {
   /* object-fit: contain; */
 }
 
-#close-projects {
-  display: none;
-  position: absolute;
-  top: 0;
-  right: 0;
-  z-index: 3;
-  cursor: pointer;
-}
-
-#close {
-  display: none;
-  position: fixed;
-  top: 0;
-  right: 0;
-  padding: 0 1px 5px 5px;
-  z-index: 4;
-  cursor: pointer;
-  mix-blend-mode: difference;
-  color: white;
-}
 /* The native dialog layer is unavailable on older Safari. */
 #media-zoom.legacy-zoom:not([open]) {
   display: none;
@@ -333,9 +276,21 @@ figcaption {
   -webkit-backdrop-filter: blur(4px);
 }
 
+
+
+/* ============================================================================= */
+/* Old Device: Touch */
+/* ============================================================================= */
 @supports not (height: 100dvh) {
-  #index-preview, #c-thumbnails, #news-main, #news-blocks, #projects-main,
-  .c-about, .more-media, #media-zoom {
+  #index-preview, 
+  #c-thumbnails, 
+  #news-main, 
+  #news-blocks, 
+  #projects-main,
+  .c-about, 
+  .more-media, 
+  #media-zoom 
+  {
     -webkit-overflow-scrolling: touch;
   }
 }

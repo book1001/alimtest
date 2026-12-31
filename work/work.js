@@ -182,7 +182,7 @@ async function loadJson() {
     // const subBlurContainer = document.createElement("div");
     // subBlurContainer.classList.add("sub-blur");
     // const subBgContainer = document.createElement("div");
-    // subBgContainer.classList.add("sub-bg");
+    // subBgContainer.classList.add("");
 
     desc.appendChild(titleContainer);
     // desc.appendChild(subBlurContainer);

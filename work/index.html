@@ -77,15 +77,6 @@
       .sub-images img {
         object-position: left 100%;
       }
-      
-      #close-projects {
-        display: none;
-        position: absolute;
-        top: 0;
-        right: 0;
-        z-index: 3;
-        cursor: pointer;
-      }
 
       .sub.active {
         visibility: visible;
@@ -99,18 +90,10 @@
         left: 110px;
         width: 300px;
         height: 100%;
-        /* position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%; */
         transition: background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         z-index: -1;
       }
 
-      #media-zoom:not([open]) { 
-        display: none; 
-      }
     </style>
    
     <div id="c-projects">
@@ -124,13 +107,16 @@
 
     <div class="vr vr-thumbnails"></div>
 
-    <dialog id="media-zoom">
-      <img>
-    </dialog>
-
     <div class="sub-bg"></div>
 
-    <button type="button" id="close" aria-label="Close projects" aria-controls="c-projects"><span class="material-symbols-outlined">close</span></button>
+    <button type="button" id="close" aria-label="Close projects" aria-controls="c-projects">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+
+    <!-- ============================================================================= -->
+    <!-- Zoom In -->
+    <!-- ============================================================================= -->
+    <dialog id="media-zoom"><img></dialog>
 
 
     <!-- ============================================================================= -->

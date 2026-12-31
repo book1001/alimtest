@@ -262,6 +262,41 @@
 
 
 /* ============================================================================= */
+/* Media: max-width:1100px */
+/* ============================================================================= */
+@media only screen and (max-width:1100px) {
+  #projects-main::after {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    inset: 0 auto 0 0;
+  }
+
+  .mains,
+  .main-header {
+    margin-top: calc(var(--menu-offset, 0px) + 20px);
+  }
+
+  .main-images {
+    margin-left: 300px;
+    width: calc(100% - 300px - 110px);
+  }
+
+  #projects-sub {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100%;
+    overflow-y: auto;
+    mix-blend-mode: difference;
+    color: white;
+    z-index: 2;
+  }
+
+}
+
+/* ============================================================================= */
 /* Media: max-width:900px */
 /* ============================================================================= */
 @media only screen and (max-width:900px) {
@@ -278,8 +313,7 @@
   }
 
   #c-projects > #projects-sub,
-  #projects-main::after,
-  .sub-bg {
+  #projects-main::after {
     display: none;
   }
 
@@ -291,31 +325,31 @@
     display: none;
   }
 
-  .main > .main-header,
-  .main > .main-images,
-  .main > .sub-description {
+  .main-header,
+  .main-images,
+  .sub-description {
     margin-left: 0;
     width: calc(100% - 110px);
     box-sizing: border-box;
     padding: 0 2px;
   }
 
-  .main > .main-header {
-    top: calc(var(--menu-offset, 0px) + 20px);
-  }
-
-  .main > .sub-description {
-    margin-top: 17px;
-    color: white;
-    mix-blend-mode: difference;
-  }
-
-  .main > .main-header,
-  .main > .sub-description {
+  .main-header,
+  .sub-description {
     /* position: relative; */
     width: calc(100% - 110px);
     padding: 0 2px;
     box-sizing: border-box;
+    color: white;
+    mix-blend-mode: difference;
+  }
+
+  .main-header {
+    top: calc(var(--menu-offset, 0px) + 20px);
+  }
+
+  .sub-description {
+    margin-top: 17px;
     color: white;
     mix-blend-mode: difference;
   }
@@ -331,8 +365,46 @@
 /* Media: max-width:600px */
 /* ============================================================================= */
 @media only screen and (max-width:600px) {
+  #c-projects {
+    display: none;
+    background-color: inherit;
+  }
+
+  #projects-main {
+    z-index: 2;
+    transition: none;
+    background-color: inherit;
+  }
+
+  #projects-main::after {
+    display: none;
+  }
+
   .main > .main-header,
   .main > .sub-description {
     width: 100%;
   }
+
+  .main img {
+    max-width: 100%;
+  }
+
+  .main-header {
+    position: sticky;
+  }
+
+  .main-images {
+    margin-left: 0;
+    width: 100%;
+    padding: 0;
+  }
+
+  .sub-track {
+    display: none;
+  }
+  
+  #projects-sub {
+    display: none;
+  }
+
 }

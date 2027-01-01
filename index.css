@@ -243,8 +243,8 @@ figure {
   position: fixed;
   top: 0;
   right: 0;
-  padding: 0 1px 5px 5px;
-  z-index: 4;
+  padding: 0 1px 5px 20px;
+  z-index: 6;
   cursor: pointer;
   mix-blend-mode: difference;
   color: white;

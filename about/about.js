@@ -238,6 +238,7 @@ function addThumbnail(container, listItem, item) {
 }
 
 async function loadJson() {
+  // const data = await fetch("https://script.google.com/macros/s/AKfycbwK-xEObAPRZtdxnNMkioHgLiYB9hAzIez3DRl-NPTFbUpJgM3XKcKpGJrpHl1RXRTxYg/exec")
   const data = await fetch("./about.json")
   .then(res => res.json());
 

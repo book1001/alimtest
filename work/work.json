@@ -61,11 +61,11 @@
       "Color": "black",
       "Thumbnail": "Thumbnail_2025_InterPrint.png",
       "Description": [
-        "<p>Inter–Print explores the evolving relationship between the web and print, highlighting experimental form-making, process-driven design, and the often-overlooked behind-the-scenes aspects of graphic design practice. Rather than showcasing finalized works, Inter–Print frames graphic design as an active, evolving discipline—one that prioritizes exploration, iteration, and redefinition.</p>",
+        "This website (<a href=\"https://interprint.work/\" target=\"_blank\" rel=\"noopener noreferrer\">interprint.work</a>) was created as part of Inter–Print, a collaborative exhibition with Soomin Lee held at C-U-B-E Gallery from March 12 to April 11, 2025. Clicking on the main graphic generates a new pattern based on a set of predefined rules. The Info button in the upper-right corner allows viewers to see the generated graphics in real time.",
         "<img width=\"2500\" height=\"1875\" src=\"./img_main/Detail_2025_InterPrint_side.jpeg\" style=\"width: 80%; height: auto; display: block;\">",
-        "<p>At its core, Inter–Print is an inquiry into web and print publishing within graphic design. The exhibition examines how digital and physical formats intersect, influence one another, and open up new creative possibilities. Through collaboration and production, Inter–Print seeks to expand the definition of graphic design beyond surface aesthetics, inviting deeper engagement with the tools, technologies, and collective efforts that shape the field today.</p>",
+        "Each graphic is documented with its corresponding Risograph color name and pattern metadata. For the exhibition, patterns generated through this system were printed using a Risograph and displayed in the gallery.",
         "<img width=\"834\" height=\"1301\" src=\"./img_main/Detail_2025_InterPrint_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
-        "<p>More than a showcase of printed artifacts, Inter–Print cultivates an inclusive, community-driven space that highlights the collaborative and iterative nature of graphic design. By making behind-the-scenes moments visible, the exhibition invites viewers to reconsider the role of experimentation, process, and shared knowledge in shaping contemporary graphic design.</p>",
+        "Inter–Print explores the evolving relationship between the web and print, highlighting the often-overlooked, behind-the-scenes aspects of graphic design practice. Rather than showcasing finished works, Inter–Print frames graphic design as an active and evolving discipline—one that prioritizes exploration, iteration, and redefinition.",
         "<img width=\"831\" height=\"1299\" src=\"./img_main/Detail_2025_InterPrint_poster2.jpg\" style=\"width: 80%; height: auto; display: block;\">"
       ],
       "Description_Kr": [],
@@ -86,8 +86,11 @@
       "Color": "black",
       "Thumbnail": "Thumbnail_2024_WritingMachine.png",
       "Description": [
-        "Participated in the Korean Society of Typography&#39;s exhibition The Typesetter&#39;s Bridge. The exhibition theme was to design a poster using writer Yuni Haam’s story &quot;The Typesetter&#39;s Bridge&quot;. The title of my poster is Writing Machine. In the story, there’s a description about a typeface that stands out from all others—crude, unrefined, and almost impossible to decipher. I imagined that the mysterious typesetter who printed the typeface might be an automata writing machine. I tried to visualize the sense of the story: undecipherable mark recognized as type and the metal roof press over the arch-shaped wooden bridge. The title &quot;Writing Machine&quot; also carries the meaning of a “press”. I designed this poster using my previous font i.Am.",
-        "<img width=\"1080\" height=\"1529\" src=\"./img_main/Detail_2024_WritingMachine_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">"
+        "Designed for the Korean Society of Typography’s exhibition <i>The Typesetter’s Bridge</i>, this poster responds to the exhibition’s theme of creating a poster based on writer <a href=\"https://www.instagram.com/yunihaam\" target=\"_blank\" rel=\"noopener noreferrer\">Yuni Haam</a>&#39;s story of the same name.",
+        "In the story, there is a description of a typeface that stands out from all others—crude, unrefined, and almost impossible to decipher. I imagined that the mysterious typesetter who printed the typeface might be an automated writing machine.",
+        "<i>Writing Machine</i> attempts to visualize the essence of the story: undecipherable marks recognized as type and a metal roof pressing down on an arch-shaped wooden bridge. The title <i>Writing Machine</i> also carries the meaning of a “press”.",
+        "<img width=\"1080\" height=\"1529\" src=\"./img_main/Detail_2024_WritingMachine_poster1.jpg\" style=\"width: 80%; height: auto; display: block;\">",
+        "The poster uses <a href=\"#iAm_specimen\">i.Am</a>, a typeface I previously designed."
       ],
       "Description_Kr": [],
       "Images": [
@@ -150,7 +153,7 @@
       "Color": "white",
       "Thumbnail": "Thumbnail_2023_FrozenIslandLive.png",
       "Description": [
-        "This publication translates <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button> <button onclick=\"window.open('https://frozenisland.live','_blank')\" class=\"font-description-btn\">(–frozenisland.live)</button> into a physical form. As a gift from <button onclick=\"location.href='#filter_FrozenIsland'\" class=\"font-description-btn\">“Frozen Island”</button>, a set of perforated, lick-and-stick stamps is presented on its cover.",
+        "This publication translates a website “Frozen Island” into a physical form. As a gift from Frozen Island, a set of perforated, lick-and-stick stamps is presented on its cover.",
         "<img width=\"300\" height=\"450\" src=\"./img_main/Detail_2023_FrozenIslandLive_tagging.gif\" style=\"width: 100%; display: block;\">",
         "Each stamp is a mini-portal that takes readers to surprising moments on Google Maps. By tagging the stamp with their phones, people can travel to strange and beautiful places in the world.",
         "The oval circles used throughout “Frozen Island. Live” are indicative of the Earth, the viewing eyes of users, and the idea of a portal."
@@ -174,7 +177,7 @@
         "“Tools Upside Down” was a Wintersession course taught at Rhode Island School of Design in 2023. This class website was designed to enhance the creative environment which was one of the necessary footholds of the class.",
         "As an open canvas, anyone can type what they want on the website. During the class, it was used as a chat room, drawing tool, sign-up sheet, Q&amp;A, and a space to complain about being hungry. Further, this website encourages visitors to connect with students and their work. When visitors click on the names floating on the website, they can visit students&#39; Instagram pages.",
         "In addition to these social purposes, it was utilized as a shortcut to collect class materials that are scattered in Google Drives and Are.na.",
-        "<button onclick=\"window.open('https://toolsupsidedown.com','_blank')\" class=\"font-description-btn\">–toolsupsidedown.com</button>",
+        "<a href=\"https://toolsupsidedown.com/\" target=\"_blank\" rel=\"noopener noreferrer\">toolsupsidedown.com</a>",
         "<p class=\"font-description\">\n<img class=\"left\" width=\"300\" height=\"200\" src=\"./img_main/Detail_2023_TUD_type_1.gif\" style=\"width: calc(100% - 10px); display: block;\">\n<br>\nCourse Description ↓\n<br><br>\n“Tools Upside Down” discovers new ways to use tools by hacking, twisting, and flipping them. Including contemporary digital tools, students will be encouraged to bring the tools from their own fields of expertise. By exploring and subverting all the tools we use, the course places a strong emphasis on experimental processes and outcomes.\n<br><br>\nCo-taught with <button onclick=\"window.open('https://dowonyoo.com','_blank')\" class=\"font-description-btn\">Dowon Yoo</button>\n<br><br>\n</p>"
       ],
       "Description_Kr": [],

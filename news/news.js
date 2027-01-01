@@ -32,18 +32,29 @@ function renderNewsText(root, value) {
 }
 
 // Keep existing markup intact and wrap each plain-text entry separately.
-function formatNewsDescription(value) {
+function formatNewsDescription(value, wrapInlineText = false) {
   const entries = Array.isArray(value) ? value : [value];
   return entries.map(entry => {
     const text = String(entry == null ? "" : entry);
     if (!text.trim()) return "";
+    if (wrapInlineText && /<(?:a|i|s)(?:\s|>)/i.test(text)) {
+      // Wrap links, italics and strikethrough in paragraphs. Leave existing paragraphs, captions and media intact.
+      const template = document.createElement("template");
+      template.innerHTML = text;
+      const inlineOnly = !template.content.querySelector(
+        ":not(a):not(b):not(i):not(u):not(s):not(strong):not(em):not(span):not(br):not(small):not(sup):not(sub)"
+      );
+      if (inlineOnly && !/<\/(?:p|div|figcaption|figure|li|h[1-6])\s*>/i.test(text)) {
+        return "<p>" + text + "</p>";
+      }
+    }
     if (/<\/?[a-z][\w:-]*(?:\s[^>]*)?\/?>|<!--/i.test(text)) return text;
     return "<p>" + text + "</p>";
   }).join("");
 }
 
 async function loadJson() {
-  // const data = await fetch("https://script.google.com/macros/s/AKfycby04woy82w_i5T_rgdKLYGDMVGM_HUEzq7LHA0hdnqv9XNM_3ejOGU2s72Z-_aEOOy3eA/exec")
+  // const data = await fetch("https://script.google.com/macros/s/AKfycbxvpD64exjljf4m2On947olbtx7avDKCze8s_riyF11cVBl83TOoYOV03uhooulBPoq6A/exec")
   const data = await fetch("./news.json")
     .then(res => res.json());
 
@@ -124,7 +135,8 @@ async function loadJson() {
     card.dataset.index = projectIndex;
     card.id = project.Identifier;
 
-    const descriptionHTML = formatNewsDescription(project.Description)
+    const contentsHTML = formatNewsDescription(project.Main)
+      + formatNewsDescription(project.Description, true)
       + formatNewsDescription(project.Description_Kr);
 
 
@@ -148,7 +160,7 @@ async function loadJson() {
         const atag = document.createElement("a");
         atag.href = "#" + project.Identifier;
 
-        if (descriptionHTML) {
+        if (contentsHTML) {
           categoryList.classList.add("clickable");
         }
 
@@ -191,7 +203,7 @@ async function loadJson() {
 
         const img = document.createElement("img");
         img.classList.add("block-img");
-        img.src = "./img_thumbnail/" + value;
+        img.src = "../2_img_news/" + value;
 
         atag.appendChild(img);
         categoryList.appendChild(atag);
@@ -208,7 +220,7 @@ async function loadJson() {
           title.classList.add("header-title");
           renderNewsText(title, project.Title);
 
-          if (descriptionHTML) {
+          if (contentsHTML) {
             const icon = document.createElement("span");
             icon.classList.add("material-symbols-outlined");
             icon.textContent = "circle";
@@ -297,7 +309,7 @@ async function loadJson() {
 
     });
 
-    if (descriptionHTML) {
+    if (contentsHTML) {
       const line = document.createElement("div");
       line.className = "news-divider";
       line.setAttribute("aria-hidden", "true");
@@ -307,7 +319,7 @@ async function loadJson() {
       renderNewsText(label, [project.Title, project.Date].filter(Boolean).join(" — "));
       const contents = document.createElement("div");
       contents.className = "news-contents";
-      contents.innerHTML = prepareLazyImages(descriptionHTML);
+      contents.innerHTML = prepareLazyImages(contentsHTML);
 
       card.append(line, label, contents);
       mains.appendChild(card);

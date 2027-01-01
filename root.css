@@ -5,6 +5,7 @@
   /* --font-variable-body: "SRFF" 35, "wght" 322, "slnt" 0; */
   /* --font-variable-body: "SRFF" 40, "wght" 360, "slnt" 0; */
   --font-variable-body: "SRFF" 30, "wght" 320, "slnt" 0;
+  --font-variable-body-i: "SRFF" 30, "wght" 320, "slnt" -13;
   --font-variable-news-note: "SRFF" 0, "wght" 400, "slnt" 0;
   --font-size-body: 17px;
   --font-size-h5: 14px;

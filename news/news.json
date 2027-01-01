@@ -5,7 +5,7 @@
       "Event",
       "Exhibition",
       "Workshop",
-      "Nominated",
+      "Jury",
       "Blog"
     ],
     "Year": [
@@ -17,24 +17,50 @@
   },
   "Projects": [
     {
+      "Identifier": "KST26",
+      "Title": "KST Now 2026",
+      "Category": "Exhibition",
+      "Year": "2026",
+      "Date": "Dec 18–30, 2026",
+      "Location": "<a href=\"https://www.instagram.com/vessls_/\" target=\"_blank\">VESSLS</a>",
+      "Related_Work": "#Drops",
+      "Thumbnail": "2026_KSTnow_1.jpeg",
+      "Note": [
+        "Exhibiting <i>Drops from the Air</i> at the twentieth exhibition of the Korean Society of Typography"
+      ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_KSTnow_1.jpeg\" width=\"1800\" height=\"2400\">",
+      "Description": [
+        "<b>KST NOW 2026</b>",
+        "The 20th Exhibition of the Korean Society of Typography",
+        "December 18–30, 2026",
+        "<a href=\"https://www.instagram.com/vessls_/\" target=\"_blank\">VESSLS</a>, Seoul, Korea",
+        "<figure>\n<img src=\"../2_img_news/2026_KSTnow_2.png\" width=\"1920\" height=\"2400\">\n<figcaption>Photo by <a href=\"https://www.instagram.com/p/DhiELvfGX6w/?img_index=1\" target=\"_blank\">@koreansocietyoftypography</a></figcaption>\n</figure>",
+        "I participated in KST NOW 2026, the twentieth exhibition of the Korean Society of Typography. Reflecting on the past year in Korean typography, the exhibition is organized into three sections.",
+        "As part of the \"Pan\" section, which responds to the theme of \"The Final Notice,\" I exhibited <i>Drops from the Air</i>, a publication featuring the final announcement of the abC Art Book Fair alongside an interview exploring its beginnings.",
+        "<figure>\n<img src=\"../2_img_news/2026_KSTnow_3.png\" width=\"2046\" height=\"1364\">\n<figcaption>Photo by <a href=\"https://www.instagram.com/p/DhPxgT_E5Zn/?img_index=1\" target=\"_blank\">@koreansocietyoftypography</a><br>Organized by <a href=\"https://www.instagram.com/koreansocietyoftypography/\" target=\"_blank\">@koreansocietyoftypography</a> | Sponsored by <a href=\"https://www.instagram.com/kionedistillery/\" target=\"_blank\">@kionedistillery</a></figcaption>\n</figure>"
+      ],
+      "Note_Kr": [],
+      "Description_Kr": []
+    },
+    {
       "Identifier": "RisoLamp",
       "Title": "Riso Lamp Sales at BABF",
       "Category": "Event",
       "Year": "2026",
       "Date": "Nov 13–15, 2026",
-      "Location": "<a href=\"https://bostonartbookfair.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Boston Center for the Arts</a>",
+      "Location": "<a href=\"https://bostonartbookfair.com/\" target=\"_blank\">Boston Center for the Arts</a>",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_RisoLamp.png",
+      "Thumbnail": "2026_RisoLamp_1.png",
       "Note": [
         "Riso Lamps in 7 different colors will be available for sale at the Boston Art Book Fair this week"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_RisoLamp_2.png\" width=\"1080\" height=\"1350\">",
       "Description": [
-        "<img src=\"./img_main/Main_2026_RisoLamp_1.png\" width=\"1080\" height=\"1350\" style=\"width: 100%; display: block;\">",
-        "<h2>Riso Lamp Sales at BABF</h2>",
-        "Riso Lamps in 7 different colors will be available for sale at the BU GD table at the Boston Art Book Fair this week. These lamps are made from used Riso ink tubes, and each comes with a light bulb. All proceeds will be donated to the BU GD community.",
-        "Friday, Nov 13, 7-10pm (Preview Party)<br>\nSaturday, Nov 14, 12-6pm<br>\nSunday, Nov 15, 12-5pm<br><br>",
-        "BCA Cyclorama, Boston Center for the Arts, 539 Tremont Street, Boston, MA 02116",
-        "<a href=\"http://bostonartbookfair.com/\" target=\"_blank\" rel=\"noopener noreferrer\">bostonartbookfair.com</a>"
+        "<b>Riso Lamp Sales at BABF</b>",
+        "Nov 13–15, 2026",
+        "BCA Cyclorama, 539 Tremont Street, Boston",
+        "Riso Lamps in 7 different colors will be available for sale at the BU GD table at the <a href=\"http://bostonartbookfair.com/\" target=\"_blank\">Boston Art Book Fair</a> this week. These lamps are made from used Riso ink tubes, and each comes with a light bulb. All proceeds will be donated to the BU GD community.",
+        "<figure>\n<img src=\"../2_img_news/2026_RisoLamp_4.png\" width=\"1080\" height=\"1350\">\n<figcaption>Riso Lamp—Fluorescent Pink</figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
@@ -45,34 +71,49 @@
       "Category": "Event, Talk",
       "Year": "2026",
       "Date": "Nov 19, 2026, 7–9pm",
-      "Location": "<a href=\"https://www.instagram.com/p/DfpQO3gFtbX/?img_index=1\" target=\"_blank\" rel=\"noopener noreferrer\">Triple Canopy</a>",
+      "Location": "<a href=\"https://www.instagram.com/p/DfpQO3gFtbX/?img_index=1\" target=\"_blank\">Triple Canopy</a>",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_Tender.jpg",
+      "Thumbnail": "2026_Tender_poster1.jpg",
       "Note": [
         "Speaking at the launch party for <i>PLATES Issue 3: Conditions of Migration</i>"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_Tender_poster1.jpg\" width=\"1800\" height=\"2400\">",
       "Description": [
-        "<img src=\"./img_main/Main_2026_Tender_poster1.jpg\" width=\"2250\" height=\"3000\" style=\"width: 100%; display: block;\">",
         "<b>Tender Infrastructure</b>",
-        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.",
-        "Triple Canopy, 264 Canal St #3w, New York"
+        "<i>PLATES Issue 3: Conditions of Migration</i> Launch Event",
+        "November 19, 7pm–9pm",
+        "<a href=\"https://www.instagram.com/p/DfpQO3gFtbX/?img_index=1\" target=\"_blank\">Triple Canopy</a>, 264 Canal St #3w, New York",
+        "<figure>\n<img src=\"../2_img_news/2026_Tender_Plates.png\" width=\"862\" height=\"548\">\n<figcaption>Creative Direction & Design by <a href=\"https://www.instagram.com/relateddept/\" target=\"_blank\">@relateddept</a> & <a href=\"https://www.instagram.com/copyright.reserved/\" target=\"_blank\">@copyright.reserved</a><br>Published by <a href=\"https://www.instagram.com/page.bureau/\" target=\"_blank\">@page.bureau</a></figcaption>\n</figure>",
+        "This year, I contributed to <i>PLATES Issue 3: Conditions of Migration</i>, a publication initiated by <a href=\"https://www.related.design/\" target=\"_blank\">RELATED DEPARTMENT</a> and published by Page Bureau.",
+        "<figure>\n<img src=\"../2_img_news/2026_Tender_3.jpg\" width=\"2400\" height=\"1515\">\n</figure>",
+        "As part of its launch event, Tender Infrastructure, I spoke alongside Copyright/Reserved, Darius Ou, Nick Massarelli, and RELATED DEPARTMENT, exploring the idea that migration is a way to overcome limitations and keep moving forward.",
+        "The event was also a wonderful opportunity to discover the other speakers’ remarkable work and gain insight into their thoughtful reflections on migration. Thank you to everyone who joined us and to RELATED DEPARTMENT for inviting me.",
+        "<figure>\n<img src=\"../2_img_news/2026_Tender_1.jpg\" width=\"2400\" height=\"1600\">\n<figcaption>Speakers<br>RELATED DEPARTMENT <a href=\"https://www.instagram.com/relateddept/\" target=\"_blank\">@relateddept</a><br>Copyright/Reserved <a href=\"https://www.instagram.com/copyright.reserved/\" target=\"_blank\">@copyright.reserved</a><br>Darius Ou <a href=\"https://www.instagram.com/darius_ou/\" target=\"_blank\">@darius_ou</a><br>Halim Lee <a href=\"https://www.instagram.com/alim.db/\" target=\"_blank\">@alim.db</a><br>Nick Massarelli <a href=\"https://www.instagram.com/nick.massarelli/\" target=\"_blank\">@nick.massarelli</a></figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
     },
     {
       "Identifier": "ProcessingDay26",
-      "Title": "Processing Community Day",
+      "Title": "Processing Day",
       "Category": "Event, Talk",
       "Year": "2026",
       "Date": "Nov 1, 2026, 2pm",
-      "Location": "<a href=\"https://pcd26.media.mit.edu/schedule/beyond-borders-where-lines-become-bridges\" target=\"_blank\" rel=\"noopener noreferrer\">MIT Media Lab</a>",
+      "Location": "<a href=\"https://pcd26.media.mit.edu/schedule/beyond-borders-where-lines-become-bridges\" target=\"_blank\">MIT Media Lab</a>",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_Processing.jpg",
+      "Thumbnail": "2026_ProcessingDay_1.jpg",
       "Note": [
         "Speaker at Processing Community Day Boston—Free and open to the public"
       ],
-      "Description": [],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_ProcessingDay_1.jpg\" width=\"1080\" height=\"1350\">",
+      "Description": [
+        "<b>Processing Community Day Boston</b>",
+        "Nov 1, 2026, 2pm",
+        "<a href=\"https://pcd26.media.mit.edu/\" target=\"_blank\">MIT Media Lab</a>, 75 Amherst Street, Cambridge",
+        "Celebrating Processing’s 25th anniversary, Processing Community Day was held at its birthplace, the MIT Media Lab. I participated as a speaker and gave a talk titled <i>Beyond Borders: Where Lines Become Bridges</i>. Many thanks to Future Sketches at the MIT Media Lab and Yufeng Zhao for organizing this event.",
+        "<figure>\n<img src=\"../2_img_news/2026_ProcessingDay_3.png\" width=\"2400\" height=\"1420\">\n<figcaption>Beyond Borders: Where Lines Become Bridges</figcaption>\n</figure>",
+        "<figure>\n<img src=\"../2_img_news/2026_ProcessingDay_2.jpg\" width=\"2228\" height=\"1376\">\n<figcaption>Processing Community Day 2026</figcaption>\n</figure>"
+      ],
       "Note_Kr": [],
       "Description_Kr": []
     },
@@ -82,19 +123,20 @@
       "Category": "Event",
       "Year": "2026",
       "Date": "May 3, 2026",
-      "Location": "<a href=\"https://www.jerseyartbookfair.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Mana Contemporary</a>",
+      "Location": "<a href=\"https://www.jerseyartbookfair.org/\" target=\"_blank\">Mana Contemporary</a>",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_JAB.jpg",
+      "Thumbnail": "2026_JAB_poster1.jpg",
       "Note": [
         "Tabling at the Jersey Art Book Fair at Mana Contemporary in Jersey City"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_JAB_1.jpeg\" width=\"1800\" height=\"2400\">",
       "Description": [
-        "<img src=\"./img_main/Main_2026_JAB_1.jpeg\" width=\"2000\" height=\"1800\" style=\"width: 100%; display: block;\">",
-        "<h2>Jersey Art Book Fair ― May 3</h2>",
-        "<p>In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.</p>",
-        "📅 Oct 16–20<br>",
-        "🌏 Online. 30+ speakers over 5 days, 6 months of replay.<br>",
-        "🎟 Tickets ($35) and additional info at: https://inscript.tf"
+        "<b>Jersey Art Book Fair</b>",
+        "May 3, 2026",
+        "Mana Contemporary",
+        "<figure>\n<img src=\"../2_img_news/2026_JAB_5.jpeg\" width=\"2400\" height=\"1800\">\n<figcaption>Beyond Borders: Where Lines Become Bridges</figcaption>\n</figure>",
+        "I tabled at the Jersey Art Book Fair held at Mana Contemporary. It was a windy day with an incredibly beautiful sky. It was great to catch up with old friends and meet new ones.",
+        "<figure>\n<img src=\"../2_img_news/2026_JAB_7.png\" width=\"2400\" height=\"2377\">\n<figcaption>Jersey Art Book Fair—Mar 3</figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
@@ -102,18 +144,20 @@
     {
       "Identifier": "Adesign",
       "Title": "A' Design Awards Jury",
-      "Category": "Nominated",
+      "Category": "Jury",
       "Year": "2026",
       "Date": "Jun 31, 2026",
       "Location": "",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_Adesign.png",
+      "Thumbnail": "2026_Adesign.png",
       "Note": [
         "Joining the A’ Design Award jury starting in 2026. The 2026 entry deadline is February 28 at 11:59 pm (GMT+1)"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_Adesign.png\" width=\"900\" height=\"900\">",
       "Description": [
-        "<h2>A' Design Awards Jury</h2>",
-        "I’m excited to be part of the jury for the A’Design Award! The entry deadline is February 28 (11:59 PM GMT+1). Looking forward to seeing lots of great work from around the world!"
+        "<b>A' Design Awards Jury</b>",
+        "<a href=\"https://competition.adesignaward.com/\" target=\"_blank\">A' Design Award & Competition</a>",
+        "I joined the A’ Design Award jury in 2026. Looking forward to seeing lots of great work from around the world!"
       ],
       "Note_Kr": [],
       "Description_Kr": []
@@ -121,40 +165,52 @@
     {
       "Identifier": "BindtheAir",
       "Title": "Open M Art Fair: Shenzhen",
-      "Category": "Event, Talk, Exhibition",
+      "Category": "Exhibition",
       "Year": "2026",
       "Date": "Nov 13–16, 2025",
-      "Location": "",
+      "Location": "G&G Creative Community, Nanshan District, Shenzhen",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2026_BindtheAir.jpg",
+      "Thumbnail": "2026_BindtheAir_poster1.jpg",
       "Note": [
         "Exhibiting <i>Bind the Air</i>, an interactive installation, at Open M Art Fair in Shenzhen"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2026_BindtheAir_poster1.jpg\" width=\"1080\" height=\"1079\">",
       "Description": [
-        "<img src=\"./img_main/Main_2026_BindtheAir_1.jpg\" width=\"1180\" height=\"1572\" style=\"width: 100%; display: block;\">",
-        "<h2>Open M Art Fair: Shenzhen</h2>",
-        "Bind the Air is currently on view at the Open M Art Fair in Shenzhen, organized by @abc_artbookinchina. abC Art Book Fair had grown into one of the largest art book fairs, but due to policy changes in China, it has not taken place since 2023. This month’s theme, “How We Meet Books Again?”, invites new ways of engaging with independent books, and Bind the Air presents a book collectively created on the web."
+        "<b>Open M Art Fair: Shenzhen</b>",
+        "Bind the Air",
+        "Nov 13–16, 2025",
+        "G&G Creative Community, Nanshan District, Shenzhen",
+        "I exhibited <i>Bind the Air</i>, an interactive installation, at Open M Art Fair in Shenzhen. The project was conceived in response to the fair’s shared theme, \"How We Meet Books Again?\"",
+        "<a href=\"https://a-b-c.work/\" target=\"_blank\">abC Art Book Fair</a> had grown into one of the largest art book fairs, but due to policy changes in China, it has not taken place since 2023. The theme, “How We Meet Books Again?”, invites us to explore new ways of engaging with independent books, and Bind the Air presents a book collectively created on the web.",
+        "<figure>\n<img src=\"../2_img_news/2026_BindtheAir_1.jpg\" width=\"1180\" height=\"1572\">\n<figcaption>Visitors leaving messages in the air</figcaption>\n</figure>",
+        "In this project, the words we release into the air are gathered and bound into a book, binding us together across distances and borders. Visitors are invited to drift through a globe-shaped sky and leave messages wherever they wish. Each part of the sky is marked not by latitude or longitude, but by page numbers. By scanning the QR code on the wall, visitors can gather the sky’s scattered pages on their mobile devices, forming a book that can be flipped through and read.",
+        "<figure>\n<img src=\"../2_img_news/2026_BindtheAir_screen_1.png\" width=\"2400\" height=\"1350\">\n<figcaption>Scanning the QR code to bind the air into an e-book</figcaption>\n</figure>",
+        "Throughout the exhibition, people not only in Shenzhen but also from all corners of the world were invited to leave their messages. Together, as a global community, we bind the air into a shared book, turning borders into pages that connect us.",
+        "<figure>\n<img src=\"../2_img_news/2026_BindtheAir_2.jpg\" width=\"1080\" height=\"1080\">\n<figcaption>Turning borders into pages that connect us</figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
     },
     {
       "Identifier": "Inscript",
-      "Title": "Typing Presence",
-      "Category": "Talk",
+      "Title": "Inscrpit",
+      "Category": "Talk, Event",
       "Year": "2024",
-      "Date": "Oct 18, 2024",
-      "Location": "<a href=\"https://inscript.tf/2024\" target=\"_blank\" rel=\"noopener noreferrer\">Inscript</a>",
+      "Date": "Oct 16–20, 2024",
+      "Location": "<a href=\"https://inscript.tf/2024\" target=\"_blank\">Inscript</a>",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2023_Inscrpit.png",
+      "Thumbnail": "2023_Inscrpit_1.png",
       "Note": [
         "Presenting <i>Typing Presence</i> at Inscript, a virtual event for all things at the intersection of technological and typographic innovation"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2023_Inscrpit_1.png\" width=\"2400\" height=\"2127\">",
       "Description": [
-        "<h2>Typing Presence</h2>",
-        "I will present my ongoing work and some of previous projects at @inscript.tf on Oct 18th at 10:35 AM (ET). The topic will be Typing Presence. If you're interested, please join https://inscript.tf!",
-        "In a world where we are physically apart, the web allows us to coexist in the same digital space. But how can we recognize each other’s presence and build emotional connections when we cannot see one another? “Typing Presence” explores how, through the act of typing, we reveal our presence in the digital environment and collaboratively construct communal spaces.",
-        "📅 Oct 16–20<br>\n🌏 Online. 30+ speakers over 5 days, 6 months of replay.<br>\n🎟 Tickets ($35) and additional info at: https://inscript.tf"
+        "<b>Inscrpit</b>",
+        "Oct 16–20, 2024",
+        "<a href=\"https://inscript.tf/2024\" target=\"_blank\">Inscript.tf</a> | Tickets $35",
+        "I was invited to speak at Inscript 2024, where I gave a talk titled Typing Presence.",
+        "Inscript is a leading virtual event exploring the intersection of technology and typographic innovation. Held from October 16–20, the 2024 edition brought together leading talents in contemporary design, offering a platform for them to share their creative processes and what drives their practice today.",
+        "<figure>\n<img src=\"../2_img_news/2023_Inscrpit_2.png\" width=\"2322\" height=\"1316\">\n<figcaption>Moderated by Elizabeth Goodspeed</figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
@@ -162,18 +218,21 @@
     {
       "Identifier": "NewOne",
       "Title": "NewOne Talks",
-      "Category": "Talk",
+      "Category": "Talk, Event",
       "Year": "2023",
       "Date": "Jul 19, 2023",
       "Location": "",
       "Related_Work": "",
-      "Thumbnail": "Thumbnail_2023_NewOneTalk.png",
+      "Thumbnail": "2023_NewOneTalk_1.png",
       "Note": [
         "Presenting as the second speaker in the NewOne Talks series. Thanks to Lu Junyi for the invitation"
       ],
+      "Main": "<img class=\"newsmain\" src=\"../2_img_news/2023_NewOneTalk_3.png\" width=\"1080\" height=\"1754\">",
       "Description": [
-        "<h2>NewOne Talks</h2>",
-        "I had the chance to give a talk at NewOne Talks this summer! Truly grateful for inviting me Lu Junyi @designlive_official and thank you so much @leessu____ & @lsherryx_524 for sending me these photos with thoughtful consideration. I was deeply moved by all the hospitality."
+        "<b>NewOne Talks 2</b>",
+        "Jul 19, 2023",
+        "I gave a talk titled <i>Searching for New Landscapes</i> as the second speaker in the NewOne Talks series. I was touched by the warm welcome and thoughtful interpretation. Many thanks to Lu Junyi for inviting me.",
+        "<figure>\n<img src=\"../2_img_news/2023_NewOneTalk_2.png\" width=\"1080\" height=\"1228\">\n<figcaption>NewOne Talks 2</figcaption>\n</figure>"
       ],
       "Note_Kr": [],
       "Description_Kr": []
